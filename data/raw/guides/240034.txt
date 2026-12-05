@@ -1,0 +1,115 @@
+Data: 10/09/2026 Pàgina: 1 / 4
+Guia docent
+240034 - 240034 - Ampliació d'Informàtica
+Última modificació: 02/06/2026
+Unitat responsable: Escola Tècnica Superior d'Enginyeria Industrial de Barcelona
+Unitat que imparteix: 707 - ESAII - Departament d'Enginyeria de Sistemes, Automàtica i Informàtica Industrial.
+Titulació: GRAU EN ENGINYERIA EN TECNOLOGIES INDUSTRIALS (Pla 2010). (Assignatura obligatòria).
+Curs: 2026 Crèdits ECTS: 4.5 Idiomes: Català
+PROFESSORAT
+Professorat responsable: MARC VIGO ANGLADA
+Altres:
+CAPACITATS PRÈVIES
+L'assignatura assumeix el coneixement dels conceptes bàsics de programació en Python, com els que s'expliquen a l'assignatura
+d'Informàtica de Q1 del GETI: variables, tipus, condicionals, iteracions, funcions, paràmetres, strings llistes, tuples, diccionaris,
+fitxers, etc.
+METODOLOGIES DOCENTS
+Les tres hores setmanals de classe presencial de l'assignatura es divideixen en dues sessions d'una hora i mitja, en les quals
+s'intercala l'explicació teòrica amb la pràctica davant dels ordinadors.
+OBJECTIUS D'APRENENTATGE DE L'ASSIGNATURA
+1. Aquesta assignatura proposa un enfocament en amplada a la informàtica. Suposant assumits els conceptes bàsics de programació,
+aprofundeix en temes de disseny i, mitjançant l'ús de mòduls, introdueix temes clau d'informàtica emprant el llenguatge de
+programació Python triat com a aglutinant
+2. Assolir la capacitat per analitzar problemes de certa complexitat, i aplicant tècniques d'anàlisi i disseny estructurades, realitzar amb
+destresa algorismes correctes, llegibles, eficients, i fàcils de mantenir.
+3. Saber estructurar la informació i avaluar les diverses representacions possibles en un entorn informàtic.
+4. Ser capaç d'usar models abstractes per a la resolució de problemes reals.
+5. Dissenyar aplicacions de càlcul numèric.
+6. Realitzar un projecte informàtic de mitjana envergadura.
+HORES TOTALS DE DEDICACIÓ DE L'ESTUDIANTAT
+Tipus Hores Percentatge
+Hores grup mitjà 45,0 40.00
+Hores aprenentatge autònom 67,5 60.00
+Dedicació total: 112.5 h
+Data: 10/09/2026 Pàgina: 2 / 4
+CONTINGUTS
+Tema 1. Iteradors
+Descripció:
+Iteradors i iterables en programació
+* Funcions generadores i expressions generadores
+* Classes iterables
+* Introducció a la programació funcional mitjançant l'ús d'iteradors
+Dedicació: 7h 30m
+Grup mitjà/Pràctiques: 7h 30m
+Tema 2. Disseny orientat a objectes
+Descripció:
+Introducció i utilització del disseny orientat a objectes.
+* Classes, atributs i mètodes
+* Classes contenidores
+* Herència, sobrecàrrega d'operadors i mètodes
+* Classes abstractes
+Dedicació: 12h
+Grup mitjà/Pràctiques: 12h
+Tema 3. Estructures de dades
+Descripció:
+Introducció i utilització d'estructures de dades en programació
+· Es presentaran algunes estructures de dades i se'n veuran exemples d'aplicació.
+· Les principals estructures de dades noves que s'estudiaran són els conjunts i els grafs.
+Dedicació: 7h 30m
+Grup mitjà/Pràctiques: 7h 30m
+Tema 4. Bases de dades
+Descripció:
+Introducció a les bases de dades relacionals
+. Taules (relacions), files (entitats) i columnes (atributs)
+. Clau primària i integritat
+. Claus foranes i relacions 1:1, 1:N, M:N
+. Àlgebra relacional i operacions
+Dedicació: 7h 30m
+Grup mitjà/Pràctiques: 7h 30m
+Data: 10/09/2026 Pàgina: 3 / 4
+Tema 5. Mòduls d'utilitat
+Descripció:
+Introducció i utilització de biblioteques especiaitzades per a desenvolupar un projecte de programació en Python, com per
+exemple:
+. networkx, per a representar grafs
+· pandas, per a manipular taules de dades
+. matplotlib i seaborn, per a la visualització científica de dades
+· numpy, per al càlcul matemàtic
+· pygame, per a videojocs i aplicacions interactives
+· flask, per a serveis i aplicacions web
+Dedicació: 10h 30m
+Grup mitjà/Pràctiques: 10h 30m
+SISTEMA DE QUALIFICACIÓ
+Qualsevol acte de frau acadèmic, plagi, ús o tinença a l'abast de mitjans no autoritzats en qualsevol activitat d'avaluació comportarà
+la qualificació de zero (0) en la prova o lliurament afectat. A més, d'acord amb la normativa de la Universitat, la possible derivació
+dels fets per a l'obertura d'un expedient disciplinari implicarà que l'assignatura quedi en l'estat provisional de "pendent d'avaluació"
+fins a la resolució de l'expedient. La gestió d'aquestes incidències es desplega d’acord amb el Marc d'actuació per a la integritat
+acadèmica en l'avaluació de la UPC.
+Es farà un examen parcial durant la setmana reservada a aquest efecte a mig quadrimestre (qualificació NP). També es
+farà l'examen final el dia previst en el calendari d'exàmens (qualificació NE). Tots els exàmens en faran en aules informàtiques.
+La nota de l'assignatura (NF) es calcularà a partir d'aquestes notes:
+NF = max(NE, 0.4*NP + 0.60*NE)
+Per l'estudiantat suspès, la nota de la reavaluació substituirà la nota de l'assignatura NF.
+NORMES PER A LA REALITZACIÓ DE LES PROVES.
+S'apliquen les normes generals de l'Escola, incloent la prohibició d'utilitzar qualsevol dispositiu (per exemple pen-drives o telèfons
+mòbils) o aplicatiu (per exemple correu electrònic, o drives) que permeti l'intercanvi d'informació. Sí que es permetrà la consulta de la
+documentació de python i les llibreries necessàries per a la resolució de l'examen.
+BIBLIOGRAFIA
+Bàsica:
+- Downey, Allen; Elkner, Jeffrey; Meyers, Chris. How to think like a computer scientist : learning with Python. 5th ed. Wellesley,
+Massachusetts: Soho Books, 2002. ISBN 0971677506.
+Complementària:
+- Chun, Wesley J.. Core Python programming. 2nd ed. Upper Saddle River: Prentice Hall, cop. 2007. ISBN 0132269937.
+- Guzdial, Mark; Ericson, Barbara. Introduction to computing and programming in Python : a multimedia approach [en línia]. 4th ed.
+Boston:  Pearsom,  2016  [Consulta:  01/10/2025].  Disponible  a:
+https://ebookcentral-proquest-com.recursos.biblioteca.upc.edu/lib/upcatalunya-ebooks/detail.action?pq-origsite=primo&docID=5185
+706. ISBN 9781292109862.
+- Langtangen, Hans Petter. Python scripting for computational science [en línia]. 3rd ed. Berlin: Springer, cop. 2008 [Consulta:
+01/10/2025].  Disponible  a:  https://link-springer-com.recursos.biblioteca.upc.edu/book/10.1007/978-3-540-73916-6.  ISBN
+9783540739159.
+- Pilgrim, M. Dive into Python 3 [en línia]. 2nd ed. Nova York: Apress, 2009 [Consulta: 01/10/2025]. Disponible a:
+https://diveintopython3.net/. ISBN 9781430224150.
+Data: 10/09/2026 Pàgina: 4 / 4
+RECURSOS
+Altres recursos:
+Dipòsit obert de material de l'assignatura: https://inf2.etseib.upc.edu/

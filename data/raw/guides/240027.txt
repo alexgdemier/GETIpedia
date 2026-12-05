@@ -1,0 +1,173 @@
+Data: 24/11/2026 Pàgina: 1 / 5
+Guia docent
+240027 - 240027 - Química II
+Última modificació: 25/06/2026
+Unitat responsable: Escola Tècnica Superior d'Enginyeria Industrial de Barcelona
+Unitat que imparteix: 713 - EQ - Departament d'Enginyeria Química.
+Titulació: GRAU EN ENGINYERIA EN TECNOLOGIES INDUSTRIALS (Pla 2010). (Assignatura obligatòria).
+Curs: 2026 Crèdits ECTS: 6.0 Idiomes: Català, Castellà
+PROFESSORAT
+Professorat responsable: María Pilar Almajano Pablos
+Altres: Almajano, Maria Pilar
+González Fernández, Óscar
+Lalueza Baró, Joana
+Pacios Pujado, Mercè
+Corcho Sánchez, Francisco Jose
+Pastor Castillo, Maria Vicenta
+Martínez Rodríguez, Maria
+Guerrero Troyano, Isabel
+Muñoz Núñez, Maria
+Gómez Gutiérrez, Patricia
+METODOLOGIES DOCENTS
+L'assignatura consta de classes en les que el professorat presenta els objectius d'aprenentatge relacionats amb els diferents
+continguts i posteriorment s'apliquen en la resolució d'exemples pràctics. S'afavoreix la participació activa de l'estudiantat durant la
+resolució dels casos pràctics, proposant un bon nombre de problemes numèrics i es motiva mitjançant propostes de casos reals
+relacionats amb l'àmbit de la química. A l'aula hi haurà activitats d'avaluació continuada, que es podran fer sense previ avís.
+Les practiques de laboratori són obligatòries i tot l'alumnat l'ha de fer en el grup en el qual està matriculat. S'inclourà una prova inicial
+oral, ràpida i individual, que demostri el coneixement del que es farà en el laboratori, a més de tests inicial i final i l'informe final.
+OBJECTIUS D'APRENENTATGE DE L'ASSIGNATURA
+L'objectiu general de l'assignatura és establir les bases químiques necessàries per interpretar les reacciones químiques més
+importants que tenen lloc en dissolució aquosa i per aplicar en l'àmbit de la Indústria Química i de la Tecnologia del Medi Ambient.
+Al finalitzar l'assignatura l'estudiantat ha de ser capaç de:
+1. Predir la reactivitat i estabilitat dels compostos químics inorgànics més comuns
+2. Escriure correctament les reaccions químiques diferenciant les que són en equilibri químic.
+3. Utilitzar les equacions corresponents al balanços de massa i de càrrega així com les constants termodinàmiques necessàries per
+interpretar els equilibris químics.
+4. Calcular les concentracions de les diferents espècies en dissolució aquosa per reaccions en equilibri: àcid-base, complexació,
+solubilitat i d'oxidació-reducció.
+5. Aplicar el càlcul dels sistemes en equilibri a exemples del medi ambient i la indústria química.
+Competències Específiques CE4: Capacidad para comprender y aplicar los principios de conocimientos básicos de la química general,
+química orgánica e inorgánica y sus aplicaciones en la ingeniería.
+Data: 24/11/2026 Pàgina: 2 / 5
+HORES TOTALS DE DEDICACIÓ DE L'ESTUDIANTAT
+Tipus Hores Percentatge
+Hores grup gran 54,0 90.00
+Hores grup petit 6,0 10.00
+Dedicació total: 60 h
+CONTINGUTS
+TEMA 1: Equilibri Químic
+Descripció:
+Constant d'equilibri. Principi de Le Chatelier. L'aigua com a dissolvent. Propietats de l'aigua. Electròlits. Equilibris químics en
+dissolució. Llei de Henry.
+Dedicació: 10h
+Grup gran/Teoria: 2h
+Grup mitjà/Pràctiques: 2h
+Aprenentatge autònom: 6h
+TEMA 2: Reaccions àcid-base
+Descripció:
+Definicions d'acidesa i basicitat, àcids i bases forts i dèbils. Descriptiva dels àcids i bases més utilitzats en la indústria. Reaccions
+àcid-base. Constant d'acidesa. Balanços de càrrega i matèria. Aplicacions dels equilibris àcid-base: mescles. Exemples d'interès
+mediambiental i industrial: La pluja àcida. Impacte del CO2.
+Dedicació: 40h
+Grup gran/Teoria: 7h
+Grup mitjà/Pràctiques: 6h
+Grup petit/Laboratori: 3h
+Aprenentatge autònom: 24h
+TEMA 3: Cinètica Quimica
+Descripció:
+Cinètica Química. Definicions. Ordre de reacció. Constant de velocitat. Equacions de velocitat.
+Dedicació: 15h
+Grup gran/Teoria: 3h
+Grup mitjà/Pràctiques: 3h
+Aprenentatge autònom: 9h
+Data: 24/11/2026 Pàgina: 3 / 5
+TEMA 4: Formació de complexes en dissolució
+Descripció:
+Especiació química en dissolució. Predominança. Alguns exemples. Equilibris de complexació. Constants de formació. Balanços de
+matèria. Grau de formació. Aplicacions mediambientals i industrials dels diagrames de fracció.
+Dedicació: 17h
+Grup gran/Teoria: 3h
+Grup mitjà/Pràctiques: 2h
+Grup petit/Laboratori: 2h
+Aprenentatge autònom: 10h
+TEMA 5: Dissolució i precipitació
+Descripció:
+Sòlids solubles i insolubles, solubilitat, producte de solubilitat. Equilibris de solubilitat: balanços de matèria. Aplicacions dels
+diagrames de solubilitat. Reaccions de precipitació i redissolució. Reaccions paral·leles.
+Dedicació: 32h
+Grup gran/Teoria: 6h
+Grup mitjà/Pràctiques: 6h
+Grup petit/Laboratori: 1h
+Aprenentatge autònom: 19h
+TEMA 6: Reaccions REDOX
+Descripció:
+Reaccions químiques en els alts forns. Oxidació, reducció, pe. Semireaccions i reaccions redox. Aplicacions de les reaccions redox
+(piles, bateries, electròlisi). Diagrames de Pourbaix. Aplicacions mediambientals.
+Dedicació: 31h
+Grup gran/Teoria: 6h
+Grup mitjà/Pràctiques: 5h
+Grup petit/Laboratori: 1h
+Aprenentatge autònom: 19h
+TEMA 7: Química Orgànica i aplicacions
+Descripció:
+Aplicacions de les reaccions orgàniques
+Dedicació: 5h
+Grup gran/Teoria: 2h
+Aprenentatge autònom: 3h
+Data: 24/11/2026 Pàgina: 4 / 5
+ACTIVITATS
+PROVA AVALUACIÓ CONTINUADA AC
+Descripció:
+Prova escrita sobre els continguts dels tema 4 i 5.
+Material:
+Apunts de teoria i exercicis resolts
+Dedicació: 1h
+Aprenentatge autònom: 1h
+Pràctiques de laboratori
+Descripció:
+Consisteixen a treballar experimentalment els conceptes explicats en classe: càlcul i variació del pH, dissolucions tampó,
+precipitació i complexació, desplaçament d'equilibris, ... i tot ells unit a l'experiència de la vida quotidiana.
+Material:
+Vídeos, tests, dossier, ...
+Lliurament:
+Prova oral inicial i informe de la pràctica final, a més de dos tests (inicial i final)
+Dedicació: 6h
+Grup petit/Laboratori: 6h
+Proves aleatòries a l'aula
+Descripció:
+Totes les setmanes es realitzaran activitats d'aprenentatge a l'aula. Poden ser individuals o en grup. Es pretén facilitar
+l'aprenentatge i la interacció
+Dedicació: 3h
+Grup gran/Teoria: 3h
+SISTEMA DE QUALIFICACIÓ
+Qualsevol acte de frau acadèmic, plagi, ús o tinença a l'abast de mitjans no autoritzats en qualsevol activitat d'avaluació comportarà
+la qualificació de zero (0) en la prova o lliurament afectat. A més, d'acord amb la normativa de la Universitat, la possible derivació
+dels fets per a l'obertura d'un expedient disciplinari implicarà que l'assignatura quedi en l'estat provisional de "pendent d'avaluació"
+fins a la resolució de l'expedient. La gestió d'aquestes incidències es desplega d’acord amb el Marc d'actuació per a la integritat
+acadèmica en l'avaluació de la UPC.
+La nota final (NF) serà:
+NF = màx. (0,20*EP + 0,18*PAC + 0,08*NPr + 0,08*PrA + 0,46*EF) i (0,08*NPr + 0,08*PrA + 0,84*EF)
+1) Nota d'avaluació continuada: PAC
+2) Examen Parcial: EP
+3) Nota pràctiques: NPr
+4) Nota Examen: EF
+5) Nota de les proves aleatòries a l'aula (perquè compti, mínim 80% d'elles realitzades): PrA
+La nota de reavaluació es calcularà comptabilitzant l'examen de reavaluació (95%) i les pràctiques (5%)
+Data: 24/11/2026 Pàgina: 5 / 5
+NORMES PER A LA REALITZACIÓ DE LES PROVES.
+Tant en les proves d'avaluació continuada com en els exàmens parcial i final, i en el de reavaluació, cal portar calculadora no
+programable. En cap cas no es pot disposar de cap tipus d'apunts ni de formulari. Les proves aleatòries de l'aula es poden fer en
+qualsevol moment que el professorat consideri oportú, dins de l'horari de teoria i problemes de l'assignatura. No s'ha d'avisar amb
+anticipació.
+BIBLIOGRAFIA
+Bàsica:
+- Silva, M.; Barbosa, M. Equilibrios iónicos y sus aplicaciones analíticas. Madrid: Síntesis, 2002. ISBN 8497560256.
+- Aguilar Sanjuán, Manuel. Introduccion a los equilibrios iónicos [en línia]. 2a ed. Barcelona: Reverte, 1999 [Consulta: 04/11/2025].
+Disponible  a:
+https://www-ingebook-com.recursos.biblioteca.upc.edu/ib/NPcd/IB_BooksVis?cod_primaria=1000187&codigo_libro=8080.  ISBN
+8429175504.
+- Chang, R.; Overby, J. Química [en línia]. 13th ed. México: McGraw-Hill/Intermericana Editores, S.A. de C.V., 2020 [Consulta:
+08/07/2025].  Disponible  a:
+https://www-ingebook-com.recursos.biblioteca.upc.edu/ib/NPcd/IB_BooksVis?cod_primaria=1000187&codigo_libro=10619.  ISBN
+9781456277161.
+Complementària:
+- Petrucci, R. H.; Herring, F. G.; Madura, J. D.; BIssonnette, C. Química general : principios y aplicaciones modernas [en línia]. 11th
+ed.  Madrid:  Pearson,  2017  [Consulta:  08/07/2025].  Disponible  a:
+https://www-ingebook-com.recursos.biblioteca.upc.edu/ib/NPcd/IB_BooksVis?cod_primaria=1000187&codigo_libro=6751.  ISBN
+9788490355336.
+- Atkins, P. W. [et al.]. Chemical principles : the quest for insight. 8th ed. New York: Macmillan Learning, 2023. ISBN
+9781319498498.
+RECURSOS
+Altres recursos:
+A la plataforma ATENEA s'inclourà més informació, relativa a pràciques de laboratori, problemes i qüestionaris, així com tests
+d'autoavaluació multi-resposta

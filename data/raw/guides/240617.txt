@@ -1,0 +1,192 @@
+Data: 15/10/2026 Pàgina: 1 / 5
+Guia docent
+240617 - 240617 - Validació del Disseny en Enginyeria
+Última modificació: 08/04/2026
+Unitat responsable: Escola Tècnica Superior d'Enginyeria Industrial de Barcelona
+Unitat que imparteix: 717 - DEGD - Departament d’Enginyeria Gràfica i de Disseny.
+Titulació: GRAU EN ENGINYERIA EN TECNOLOGIES INDUSTRIALS (Pla 2010). (Assignatura optativa).
+Curs: 2026 Crèdits ECTS: 4.5 Idiomes: Anglès
+PROFESSORAT
+Professorat responsable:
+Edgar Isaac Rivas Hernandez
+Altres:
+Edgar Isaac Rivas Hernandez
+COMPETÈNCIES DE LA TITULACIÓ A LES QUALS CONTRIBUEIX L'ASSIGNATURA
+Específiques:
+3. Capacitat de visió espaial i coneixement de les tècniques de representació gràfica, tant per mètodes tradicionals de geometria
+mètrica i geometria descriptiva, com mitjançant les aplicacions de disseny assistit per ordinador.
+4. Coneixement de la termodinàmica aplicada i transmissió de calor. Principis bàsics i la seva aplicació a la resolució de problemes
+d'enginyeria.
+5. Coneixement dels principis bàscis de la mecànica de fluids i la seva aplicació a la resolució de problemes en el camp de l'enginyeria.
+Càlcul de tuberies, canals i sistemes de fluids.
+6. Coneixement i utilització dels principis de teoria de circuits i màquines elèctriques.
+7. Coneixements aplicats d'enginyeria tèrmica.
+8. Coneixements bàsics sobre l'ús i programació d'ordinadors, sistemes operatius, bases de dades i programes informàtics amb
+aplicacions en enginyeria.
+9. Coneixements i capacitat pel càlcul i disseny d'estructures i construccions industrials.
+10. Coneixements i capacitats per aplicar els fonaments de l'elasticitat i resistència de materials al comportament de sòlids reals.
+11. Coneixements i capacitats per l'aplicació de l'enginyeria de materials.
+Transversals:
+1. APRENENTATGE AUTÒNOM: Detectar mancances en el propi coneixement i superar-les mitjançant la reflexió crítica i l'elecció de la
+millor actuació per ampliar aquest coneixement.
+2. ÚS SOLVENT DELS RECURSOS D'INFORMACIÓ: Gestionar l'adquisició, l'estructuració, l'anàlisi i la visualització de dades i informació
+de l'àmbit d'especialitat i valorar de forma crítica els resultats d'aquesta gestió.
+METODOLOGIES DOCENTS
+El curs es presencial(*) i eminentment pràctic, amb classes expositives i participativas amb un aprenentatge i posterior realització de
+diferents exercicis d'aplicació, realitzats amb ordinador amb el suport de un programa comercial de C.A.D.
+Les classes es donen a les classes informàtiques, amb una capacitat de 32 alumnes, una sessió setmanal de 3 hores. Un alumne per
+ordinador.
+Els enunciats dels exercicis a realitzar, estan en els apunts PRACTIQUES DEL CURS, en la web del Departament YIN - DEGE - SGO o al
+UPC Drive, i en el Campus Virtual ATENEA.
+(*) Excepte que, com a conseqüència de la crisi sanitària per causa de la Covid19, el curs s'hagi d'impartir de forma online mentre les
+condicions sanitàries no permetin fer-ho de manera presencial.
+Data: 15/10/2026 Pàgina: 2 / 5
+OBJECTIUS D'APRENENTATGE DE L'ASSIGNATURA
+Identificar i avaluar unes eines capaces d'aplicar i visualizar continguts, representar i simular processos i dissenys fets, principalment
+en darrers cursos. Mitjant el programa Solid Works i els seus móduls complementaris: Simulation, FloXpress,Routing.
+El objectiu es complementar mai substituir els continguts d'aquestes assignatures.
+Donar continuitat als coneixements que l'estudiant té del programa, relacionant-lo amb conceptes apresos posteriorment.
+Amb les aplicacions l'estudiant podrá incorporar aquests conceptes i assajos en els seus dissenys i calulari modificar les seves formes,
+dimensions, propietats i tipus de materials, optimitzant el procés de disseny. En última instància es tracta de procedir a la validació de
+dissenys d'enginyeria.
+Donar continüitat als coneixements que el estudiant té del programa, relacionant-lo amb procesos i conceptes apresos posteriorment.
+HORES TOTALS DE DEDICACIÓ DE L'ESTUDIANTAT
+Tipus Hores Percentatge
+Hores grup mitjà 45,0 40.00
+Hores aprenentatge autònom 67,5 60.00
+Dedicació total: 112.5 h
+CONTINGUTS
+Simulation. Análisi estátic. Analisi de pandeig, vigues, estructures.
+Descripció:
+F.E.A. Introducció. Propietats mecániques. Etapes d'un análisi. Materials. Subjeccions. Cargues externes. Mallats. Solucions
+adaptatives. Tresats. Diagrames. Factor de securetat. Contactes. Conectors. Soldadura.
+Competències relacionades:
+CETI3. Coneixements i capacitats per aplicar els fonaments de l'elasticitat i resistència de materials al comportament de sòlids
+reals.
+CE3. Coneixements bàsics sobre l'ús i programació d'ordinadors, sistemes operatius, bases de dades i programes informàtics amb
+aplicacions en enginyeria.
+CETI5. Coneixements i capacitats per l'aplicació de l'enginyeria de materials.
+06 URI. ÚS SOLVENT DELS RECURSOS D'INFORMACIÓ: Gestionar l'adquisició, l'estructuració, l'anàlisi i la visualització de dades i
+informació de l'àmbit d'especialitat i valorar de forma crítica els resultats d'aquesta gestió.
+07 AAT. APRENENTATGE AUTÒNOM: Detectar mancances en el propi coneixement i superar-les mitjançant la reflexió crítica i
+l'elecció de la millor actuació per ampliar aquest coneixement.
+Dedicació: 25h 30m
+Grup mitjà/Pràctiques: 10h
+Aprenentatge autònom: 15h 30m
+Data: 15/10/2026 Pàgina: 3 / 5
+Análisi de bandeix. Bigues. Estructures. Análisi estàtic. Etapes del anàlisi. Conectors i soldadura.
+Descripció:
+Análisi de bandeix. Etapes d'analisi. Miembros estructurales.. Creació d'estructures. Caps d'armadura.
+Competències relacionades:
+CETI3. Coneixements i capacitats per aplicar els fonaments de l'elasticitat i resistència de materials al comportament de sòlids
+reals.
+CEM4. Coneixements i capacitat pel càlcul i disseny d'estructures i construccions industrials.
+CE5. Capacitat de visió espaial i coneixement de les tècniques de representació gràfica, tant per mètodes tradicionals de
+geometria mètrica i geometria descriptiva, com mitjançant les aplicacions de disseny assistit per ordinador.
+CETI5. Coneixements i capacitats per l'aplicació de l'enginyeria de materials.
+06 URI. ÚS SOLVENT DELS RECURSOS D'INFORMACIÓ: Gestionar l'adquisició, l'estructuració, l'anàlisi i la visualització de dades i
+informació de l'àmbit d'especialitat i valorar de forma crítica els resultats d'aquesta gestió.
+07 AAT. APRENENTATGE AUTÒNOM: Detectar mancances en el propi coneixement i superar-les mitjançant la reflexió crítica i
+l'elecció de la millor actuació per ampliar aquest coneixement.
+Dedicació: 20h
+Grup mitjà/Pràctiques: 8h
+Aprenentatge autònom: 12h
+Anàlisi de caiguda,Fatiga. Estudi de disseny.
+Descripció:
+Estudi de caiguda. Etapes d'analisi. Estudi de fatiga. Etapas d 'analisi. Fatiga d'un eix. Fatiga de varis successos. Definició de
+propietats i variables. Procés d'optimització. Visualització de resultats.
+Competències relacionades:
+CETI3. Coneixements i capacitats per aplicar els fonaments de l'elasticitat i resistència de materials al comportament de sòlids
+reals.
+CE3. Coneixements bàsics sobre l'ús i programació d'ordinadors, sistemes operatius, bases de dades i programes informàtics amb
+aplicacions en enginyeria.
+CE5. Capacitat de visió espaial i coneixement de les tècniques de representació gràfica, tant per mètodes tradicionals de
+geometria mètrica i geometria descriptiva, com mitjançant les aplicacions de disseny assistit per ordinador.
+CETI5. Coneixements i capacitats per l'aplicació de l'enginyeria de materials.
+06 URI. ÚS SOLVENT DELS RECURSOS D'INFORMACIÓ: Gestionar l'adquisició, l'estructuració, l'anàlisi i la visualització de dades i
+informació de l'àmbit d'especialitat i valorar de forma crítica els resultats d'aquesta gestió.
+07 AAT. APRENENTATGE AUTÒNOM: Detectar mancances en el propi coneixement i superar-les mitjançant la reflexió crítica i
+l'elecció de la millor actuació per ampliar aquest coneixement.
+Dedicació: 34h 30m
+Grup mitjà/Pràctiques: 14h 30m
+Aprenentatge autònom: 20h
+Data: 15/10/2026 Pàgina: 4 / 5
+FloXpress. Recipients a pressió. Temperatura.
+Descripció:
+Estudi estàtic. Pressió interna. Gravetat. Estudi térmic. FlowXpress. Entrades i sortides de fluits. Idoineteat de geometria.
+Condicions de contorn. Simulació.
+Competències relacionades:
+CETI3. Coneixements i capacitats per aplicar els fonaments de l'elasticitat i resistència de materials al comportament de sòlids
+reals.
+CE3. Coneixements bàsics sobre l'ús i programació d'ordinadors, sistemes operatius, bases de dades i programes informàtics amb
+aplicacions en enginyeria.
+CETI2. Coneixements aplicats d'enginyeria tèrmica.
+CE8. Coneixement dels principis bàscis de la mecànica de fluids i la seva aplicació a la resolució de problemes en el camp de
+l'enginyeria. Càlcul de tuberies, canals i sistemes de fluids.
+CE7. Coneixement de la termodinàmica aplicada i transmissió de calor. Principis bàsics i la seva aplicació a la resolució de
+problemes d'enginyeria.
+CETI5. Coneixements i capacitats per l'aplicació de l'enginyeria de materials.
+06 URI. ÚS SOLVENT DELS RECURSOS D'INFORMACIÓ: Gestionar l'adquisició, l'estructuració, l'anàlisi i la visualització de dades i
+informació de l'àmbit d'especialitat i valorar de forma crítica els resultats d'aquesta gestió.
+07 AAT. APRENENTATGE AUTÒNOM: Detectar mancances en el propi coneixement i superar-les mitjançant la reflexió crítica i
+l'elecció de la millor actuació per ampliar aquest coneixement.
+Dedicació: 16h
+Grup mitjà/Pràctiques: 6h
+Aprenentatge autònom: 10h
+Routing electric. Pipping. Superficies avançades.
+Descripció:
+Inserció d'elements normalitzats eléctrics. Tipus de cablejat. Bifurcacions. Crear sistemes de canonades. Edició. Inserció
+d'elements.
+Competències relacionades:
+CETI3. Coneixements i capacitats per aplicar els fonaments de l'elasticitat i resistència de materials al comportament de sòlids
+reals.
+CE3. Coneixements bàsics sobre l'ús i programació d'ordinadors, sistemes operatius, bases de dades i programes informàtics amb
+aplicacions en enginyeria.
+CE10. Coneixement i utilització dels principis de teoria de circuits i màquines elèctriques.
+CE8. Coneixement dels principis bàscis de la mecànica de fluids i la seva aplicació a la resolució de problemes en el camp de
+l'enginyeria. Càlcul de tuberies, canals i sistemes de fluids.
+CE5. Capacitat de visió espaial i coneixement de les tècniques de representació gràfica, tant per mètodes tradicionals de
+geometria mètrica i geometria descriptiva, com mitjançant les aplicacions de disseny assistit per ordinador.
+CETI5. Coneixements i capacitats per l'aplicació de l'enginyeria de materials.
+06 URI. ÚS SOLVENT DELS RECURSOS D'INFORMACIÓ: Gestionar l'adquisició, l'estructuració, l'anàlisi i la visualització de dades i
+informació de l'àmbit d'especialitat i valorar de forma crítica els resultats d'aquesta gestió.
+07 AAT. APRENENTATGE AUTÒNOM: Detectar mancances en el propi coneixement i superar-les mitjançant la reflexió crítica i
+l'elecció de la millor actuació per ampliar aquest coneixement.
+Dedicació: 16h
+Grup mitjà/Pràctiques: 6h
+Aprenentatge autònom: 10h
+Data: 15/10/2026 Pàgina: 5 / 5
+SISTEMA DE QUALIFICACIÓ
+Qualsevol acte de frau acadèmic, plagi, ús o tinença a l'abast de mitjans no autoritzats en qualsevol activitat d'avaluació comportarà
+la qualificació de zero (0) en la prova o lliurament afectat. A més, d'acord amb la normativa de la Universitat, la possible derivació
+dels fets per a l'obertura d'un expedient disciplinari implicarà que l'assignatura quedi en l'estat provisional de "pendent d'avaluació"
+fins a la resolució de l'expedient. La gestió d'aquestes incidències es desplega d’acord amb el Marc d'actuació per a la integritat
+acadèmica en l'avaluació de la UPC.
+Nota curs = 0,4 Nota promitg exercicis setmanals + 0,6 Nota treball i presentació final.
+La nota d'aprovat será > ó = 4,95
+NORMES PER A LA REALITZACIÓ DE LES PROVES.
+L'alumne té una setmana de temps després de la classe corresponent, per enviai obligatoriament els arxius de la sessió a través de
+les tasques , creades dins del curs al Campus Virtual Atenea, tenint en compte que cada tasca només es pot depositar en un sol
+enviament. Si el arxiu es molt extens es pot comprimir (zip, rar).
+Cada estudiant seleccionarà un disseny d'enginyeria i desenvoluparà complet el procés d'anàlisi i validació del disseny. Aquest treball
+es presentarà en format INFORME i POWER POINT a la fi de el curs.
+La no presentació de les práctiques realitzades ó el treball final i si el treball no es estrictament personal, implicará que la Nota curs
+sigui = 0.
+BIBLIOGRAFIA
+Bàsica:
+- Bertoline, Gary R. Technical graphics communication. 3rd ed. Boston: McGraw-Hill, 2009. ISBN 9781853175275.
+- Gómez González Sergio. Solid works simulation. Madrid: Ra-Ma, 2010. ISBN 9788499640068.
+- Gómez González Sergio, Sergio. Solid Works Práctico II. 1a. Barcelona: Marcombo, 2008. ISBN 9788426718013.
+- Félez, Jesús; Martínez, Ma. Luisa. Ingeniería gráfica y diseño. Madrid: Síntesis, 2008. ISBN 9788497564991.
+Complementària:
+- AENOR. Normas UNE Dibujo Técnico. 4a ed. Madrid: AENOR, 1997. ISBN 8481430528.
+- Sergio, Gómez, González. SolidWorks Office Professional. Barcelona: Marcombo, 2008. ISBN 9788426714589.
+- Chevalier, A. Dibujo Industrial. 1a. Barcelona: Montaner y Simón, 1979. ISBN 8427404425.
+- Bogoliubov, S. Dibujo técnico. Moscú: Mir, 1988. ISBN 5030006079.
+RECURSOS
+Material informàtic:
+- S.G.O.. Intranet UPC, ATENEA
+Enllaç web:
+- PRACTIQUES DEL CURS. Xarxa de la E.T.S.E.I.B.; Q:DOCS\EGE\SGO
+Altres recursos:
+SolidWorks Simulation Training. Dassault Systèmes SW Corp. Concord, MA, 2011. Nº SERIE:2480966140-ESP0002

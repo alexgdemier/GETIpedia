@@ -1,0 +1,123 @@
+Data: 10/10/2026 Pàgina: 1 / 4
+Guia docent
+240131 - 240131 - Equacions Diferencials
+Última modificació: 19/06/2026
+Unitat responsable: Escola Tècnica Superior d'Enginyeria Industrial de Barcelona
+Unitat que imparteix: 749 - MAT - Departament de Matemàtiques.
+Titulació: GRAU EN ENGINYERIA EN TECNOLOGIES INDUSTRIALS (Pla 2010). (Assignatura obligatòria).
+Curs: 2026 Crèdits ECTS: 6.0 Idiomes: Català, Castellà
+PROFESSORAT
+Professorat responsable: Lazaro Ochoa, Jose Tomas
+Huguet Casades, Gemma
+Altres:
+COMPETÈNCIES DE LA TITULACIÓ A LES QUALS CONTRIBUEIX L'ASSIGNATURA
+Específiques:
+1. Capacitat per la resolució dels problemes matemàtics que poden plantejar-se en l'enginyeria. Aptitud per aplicar els coneixements
+sobre: àlgebra lineal; geometria; geometria diferencial; càlcul diferencial i integral; equacions diferencials i en derivades parcials;
+mètodes numèrics; algorítmica numèrica; estadística i optimització.
+METODOLOGIES DOCENTS
+L'assignatura consta, aproximadament, de 2 hores a la setmana de classes expositives (classes magistrals) i 2 hores de resolució de
+problemes.
+OBJECTIUS D'APRENENTATGE DE L'ASSIGNATURA
+Un cop finalitzada l'assignatura, l'estudiant ha de ser capaç de:
+* aplicar correctament els teoremes fonamentals del Càlcul Vectorial
+* resoldre, classificar i dibuixar el croquis de sistemes d'EDOs lineals a coeficients constants 2D i 3D
+* aplicar eines per determinar l'estabilitat en alguns sistemes d'EDOs no lineals
+* resoldre algunes EDPs bàsiques (ones, calor, Laplace/Poisson, etc)
+* usar software per obtenir aproximacions numèriques en problemes dels apartats anteriors
+HORES TOTALS DE DEDICACIÓ DE L'ESTUDIANTAT
+Tipus Hores Percentatge
+Hores grup gran 60,0 40.00
+Hores aprenentatge autònom 90,0 60.00
+Dedicació total: 150 h
+Data: 10/10/2026 Pàgina: 2 / 4
+CONTINGUTS
+Equacions Diferencials Ordinàries (EDOs)
+Descripció:
+Problemes de valors inicials i de valor a la frontera. Estabilitat i classificació de sistemes lineals a coeficients constants. Estabilitat
+de sistemes no lineals. Modelització.
+Competències relacionades:
+CE1. Capacitat per la resolució dels problemes matemàtics que poden plantejar-se en l'enginyeria. Aptitud per aplicar els
+coneixements sobre: àlgebra lineal; geometria; geometria diferencial; càlcul diferencial i integral; equacions diferencials i en
+derivades parcials; mètodes numèrics; algorítmica numèrica; estadística i optimització.
+Dedicació: 60h
+Grup gran/Teoria: 12h
+Grup mitjà/Pràctiques: 12h
+Aprenentatge autònom: 36h
+Equacions en Derivades Parcials (EDPs)
+Descripció:
+Equacions d'ones, de la calor i de Laplace/Poisson. Lleis de conservació. Fórmula de D'Alembert. Separació de variables.
+Competències relacionades:
+CE1. Capacitat per la resolució dels problemes matemàtics que poden plantejar-se en l'enginyeria. Aptitud per aplicar els
+coneixements sobre: àlgebra lineal; geometria; geometria diferencial; càlcul diferencial i integral; equacions diferencials i en
+derivades parcials; mètodes numèrics; algorítmica numèrica; estadística i optimització.
+Dedicació: 25h
+Grup gran/Teoria: 5h
+Grup mitjà/Pràctiques: 5h
+Aprenentatge autònom: 15h
+Càlcul Vectorial (CV)
+Descripció:
+Integració de funcions i camps vectorials sobre corbes i superfícies. Teoremes integrals: Newton-Leibniz, Green, Gauss i Stokes.
+Competències relacionades:
+CE1. Capacitat per la resolució dels problemes matemàtics que poden plantejar-se en l'enginyeria. Aptitud per aplicar els
+coneixements sobre: àlgebra lineal; geometria; geometria diferencial; càlcul diferencial i integral; equacions diferencials i en
+derivades parcials; mètodes numèrics; algorítmica numèrica; estadística i optimització.
+Dedicació: 65h
+Grup gran/Teoria: 13h
+Grup mitjà/Pràctiques: 13h
+Aprenentatge autònom: 39h
+Data: 10/10/2026 Pàgina: 3 / 4
+SISTEMA DE QUALIFICACIÓ
+Qualsevol acte de frau acadèmic, plagi, ús o tinença a l'abast de mitjans no autoritzats en qualsevol activitat d'avaluació comportarà
+la qualificació de zero (0) en la prova o lliurament afectat. A més, d'acord amb la normativa de la Universitat, la possible derivació
+dels fets per a l'obertura d'un expedient disciplinari implicarà que l'assignatura quedi en l'estat provisional de "pendent d'avaluació"
+fins a la resolució de l'expedient. La gestió d'aquestes incidències es desplega d’acord amb el Marc d'actuació per a la integritat
+acadèmica en l'avaluació de la UPC.
+L'avaluació consta de: un examen parcial (EP), un examen final (EF) i unes pràctiques realitzades amb matlab (M). La data dels
+exàmens EP i EF, està fixada per l'Escola, publicada al calendari oficial (usualment dins de períodes sense classes).
+Per contra, la (o les) data (dates) de la part de pràctiques (M) serà fixada per l'equip de l'assignatura i es publicarà a Atenea amb
+prou antelació.
+L'examen parcial no elimina matèria, de forma que l'examen final contindrà preguntes de la matèria de tot el curs.
+La nota final de l'assignatura és calcularà usant la següent fórmula: NF = màxim { 0.35*EP+0.55*EF+0.1*M, 0.9*EF + 0.1*M } +
+NPart,
+on NPart és la Nota de participació, definida de la següent manera: a criteri del professor/a del grup, hi haurà una nota extra,
+opcional, que podria suposar un increment a la nota final de l'assignatura de fins a 0.5 punts. Aquesta nota es basarà en la
+participació activa de l'alumnat a classe, resolució de problemes proposats i altres activitats que es considerin convenient avaluar.
+L'examen de reavaluació (R) consta d'una sola prova que substitueix la nota final del curs. Per a ella no es tindrà en compte cap de
+les notes anteriors: EP, EF, M i NPart. La nota final de la reavaluació serà el mínim entre la nota de l'examen de reavaluació i 7, és a
+dir:
+nota_reava=min{ 7, nota examen reava}. La nota final que quedaria a l'alumne/a seria max{NF, nota_reava})
+La notes de Pràctiques (M) i de participació (NPart) no es conserven d'un quadrimestre a un altre.
+En tots els exàmens, d'acord amb la normativa de l'escola, l'equip de l'assignatura es reserva el dret de validar l'autoria d'un examen
+escrit mitjançant una prova oral.
+NORMES PER A LA REALITZACIÓ DE LES PROVES.
+L'ús de formulari o no (i les seves característisques) als exàmens parcial i final, s'anunciarà durant les primeres setmanes de curs a
+Atenea.
+Per a les proves de pràctiques s'indicarà també, prèviament, el material permès.
+En cap dels exàmens no es permet l'ús de calculadora, taula de primitives o altres taules, ni (menys encara) telèfons mòbils o
+qualsevol dispositiu que pugui emetre i rebre senyals externs. L'ús d'eines d'IA als exàmens i proves de pràctiques - si no es diu
+explícitament el contrari - està totalment prohibit.
+No es permeten canvis de grup fora de la matrícula oficial.
+BIBLIOGRAFIA
+Bàsica:
+- P. Pascual (ed.) et al. Càlcul integral per a enginyers [en línia]. Barcelona: UPC, 2002 [Consulta: 07/04/2017]. Disponible a:
+http://hdl.handle.net/2099.3/36742. ISBN 8483016273.
+- Zill, Dennis G. Ecuaciones diferenciales con aplicaciones de modelado. 11a ed. México: Cengage Learning Editores, 2018. ISBN
+9786075266312.
+Complementària:
+- Larson, Ron ; Edwards, Bruce. Cálculo. 10ª ed.. México DF: Cengage Learning, 2016. ISBN 9786075220154.
+- Marsden, Jerrold E.; Tromba, Anthony J. Cálculo vectorial [en línia]. 6a ed. Madrid: Pearson, 2018 [Consulta: 17/07/2025].
+Disponible  a:
+https://www-ingebook-com.recursos.biblioteca.upc.edu/ib/NPcd/IB_BooksVis?cod_primaria=1000187&codigo_libro=7634.  ISBN
+9788490355787.
+- Borrelli, Robert L.; Coleman, Courtney S. Ecuaciones diferenciales : una perspectiva de modelación. México: Oxford University Press,
+cop. 2002. ISBN 9706136118.
+- M. Tenenbaum i H. Pollard. Ordinary differential equations: an elementary textbook for students of mathematics, engineering, and
+Data: 10/10/2026 Pàgina: 4 / 4
+the sciences. New York: Dover, 1985. ISBN 0486649407.
+- Quarteroni, Alfio, F. Saleri. Cálculo científico con MATLAB y Octave [en línia]. Milano: Springer, 2006 [Consulta: 17/07/2025].
+Disponible a: https://link-springer-com.recursos.biblioteca.upc.edu/book/10.1007/978-88-470-0504-4. ISBN 9788847005037.
+RECURSOS
+Altres recursos:
+Al web https://web.mat.upc.edu/etseib/ed/ es troba gran part del material que es segueix a l'assignatura, tot i que hi ha alguns
+temes que no hi apareixen i que es cobreixen amb els apunts de classe.

@@ -1,0 +1,120 @@
+Data: 06/09/2026 Pàgina: 1 / 4
+Guia docent
+240629 - 240629 - Dinàmica Computacional de Fluids
+Última modificació: 08/04/2026
+Unitat responsable: Escola Tècnica Superior d'Enginyeria Industrial de Barcelona
+Unitat que imparteix: 729 - MF - Departament de Mecànica de Fluids.
+Titulació: GRAU EN ENGINYERIA EN TECNOLOGIES INDUSTRIALS (Pla 2010). (Assignatura optativa).
+Curs: 2026 Crèdits ECTS: 4.5 Idiomes: Anglès
+PROFESSORAT
+Professorat responsable: FRANCESC XAVIER ESCALER PUIGORIOL
+Altres: FRANCESC XAVIER ESCALER PUIGORIOL
+CAPACITATS PRÈVIES
+Fonaments de la Mecànica de Fluids
+COMPETÈNCIES DE LA TITULACIÓ A LES QUALS CONTRIBUEIX L'ASSIGNATURA
+Transversals:
+1. COMUNICACIÓ EFICAÇ ORAL I ESCRITA: Comunicar-se de forma oral i escrita amb altres persones sobre els resultats de
+l'aprenentatge, de l'elaboració del pensament i de la presa de decisions; participar en debats sobre temes de la pròpia especialitat.
+METODOLOGIES DOCENTS
+Aquesta assignatura s'impartirà a l'aula d'informàtica on el professor realitzarà classes amb parts expositives combinades amb parts
+pràctiques. Les classes expositives serviran per explicar els continguts de la matèria i comentar-los amb els alumnes. Les classes de
+pràctiques seran sessions guiades on els alumnes utilitzaran de forma activa les eines de simulació numèrica disponibles a l'aula per
+resoldre diferents problemes. Els resultats de les simulacions realitzades en grups petits o individualment es discutiran de forma
+conjunta entre tots els alumnes.
+OBJECTIUS D'APRENENTATGE DE L'ASSIGNATURA
+L'objectiu de l'assignatura és introduir a l'estudiant no iniciat en la filosofia i les aplicacions del CFD. Es pretén que l'estudiant sàpiga
+aplicar el procediment adequat per poder realitzar una simulació numèrica d'un flux amb un software comercial. A partir de la
+discussió de casos pràctics, l'estudiant haurà de ser capaç d'avaluar la validesa dels resultats obtinguts en base als seus coneixements
+de la mecànica de fluids i a resultats experimentals. Concretament, l'estudiant ha de:
+- Comprendre les equacions fonamentals de la Mecànica de Fluids.
+- Familiaritzar-se amb el vocabulari d'aquesta disciplina.
+- Conèixer les diferents fases per resoldre un problema estàndard de simulació d'un flux.
+- Aprendre a utilitzar un software comercial per simular numèricament un flux al voltant d'un cos o per l'interior de una conducció.
+- Ser capaç de resoldre diversos casos pràctics i avaluar-ne la seva validesa.
+Data: 06/09/2026 Pàgina: 2 / 4
+HORES TOTALS DE DEDICACIÓ DE L'ESTUDIANTAT
+Tipus Hores Percentatge
+Hores grup gran 45,0 40.00
+Hores aprenentatge autònom 67,5 60.00
+Dedicació total: 112.5 h
+CONTINGUTS
+- INTRODUCCIÓ AL CFD
+Dedicació: 15h
+Grup gran/Teoria: 3h
+Grup mitjà/Pràctiques: 3h
+Aprenentatge autònom: 9h
+- APLICACIÓ DEL CFD. CASOS PRÀCTICS
+Dedicació: 37h 30m
+Grup gran/Teoria: 7h 30m
+Grup mitjà/Pràctiques: 7h 30m
+Aprenentatge autònom: 22h 30m
+- MODELS DE TURBULÈNCIA. CAPA LÍMIT
+Dedicació: 30h
+Grup gran/Teoria: 3h
+Grup mitjà/Pràctiques: 9h
+Aprenentatge autònom: 18h
+- SIMULACIONS NO ESTACIONÀRIES. VORTEXS VON KÁRMÁN
+Dedicació: 30h
+Grup gran/Teoria: 3h
+Grup mitjà/Pràctiques: 9h
+Aprenentatge autònom: 18h
+ACTIVITATS
+INFORMES CASOS PRÀCTICS
+Dedicació: 15h
+Aprenentatge autònom: 15h
+Data: 06/09/2026 Pàgina: 3 / 4
+SIMULACIÓ CAPA LÍMIT EN PLACA PLANA
+Dedicació: 15h
+Aprenentatge autònom: 15h
+SIMULACIÓ DESPRENIMENT VORTEXS VON KÁRMÁN
+Dedicació: 15h
+Aprenentatge autònom: 15h
+ASSISTÈNCIA I PARTICIPACIÓ A L'AULA
+Competències relacionades:
+04 COE. COMUNICACIÓ EFICAÇ ORAL I ESCRITA: Comunicar-se de forma oral i escrita amb altres persones sobre els resultats de
+l'aprenentatge, de l'elaboració del pensament i de la presa de decisions; participar en debats sobre temes de la pròpia
+especialitat.
+Dedicació: 22h 30m
+Grup mitjà/Pràctiques: 22h 30m
+SISTEMA DE QUALIFICACIÓ
+Qualsevol acte de frau acadèmic, plagi, ús o tinença a l'abast de mitjans no autoritzats en qualsevol activitat d'avaluació comportarà
+la qualificació de zero (0) en la prova o lliurament afectat. A més, d'acord amb la normativa de la Universitat, la possible derivació
+dels fets per a l'obertura d'un expedient disciplinari implicarà que l'assignatura quedi en l'estat provisional de "pendent d'avaluació"
+fins a la resolució de l'expedient. La gestió d'aquestes incidències es desplega d’acord amb el Marc d'actuació per a la integritat
+acadèmica en l'avaluació de la UPC.
+Nota final = 0.25*nota examen final + 0.25*nota informes tutorials + 0.25*nota treball grup +0.25*nota participació a l'aula
+Durant el quadrimestre de primavera del curs 2019-2020, i com a conseqüència de la crisi sanitària per causa de la Covid19, el
+mètode de qualificació serà en base a:
+NOTA FINAL = 0.25*nota examen final + 0. 5*nota lliurables ATENEA + 0.25*nota participació a classes
+NORMES PER A LA REALITZACIÓ DE LES PROVES.
+Per aprovar, cal tenir una nota diferent de cero en tres de les quatre qualificacions parcials.
+BIBLIOGRAFIA
+Bàsica:
+- Anderson, John Dale ; David, John. Computational fluid dynamics. New York: McGraw-Hill, cop. 1995. ISBN 0070016852.
+- White, F.M. Mecánica de fluidos [en línia]. 6a ed. Madrid: McGraw-Hill, cop. 2008 [Consulta: 01/09/2026]. Disponible a:
+https://www-ingebook-com.recursos.biblioteca.upc.edu/ib/NPcd/IB_BooksVis?cod_primaria=1000187&codigo_libro=4144.  ISBN
+9788448166038.
+- Potter, Merle C.; Wiggert, David C ; Ramadan, Bassem. Mecánica de Fluidos. 4a ed. México: Cengage, 2015. ISBN 9786075194509.
+- Çencel, Yunus A.; Cimbala, John M. Mecánica de fluidos : fundamentos y aplicaciones [en línia]. 4a ed. México: McGraw-Hill, 2018
+[Consulta:  01/09/2026].  Disponible  a:
+https://www-ingebook-com.recursos.biblioteca.upc.edu/ib/NPcd/IB_BooksVis?cod_primaria=1000187&codigo_libro=8102.  ISBN
+9781456260941.
+Data: 06/09/2026 Pàgina: 4 / 4
+Complementària:
+- Petrila, Titus; Trif, Damian. Basics of fluid mechanics and introduction to computational fluid dynamics [en línia]. 1st ed. New York:
+Springer, 2005 [Consulta: 10/07/2025]. Disponible a: https://link-springer-com.recursos.biblioteca.upc.edu/book/10.1007/b102528.
+ISBN 1402078927.
+- Hoffman, Klaus A. ; Chiang, Steve T. Computational fluid dynamics for engineers. 3rd ed. Wichita, Kansas: Engineering Education
+System, 1998. ISBN 0962373117.
+- Pozrikidis, C. Introduction to theoretical and computational fluid dynamics [en línia]. second edition. New York: Oxford University
+Press,  2011  [Consulta:  01/09/2026].  Disponible  a:
+https://ebookcentral-proquest-com.recursos.biblioteca.upc.edu/lib/upcatalunya-ebooks/detail.action?pq-origsite=primo&docID=1043
+138. ISBN 9780199909124.
+- Hirsch, Charles. Numerical computation of internal and external flows [en línia]. 2nd ed. Oxford: Elsevier/Butterworth-Heinemann,
+2007 [Consulta: 30/06/2025]. Disponible a: http://www.sciencedirect.com/science/book/9780750665940. ISBN 0471923850.
+- Peyret, Roger, ed.. Handbook of computational fluid mechanics. San Diego: Academic Press, 2000. ISBN 0125322003.
+- Anderson, Dale Arden [ i 4 més]. Computational fluid mechanics and heat transfer. 4th ed. Boca Raton, FL: CRC Press, 2021. ISBN
+9780815357124.
+RECURSOS
+Altres recursos:
+Documentació a ATENEA de l'assignatura

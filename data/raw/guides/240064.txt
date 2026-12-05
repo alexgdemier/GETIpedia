@@ -1,0 +1,249 @@
+Data: 26/11/2026 Pàgina: 1 / 7
+Guia docent
+240064 - 240064 - Projecte II
+Última modificació: 19/06/2026
+Unitat responsable: Escola Tècnica Superior d'Enginyeria Industrial de Barcelona
+Unitat que imparteix: 758 - EPC - Departament d'Enginyeria de Projectes i de la Construcció.
+707 - ESAII - Departament d'Enginyeria de Sistemes, Automàtica i Informàtica Industrial.
+724 - MMT - Departament de Màquines i Motors Tèrmics.
+712 - EM - Departament d'Enginyeria Mecànica.
+702 - CEM - Departament de Ciència i Enginyeria de Materials.
+737 - RMEE - Departament de Resistència de Materials i Estructures a l'Enginyeria.
+715 - EIO - Departament d'Estadística i Investigació Operativa.
+713 - EQ - Departament d'Enginyeria Química.
+709 - DEE - Departament d'Enginyeria Elèctrica.
+710 - EEL - Departament d'Enginyeria Electrònica.
+729 - MF - Departament de Mecànica de Fluids.
+732 - OE - Departament d'Organització d'Empreses.
+748 - FIS - Departament de Física.
+Titulació: GRAU EN ENGINYERIA EN TECNOLOGIES INDUSTRIALS (Pla 2010). (Assignatura obligatòria).
+Curs: 2026 Crèdits ECTS: 3.0 Idiomes: Català, Castellà
+PROFESSORAT
+Professorat responsable: Jordi Nebot, Lluïsa
+Altres: Asensio Arjona, Sergio
+Bolea Monte, Yolanda
+Calero Martínez, José Antonio
+de Blas del Hoyo, Alfredo
+Eguía Gómez, José Luis
+Fernández Franco, Xavier
+Fernández Pacheco, Víctor Manuel
+Gamarra Montes, Ana
+Rodríguez Montañés, Rosa
+Suescun Pérez, Iolanda
+COMPETÈNCIES DE LA TITULACIÓ A LES QUALS CONTRIBUEIX L'ASSIGNATURA
+Transversals:
+1. APRENENTATGE AUTÒNOM: Detectar mancances en el propi coneixement i superar-les mitjançant la reflexió crítica i l'elecció de la
+millor actuació per ampliar aquest coneixement.
+2. COMUNICACIÓ EFICAÇ ORAL I ESCRITA: Comunicar-se de forma oral i escrita amb altres persones sobre els resultats de
+l'aprenentatge, de l'elaboració del pensament i de la presa de decisions; participar en debats sobre temes de la pròpia especialitat.
+3. TREBALL EN EQUIP: Ser capaç de treballar com a membre d'un equip, ja sigui com un membre més, o realitzant tasques de
+direcció amb la finalitat de contribuir a desenvolupar projectes amb pragmatisme i sentit de la responsabilitat, tot assumint
+compromisos considerant els recursos disponibles.
+4. ÚS SOLVENT DELS RECURSOS D'INFORMACIÓ: Gestionar l'adquisició, l'estructuració, l'anàlisi i la visualització de dades i informació
+de l'àmbit d'especialitat i valorar de forma crítica els resultats d'aquesta gestió.
+METODOLOGIES DOCENTS
+La major part de les classes es desenvoluparà en base a activitats pràctiques dirigides on l'estudiantat treballarà en grup amb la
+tutorització del seu professor o professora. No obstant, també es seguiran classes expositives, sobretot, al principi del curs.
+Data: 26/11/2026 Pàgina: 2 / 7
+OBJECTIUS D'APRENENTATGE DE L'ASSIGNATURA
+L'assignatura pretén aconseguir un quàdruple impacte:
+1 - Iniciació a la planificació i gestió de projectes d'enginyeria.
+2 - Coneixement i aplicació de criteris de disseny: usuaris, servei.
+2 - Consolidació i aplicació dels coneixements prèviament adquirits.
+3 - Adquisició de competències genèriques:
+- Comunicació eficaç oral i escrita
+- Aprenentatge autònom
+- Treball en equip
+- Ús solvent dels recursos d'informació
+Resultat de l'aprenentatge:
+- Planifica i porta a terme una presentació oral limitada en el temps, respon de manera adequada a les qüestions formulades i redacta
+correctament texts tècnics de nivell mitjà.
+- És capaç d'aprendre de forma autònoma nous coneixements i tècniques adequades per a la concepció i el desenvolupament de
+sistemes complexes dins dels àmbits de l'enginyeria industrial.
+- Identifica la seva aportació al grup de treball, es responsabilitza del seu assoliment i afavoreix l'èxit del col·lectiu. Es capaç de liderar
+una sessió de treball en grup.
+- Utilitza correctament aplicacions de comunicació i informàtiques (ofimàtiques, bases de dades, visualització, etc.) com eina de
+comunicació del projecte
+- Sap plantejar preguntes per agilitzar la cerca de recursos bibliogràfics o d'informació relacionada amb l'enginyeria industrial.
+- Es capaç de planificar i controlar la gestió d'un projecte a nivell d'iniciació.
+HORES TOTALS DE DEDICACIÓ DE L'ESTUDIANTAT
+Tipus Hores Percentatge
+Hores aprenentatge autònom 45,0 60.00
+Hores grup petit 30,0 40.00
+Dedicació total: 75 h
+CONTINGUTS
+Grup 11 - Dilluns - 12h - 14h - Aula 5.5
+Descripció:
+Millores aerodinàmiques d'un turisme de sèrie
+Professor: Víctor Manuel Fernández - Mecànica de Fluids
+L'objectiu d'aquest projecte és adaptar aerodinàmicament la carrosseria d'un cotxe antic i amb poca aerodinàmica al món de les
+carreres de turismes sense concretar-se en cap categoria específica.
+Inicialment es farà un breu repàs històric de l'evolució de l'aerodinàmica en el món dels cotxes per centrar el tema, i es
+continuarà amb la presentació de quins són els apèndixs aerodinàmics utilitzats normalment.
+Seguidament es realitza una simulació numèrica amb el codi de simulació Fluent del disseny escollit, per tal de verificar l'eficàcia
+dels elements introduïts.
+Dedicació: 30h
+Grup petit/Laboratori: 30h
+Data: 26/11/2026 Pàgina: 3 / 7
+Grup 12 - Dilluns - 16h - 18h - Aula G.2
+Descripció:
+La pulvimetal·lúrgia convencional. Com dissenyar un procés PM tècnicament i econòmicament factible
+Professor: José Antonio Calero - Ciència dels Materials i Enginyeria Metal·lúrgica
+Es donaran els conceptes físics més importants de la tecnologia pulvimetal·lúrgica de premsat i sinteritzat, la seva empleabilitat,
+les seves característiques diferencials, els seus punts forts i febles, i part de la ciència de materials que sustenta la tecnologia.
+Es dissenyarà el procés de fabricació pulvimetal·lúrgic en funció dels requeriments geomètrics i mecànics demandat a les peces
+finals i es determinaran els costos associats a tot el procés funcional, des de la matèria primera passant per cada una de les fases
+necessàries per satisfer la demanda en nombre de peces, en característiques d'elles i en la consolidació econòmica del projecte,
+atenent a la despesa d'estructura i al marge brut i net segons els volums de fabricació.
+Dedicació: 30h
+Grup petit/Laboratori: 30h
+Grup 13 - Dilluns - 18h - 20h - Aula 10.4
+Descripció:
+Estudi i anàlisi de la localització d'un complex industrial
+Professor: - Enginyeria de Projectes i de la Construcció
+En l'àmbit de la construcció industrial, la primera decisió que cal prendre en qualsevol projecte de nova edificació, modificació o
+ampliació és escollir el lloc on s'ubicarà el complex industrial. Aquesta disciplina s'anomena localització industrial i exigeix l'anàlisi
+de diversos factors, des dels punts de vista econòmic, social, tecnològic i del mercat, entre d'altres. Aquest projecte consisteix a
+seleccionar una planta industrial del nostre entorn i trobar-hi una localització alternativa. En aquest curs els estudiants coneixeran
+i aplicaran mètodes de presa de decisions, aspectes bàsics de l'urbanisme industrial i criteris de localització industrial, entre
+d'altres.
+Dedicació: 30h
+Grup petit/Laboratori: 30h
+Data: 26/11/2026 Pàgina: 4 / 7
+Grup 21 - Dimarts - 12h - 14h - Aula 5.5
+Descripció:
+Projecte de climatització i refrigeració d’un edifici amb bomba de calor aerotèrmica d’alta eficiència
+Professor: Sergio Asensio - Màquines i Motors Tèrmics
+L’augment gradual de les temperatures d’aquests últims anys han posat en evidència una patologia: la manca de confort tèrmic
+en els edificis. Segons dades de Idescat, aproximadament la meitat dels edificis a Catalunya manquen de sistemes de
+climatització i refrigeració. La figura de l’enginyer especialista en projectes de climatització i refrigeració d’edificis ha guanyat
+prestigi any rere any. A més, el 80% dels edificis climatitzats compten amb tecnologies poc eficients, en termes absoluts
+consumeixen més electricitat que energia tèrmica produïda. Els sistemes de climatització com bombes de calor aerotèrmiques són
+cada cop més necessaris si volem aconseguir l’objectiu de descarbonització dels edificis.
+L’objectiu del projecte és el següent: s’escollirà un edifici singular (hospital, hotel, col·legi, etc.) per realitzar el projecte de
+climatització. La primera part del projecte serà realitzar l’estudi de càrregues tèrmiques de l’edifici. Posteriorment s’hauran
+d’analitzar diverses tecnologies de sistemes de climatització i escollir el més adient per a cada edificació tenint en compte la
+eficiència energètica com element clau. Per assolir els objectius del treball s’hauran de fer els càlculs energètics i termodinàmics
+relacionats amb la instal·lació així com el dimensionament dels diferents elements que la componen. Es comptarà, en tot el
+procés, amb programari professional per dur a terme cada part del projecte.
+La redacció del projecte haurà de ser pròpia d’un projecte d’enginyeria. S’aprendrà a elaborar la documentació necessària
+(memòria descriptiva, memòria de càlcul, memòria gràfica) de forma similar a com es fa en el món professional en un despatx
+d’enginyeria.
+Dedicació: 30h
+Grup petit/Laboratori: 30h
+Grup 22 - Dimarts - 12h - 14h - Aula 10.3
+Descripció:
+Diseño de un sistema centrado en el usuario partiendo de los datos que aportan las ciudades inteligentes.
+Professor: José Luis Eguía - Enginyeria de Projectes i de la Construcció
+Les dades massives són una oportunitat per al coneixement, la prevenció i la millora en l'eficàcia. Les ciutats intel·ligents generen
+un considerable volum de dades de caràcter públic que poden ser utilitzades per generar sistemes que ajudin al ciutadà. Aplicant
+el disseny centrat en l'usuari es treballarà en el disseny d'un sistema que aporti un servei al ciutadà partint de les dades
+obtingudes de les ciutats intel·ligents.
+Dedicació: 30h
+Grup petit/Laboratori: 30h
+Data: 26/11/2026 Pàgina: 5 / 7
+Grup 31 - Dimecres - 12h - 14h - Aula 5.4
+Descripció:
+Anàlisi termoenergètica de processos. Com podem ser més eficients?
+Professor: Xavier Fernández - Màquines i Motors Tèrmics
+La correcta optimització dels recursos energètics disponibles, d'origen fòssil o renovable, és un factor clau en la millora de la
+sostenibilitat. L'anàlisi termoenergètica, aplicada a processos de tipus industrial amb necessitats de fred, calor i potència
+electromecànica, així com sistemes que es troben en àmbits més propers com el domèstic (aires condicionats, calderes,
+neveres,...). Aquesta anàlisi ens permet identificar quins són els seus punts febles i limitacions, conèixer quin és el seu potencial
+de millora, i entendre per què unes maneres de transformar l'energia són preferibles a unes altres. En aquest projecte es proposa
+la utilització de l'Engineering Equation Solver (EES), un solver matemàtic programable, equipat amb un conjunt de llibreries de
+propietats termofísiques, i possibilitat de fer estudis multiparamètrics i de sensibilitat, optimització i diagrames de processos. Els
+objectius específics són:
+a) Familiaritzar-se amb l'eina Engineering Equation Solver (EES)
+b) Aplicar els principis termodinàmics i balanços termoenergètics a sistemes i processos senzills.
+d) Fer un estudi detallat d'un sistema complex: anàlisi paramètric, de sensibilitat i optimització.
+e) Desenvolupar una eina gràfica per a l'estudi i representació del procés.
+Caldrà que els estudiants (o una part) disposin d'ordinador (Windows compatible) per tal de poder instal·lar i executar la llicència
+acadèmica del software EES. El treball es desenvoluparà en grups.
+Dedicació: 30h
+Grup petit/Laboratori: 30h
+Grup 32 - Dimecres - 12h - 14h - Aula C.3
+Descripció:
+Construcción de un prototipo de dosímetro ambiental y análisis de la radiación detectada por un contador Geiger-Müller.
+Professor: Alfredo de Blas - Física
+Proyecto de introducción a la física e instrumentación nuclear. Se desarrollará un prototipo de dosimetro ambiental basado en un
+contador Geiger-Muller. Durante el proyecto se simulará por métodos de Monte Carlo la interacción de la radiación en el detector.
+De esta forma se profundizará en los aspectos físicos del transporte de la radiación. A partir de ahí se procederá a la construcción
+del prototipo de dosímetro. El diseño incluye la caracterización del detector, la instrumentación requerida por el contador
+Geiger.Müller y el desarrollo de una aplicación para Arduino que permita la calibración en dosis. Una vez desarrollado el dosímetro
+se realizará un análisis de la radiación ambiental basada en la variación diaria de dosis e identificación de emisores por
+espectrometría.
+Dedicació: 30h
+Grup petit/Laboratori: 30h
+Grup 33 - Dimecres - 12h - 14h - Lab. Dept. 9.36
+Descripció:
+Disseny i construcció d'un semàfor basat en LEDs
+Professora: Rosa Rodríguez - Enginyeria Electrònica
+El projecte consisteix en dissenyar i construir la maqueta d'un semàfor. La part electrònica es basarà en LEDs i es muntarà sobre
+una placa de prototipus per a que pugui funcionar de forma autònoma (amb pila de 9V).
+L'estructura es dissenyarà amb un CAD conegut per l'estudiantat i es fabricarà a l'aula d'impressió RepRap de l'ETSEIB. El control
+electrònic es farà amb un microcontralador comercial àmpliament utilitzat en el món industrial (PIC fabricat per microchip)
+Dedicació: 30h
+Grup petit/Laboratori: 30h
+Data: 26/11/2026 Pàgina: 6 / 7
+Grup 34 - Dimecres - 14h - 16h - Aula 10.4
+Descripció:
+Simulació de Sistemes Industrials
+Professora: Yolanda Bolea - Enginyeria de Sistemes, Automàtica i Informàtica Industrial
+La Simulació de Sistemes Industrials és un procés que té com objectiu generar trajectòries que ens mostren el comportament
+(dinàmica) d'un sistema industrial (depuradora d'aigües residuals, cèl·lula de fabricació flexible, cotxe, etc.). En les simulacions es
+fa ús d'un model matemàtic (desenvolupat teòricament o/i experimentalment), programat en un computador, amb l'objectiu de
+conèixer i/o predir el comportament del sistema simulat, i per tant arribar a conclusions aplicables al món real.
+En aquesta assignatura els alumnes hauran de realitzar un projecte de Simulació en el que han d'escollir el procés industrial a
+tractar segons les seves preferències, i en el qual hauran d'estudiar, aprendre i aplicar diferents aspectes de la modelització i la
+simulació. Aquest treball s'haurà de realitzar en l'entorn de programació MATLAB/SIMULINK.
+Dedicació: 30h
+Grup petit/Laboratori: 30h
+Grup 35 - Dimecres - 15h - 17h - Aula 10.3
+Descripció:
+Maduració de la iniciativa emprenedora d'una start up
+Professora: Iolanda Suescún - Dept. Organització Empreses
+L'objectiu és treballar el desenvolupament d'una idea de negoci per accelerar la seva arribada al mercat. Ho farem a partir d'una
+definició de full de ruta adaptat al diagnòstic empresarial, necessitats detectades, objectius de treball i proposta de l’itinerari per
+a cada grup de treball.
+Es buscarà el desenvolupament del pla de negoci i la viabilitat econòmica i financera de cada grup de treball a partir d'una prova
+pilot que permeti a l'estudiantat la consolidació i/o creixement de la seva proposta en un futur.
+Les propostes es podran provar en un entorn real mitjançant el lean start up. Es fomentaran projectes amb caràcter innovador,
+d’impacte social i mediambiental.
+Es treballarà en base al coneixement i aplicació de tres documents:
+1. Objectius de Desenvolupament Sostenible de les Nacions Unides (ODS).
+2. Pla d'empresa.
+3. Pla de viabilitat econòmica i financera.
+Dedicació: 30h
+Grup petit/Laboratori: 30h
+Grup 41 - Dijous - 17h - 19h - Aula G.2
+Descripció:
+Preparació i caracterització de productes cosmètics
+Professora: Ana Gamarra - Enginyeria Química
+El projecte consistirà en la preparació i caracterització d'un producte cosmètic principal utilitzant diferents fórmules per entendre
+com canvien les seves propietats en funció dels ingredients i quantitats utilitzades. S'haurà d'escriure una memòria explicant el
+procés de fabricació i resultats obtinguts. A més, es prepararan altres productes cosmètics, com un gel desinfectant i una colònia
+per augmentar el coneixement en el món de la cosmètica i les bones pràctiques de treballar en un laboratori.
+Dedicació: 30h
+Grup petit/Laboratori: 30h
+Data: 26/11/2026 Pàgina: 7 / 7
+SISTEMA DE QUALIFICACIÓ
+Qualsevol acte de frau acadèmic, plagi, ús o tinença a l'abast de mitjans no autoritzats en qualsevol activitat d'avaluació comportarà
+la qualificació de zero (0) en la prova o lliurament afectat. A més, d'acord amb la normativa de la Universitat, la possible derivació
+dels fets per a l'obertura d'un expedient disciplinari implicarà que l'assignatura quedi en l'estat provisional de "pendent d'avaluació"
+fins a la resolució de l'expedient. La gestió d'aquestes incidències es desplega d’acord amb el Marc d'actuació per a la integritat
+acadèmica en l'avaluació de la UPC.
+Nfinal = 0,15 Np1 + 0,2 Np2 + 0,4 Nf + 0,25 Nind
+Nfinal: Nota final de l'assignatura
+Np1: nota parcial 1 del projecte (infome escrit i presentació oral). Nota per grup.
+Np2: nota parcial 2 del projecte (infome escrit i presentació oral). Nota per grup.
+Nf: nota final del projecte (infome escrit i presentació oral). Nota per grup.
+Nind: nota individual segons avaluació contínua.
+NORMES PER A LA REALITZACIÓ DE LES PROVES.
+L'estudiantat realitza en grups de 3-6 persones un projecte durant el quadrimestre, i ha de lliurar una sèrie d'informes escrits
+(exercicis) i orals relacionats amb aquest projecte. Al final del quadrimestre, ha de fer una presentació pública del projecte.
+· Informe 1: Plantejament del problema (setmana 4).
+· Informe 2: Proposta de projecte i de solució (setmana 8)
+· Informe 3: Anàlisi de resultats (setmana 13)
+· Presentació oral (setmana 13)
+No hi haurà cap examen escrit.

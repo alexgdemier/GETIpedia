@@ -1,0 +1,140 @@
+Data: 03/12/2026 Pàgina: 1 / 4
+Guia docent
+240017 - 240017 - Química I
+Última modificació: 12/06/2026
+Unitat responsable: Escola Tècnica Superior d'Enginyeria Industrial de Barcelona
+Unitat que imparteix: 713 - EQ - Departament d'Enginyeria Química.
+Titulació: GRAU EN ENGINYERIA EN TECNOLOGIES INDUSTRIALS (Pla 2010). (Assignatura obligatòria).
+Curs: 2026 Crèdits ECTS: 6.0 Idiomes: Català, Castellà, Anglès
+PROFESSORAT
+Professorat responsable: Alla Bedahnane, Abdelilah
+Altres: Alla Bedahnane, Abdelilah
+Garcia Alvarez, Montserrat
+Lalueza Baro, Juana
+Molins Duran, Gemma
+Cruz Saez, Alejandro
+Pacios Pujado, Maria Mercè
+Pastor Castillo, Maria Vicenta
+Corcho Sanchez, Francisco Jose
+Peralta Moreno, Maria Núria
+METODOLOGIES DOCENTS
+Classes presencials:
+-Classes de teoria: S'introduiran els conceptes teòrics necessaris per al desenvolupament de l'assignatura. Impartides amb l'ajut de
+mitjans audiovisuals.
+- Classes de problemes: S'aplicaran els coneixements teòrics a la resolució de problemes implicant a l'estudiantat en el
+desenvolupament de les mateixes.
+- Activitats experimentals: Treballs pràctics complementaris a les classes teòriques o de problemes per tal que l'estudiantat pugui
+relacionar els conceptes teòrics amb la determinació experimental. Seran individuals o en grup.
+- Activitats dirigides: Treballs complementaris a les classes teòriques o de problemes per tal que l'estudiantat pugui aprofundir en
+algun dels punts tractats a les classes presencials. Seran individuals o en grup.
+OBJECTIUS D'APRENENTATGE DE L'ASSIGNATURA
+- Proporcionar una introducció als principis bàsics de la química, tant inorgànica com orgànica necessaris per al seguiment efectiu de
+les assignatures relacionades amb les diferents àrees de l'enginyeria.
+- Aplicar els coneixements bàsics adquirits per entendre l'estructura i els enllaços dels diferents materials, per comprendre les
+propietats físiques i químiques dels principals compostos d’interès en el camp de l'enginyeria.
+HORES TOTALS DE DEDICACIÓ DE L'ESTUDIANTAT
+Tipus Hores Percentatge
+Hores grup gran 56,0 93.33
+Hores grup petit 4,0 6.67
+Dedicació total: 60 h
+Data: 03/12/2026 Pàgina: 2 / 4
+CONTINGUTS
+TEMA 1: Fonaments de Química
+Descripció:
+Àtoms. Estructura electrònica i propietats periòdiques. Molècules i masses molars. Fórmules químiques.
+Dedicació: 15h
+Grup gran/Teoria: 6h
+Aprenentatge autònom: 9h
+TEMA 2: Enllaç Químic
+Descripció:
+Formació i tipus d’enllaços. Enllaç covalent. Estructures de Lewis. Ressonància. Geometria molecular i hibridació d’orbitals
+atòmics. Enllaços dobles i triples.
+Dedicació: 25h
+Grup gran/Teoria: 5h
+Grup mitjà/Pràctiques: 5h
+Aprenentatge autònom: 15h
+TEMA 3: Forces intermoleculars i estructures sòlides
+Descripció:
+Polaritat. Forces de Van der Waals. Ponts d’hidrogen. Tipus de sòlids. Estructures cristal·lines. Empaquetaments metàl·lics.
+Estructures iòniques. Sòlids moleculars. Propietats i aplicacions a la enginyeria dels compostos metàl·lics i dels compostos iònics.
+Dedicació: 25h
+Grup gran/Teoria: 5h
+Grup mitjà/Pràctiques: 5h
+Aprenentatge autònom: 15h
+TEMA 4: Introducció a la Química Orgànica
+Descripció:
+Tipus de compostos orgànics. Grups funcionals. Isomeria constitucional. Estereoisomeria. Introducció a les reaccions orgàniques.
+Efectes electrònics.
+Dedicació: 25h
+Grup gran/Teoria: 5h
+Grup mitjà/Pràctiques: 5h
+Aprenentatge autònom: 15h
+TEMA 5: Hidrocarburs
+Descripció:
+Alcans. Isomeria conformacional. Reaccions de combustió. Alquens. Estereoisomeria geomètrica. Alquins. Reaccions d’addició en
+alquens i alquins. Hidrocarburs aromàtics. El petroli. Derivats halogenats. Derivats d'interès industrial.
+Dedicació: 25h
+Grup gran/Teoria: 5h
+Grup mitjà/Pràctiques: 5h
+Aprenentatge autònom: 15h
+Data: 03/12/2026 Pàgina: 3 / 4
+TEMA 6: Compostos orgànics amb grups funcionals
+Descripció:
+Alcohols i èters. Compostos carbonílics. Àcids carboxílics i derivats. Amines i amides. Reaccions característiques dels grups
+funcionals. Productes d’interès industrial. Polièsters i poliamides.
+Dedicació: 25h
+Grup gran/Teoria: 5h
+Grup mitjà/Pràctiques: 5h
+Aprenentatge autònom: 15h
+SISTEMA DE QUALIFICACIÓ
+Qualsevol acte de frau acadèmic, plagi, ús o tinença a l'abast de mitjans no autoritzats en qualsevol activitat d'avaluació comportarà
+la qualificació de zero (0) en la prova o lliurament afectat. A més, d'acord amb la normativa de la Universitat, la possible derivació
+dels fets per a l'obertura d'un expedient disciplinari implicarà que l'assignatura quedi en l'estat provisional de "pendent d'avaluació"
+fins a la resolució de l'expedient. La gestió d'aquestes incidències es desplega d’acord amb el Marc d'actuació per a la integritat
+acadèmica en l'avaluació de la UPC.
+La qualificació final de l'assignatura combina el sistema d'avaluació continuo i el sistema d'avaluació final. La Nota final de curs (NF)
+serà la nota major obtinguda dels dos sistemes d'avaluació i s'aplicarà la fórmula següent.
+La nota final (NF) serà:
+NF = màx. (EF; 0,2*EP+0,15*PAC + 0.05* NP+0,60*EF)
+1) Nota d'avaluació continuada: PAC
+2) Examen Parcial: EP
+2) Nota pràctiques: NP
+3) Nota Examen: EF
+La nota final de Reavalució es calcularà segons: NF = 1.0*ReAv
+Nota de l'examen de Reavaluació: ReAv
+NORMES PER A LA REALITZACIÓ DE LES PROVES.
+És obligatori portar un document d’identitat
+No es permeten apunts, formularis, taula periòdica o calculadora programable.
+No es podrà sortir de l’aula de l'examen fins passats 30 min de l’inici de la prova.
+Data: 03/12/2026 Pàgina: 4 / 4
+BIBLIOGRAFIA
+Bàsica:
+- Casabó i Gispert, J. Estructura atómica y enlace químico [en línia]. Barcelona: Reverté, cop. 1996 [Consulta: 01/10/2025].
+Disponible  a:
+https://www-ingebook-com.recursos.biblioteca.upc.edu/ib/NPcd/IB_BooksVis?cod_primaria=1000187&codigo_libro=1455.  ISBN
+8429171894.
+- Petrucci, R. H.; Herring, F. G.; Madura, J. D.; Bissonnette, C. Química general : principios y aplicaciones modernas [en línia]. 11th
+ed.  Madrid:  Pearson,  2017  [Consulta:  08/07/2025].  Disponible  a:
+https://www-ingebook-com.recursos.biblioteca.upc.edu/ib/NPcd/IB_Escritorio_Visualizar?cod_primaria=1000193&libro=6751.  ISBN
+9788490355336.
+- Quiñoá Cabana, Emilio; Riguera, Ricardo. Nomenclatura y representación de los compuestos orgánicos : una guía de estudio y
+autoevaluación  [en  línia].  2a  ed.  Madrid:  McGraw-Hill,  cop.  2005  [Consulta:  25/06/2025].  Disponible  a:
+https://www-ingebook-com.recursos.biblioteca.upc.edu/ib/NPcd/IB_BooksVis?cod_primaria=1000187&codigo_libro=4081.  ISBN
+8448143639.
+- Atkins, P. W.. Chemical principles : the quest for insight. 8th ed. New York: Macmillan Learning, 2023. ISBN 9781319498498.
+- Wade, L. G; Simek, J. W. Química orgánica [en línia]. 9a ed. Ciudad de México: Pearson Educación de México, S.A. de C.V., 2017
+[Consulta:  08/07/2025].  Disponible  a:
+https://www-ingebook-com.recursos.biblioteca.upc.edu/ib/NPcd/IB_BooksVis?cod_primaria=1000187&codigo_libro=6676.  ISBN
+9786073238472.
+- Sales i Cabré, Joaquim; Vilarrasa i Llorens, Jaume. Introducció a la nomenclatura química : inorgànica i orgànica [en línia]. 5a ed.
+Barcelona:  Reverté,  2003  [Consulta:  01/10/2025].  Disponible  a:
+https://web-p-ebscohost-com.recursos.biblioteca.upc.edu/ehost/ebookviewer/ebook?sid=beccabab-9793-4c25-80e1-4002ad3d287f%
+40redis&vid=0&format=EB. ISBN 9788429193206.
+- Peterson, W. R. Formulación y nomenclatura química orgánica : introducción. 5a ed. Barcelona: EDUNSA, DL, 1995. ISBN
+8485257073.
+Complementària:
+- Smith, W. F.; Hashemi, J. Fundamentos de la ciencia e ingeniería de materiales [en línia]. 7a ed. Ciudad de México: McGraw-Hill,
+2023  [Consulta:  01/10/2025].  Disponible  a:
+discovery.upc.edu/view/action/uresolver.do?operation=resolveService&package_service_id=15062158070006711&institutionId=6711
+&customerId=6705&VE=true. ISBN 9781456294878.
+- García Martín, Tomás; Hart, Harold ... [et al.]. Química orgánica. 12a ed. Madrid: McGraw-Hill, cop. 2007. ISBN 9788448156572.

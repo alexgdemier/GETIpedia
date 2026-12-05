@@ -1,0 +1,483 @@
+Data: 26/09/2026 Pàgina: 1 / 14
+Guia docent
+240073 - 240073 - Sistemes de Fabricació
+Última modificació: 08/04/2026
+Unitat responsable: Escola Tècnica Superior d'Enginyeria Industrial de Barcelona
+Unitat que imparteix: 712 - EM - Departament d'Enginyeria Mecànica.
+Titulació: GRAU EN ENGINYERIA EN TECNOLOGIES INDUSTRIALS (Pla 2010). (Assignatura obligatòria).
+Curs: 2026 Crèdits ECTS: 4.5 Idiomes: Català, Castellà
+PROFESSORAT
+Professorat responsable: IRENE BUJ CORRAL
+Primer quadrimestre:
+IRENE BUJ CORRAL - Grup: 20
+Altres: Primer quadrimestre:
+LLUÍS ANDREU GARBAYO - Grup: 21, Grup: 22
+IRENE BUJ CORRAL - Grup: 20, Grup: 21, Grup: 22, Grup: 23, Grup: 24
+RAMON CASADO LOPEZ - Grup: 13, Grup: 14, Grup: 31, Grup: 32
+ALEJANDRO DOMINGUEZ FERNANDEZ - Grup: 40, Grup: 41, Grup: 42, Grup: 43
+ORIOL GARCIA MUÑOZ - Grup: 23, Grup: 24, Grup: 41
+JUAN RAMON GOMA AYATS - Grup: 10, Grup: 11, Grup: 12, Grup: 13, Grup: 14
+ANTONIO RODRÍGUEZ FERNÁNDEZ - Grup: 11, Grup: 12, Grup: 42, Grup: 43
+ENRIQUE ERNESTO ZAYAS FIGUERAS - Grup: 30, Grup: 31, Grup: 32, Grup: 33, Grup: 34
+CAPACITATS PRÈVIES
+Coneixements bàsics de tecnologies industrials.
+COMPETÈNCIES DE LA TITULACIÓ A LES QUALS CONTRIBUEIX L'ASSIGNATURA
+Específiques:
+1. Coneixement aplicat de sistemes i processos de fabricació, metrologia i control de qualitat.
+Transversals:
+2. APRENENTATGE AUTÒNOM: Detectar mancances en el propi coneixement i superar-les mitjançant la reflexió crítica i l'elecció de la
+millor actuació per ampliar aquest coneixement.
+3. TREBALL EN EQUIP: Ser capaç de treballar com a membre d'un equip, ja sigui com un membre més, o realitzant tasques de
+direcció amb la finalitat de contribuir a desenvolupar projectes amb pragmatisme i sentit de la responsabilitat, tot assumint
+compromisos considerant els recursos disponibles.
+Data: 26/09/2026 Pàgina: 2 / 14
+METODOLOGIES DOCENTS
+La càrrega docent presencial de l'assignatura és de 4,5 crèdits, dels quals 2,7 crèdits són teòrics i 1,8 crèdits són pràctics. Dels 1,8
+crèdits pràctics, 0,8 crèdits corresponen a exercicis i problemes pràctics fets a classe i 1,0 crèdit correspon a les sessions de
+pràctiques de laboratori. Durant la setmana es fan dues sessions de classe, de 1,5h cadascuna, al llarg de les quals es fan els crèdits
+teòrics i els crèdits d'exercicis i problemes pràctics fets a classe, sense distingir entre classes de teoria i classes de problemes. Durant
+10 setmanes, cada grup de pràctiques té una sessió de pràctiques de laboratori de 2h cada dues setmanes. A les classes de pissarra
+es van introduint els temes de teoria, s'il·lustren amb exemples, i en molts casos es plantegen i resolen problemes concrets, que
+acaben d'ajudar a entendre els conceptes. Pel que fa als problemes, a classe es plantegen i resolen problemes tipus de cada tema i
+després es proposen problemes per a fer a casa perquè l'alumne pugui practicar i acabar d'assimilar els continguts. A les sessions de
+pràctiques de laboratori, es veuen equipaments, màquines i elements corresponents als temes tractats a l'assignatura, a fi d'acabar
+d'assimilar la matèria. En moltes de les pràctiques es fa servir material multimèdia per a introduir la temàtica a tractar a la pràctica.
+Es fan 5 sessions de Pràctiques de Laboratori:
+1. Metrologia i verificació de peces. (2h)
+2. Tornejament i rectificació de superfícies cilíndriques. (2h)
+3. Fresatge, foradament i rectificació de superfícies planes. (2h)
+4. Fixació de peces a les màquines-eina. (2h)
+5. Fabricació additiva. (2h)
+Les pràctiques es fan en el Laboratori de Tecnologies de Fabricació, al Pavelló D, Planta -1. Al final de cada sessió de pràctiques, els
+alumnes, en grups de treball, preparen un lliurable, el qual s'avalua.
+OBJECTIUS D'APRENENTATGE DE L'ASSIGNATURA
+L'objectiu de l'assignatura és proporcionar als estudiants els coneixements i habilitats necessaris per a identificar, avaluar, comparar i
+seleccionar els diferents elements més adequats que permeten dissenyar el procés de fabricació i el procés de verificació més adients
+en funció dels tipus de peces a fabricar.
+HORES TOTALS DE DEDICACIÓ DE L'ESTUDIANTAT
+Tipus Hores Percentatge
+Hores grup gran 35,0 31.11
+Hores grup petit 10,0 8.89
+Hores aprenentatge autònom 67,5 60.00
+Dedicació total: 112.5 h
+Data: 26/09/2026 Pàgina: 3 / 14
+CONTINGUTS
+- 1. Introducció als Sistemes de Fabricació
+Descripció:
+1.1 Concepte de procés de fabricació. La seva situació dins l'organització de l'empresa.
+1.2 Tipus de processos.
+1.3 Tecnologies emprades en la fabricació de peces.
+1.4 Interrelacions entre producte, funció, forma, material i procés.
+1.5 Evolució de la fabricació. Fàbrica convencional i Fàbrica del futur.
+Objectius específics:
+Proporcionar als estudiants els coneixements i habilitats necessaris per a identificar els diferents tipus de processos bàsics de
+fabricació i la seva evolució.
+Activitats vinculades:
+Exercicis d'aplicació.
+Competències relacionades:
+CETI6. Coneixement aplicat de sistemes i processos de fabricació, metrologia i control de qualitat.
+07 AAT. APRENENTATGE AUTÒNOM: Detectar mancances en el propi coneixement i superar-les mitjançant la reflexió crítica i
+l'elecció de la millor actuació per ampliar aquest coneixement.
+Dedicació: 3h
+Grup gran/Teoria: 1h
+Aprenentatge autònom: 2h
+Data: 26/09/2026 Pàgina: 4 / 14
+- 2. Metrologia i qualitat
+Descripció:
+2.1 Introducció.
+2.2 Normalització.
+2.3 El Sistema de Toleràncies ISO.
+2.4 Ajustos.
+2.5 Operacions amb cotes.
+2.6 Mètodes de mesura. Instruments, aparells i màquines per a mesurar.
+2.7 Verificació de peces. Calibres.
+2.8 Control de qualitat en el procés de fabricació. Autocontrol.
+Objectius específics:
+Proporcionar als estudiants els coneixements i habilitats necessaris per a identificar i interpretar tota la informació dels plànols
+relacionada amb la fabricació i verificació de les peces, especialment pel que fa a les toleràncies dimensionals, toleràncies d'errors
+de forma i toleràncies d'acabats superficials, i pel que fa als ajustos i a les operacions amb cotes. Proporcionar als estudiants els
+coneixements i habilitats necessaris per a identificar, avaluar, comparar i seleccionar: els instruments més usuals de metrologia i
+verificació de peces emprats en els processos de fabricació, i les seves funcions, característiques i possibilitats. Proporcionar als
+estudiants els coneixements i habilitats necessaris per a utilitzar els instruments de metrologia i verificació de peces més bàsics i
+usuals. Proporcionar als estudiants els coneixements i habilitats necessaris per a identificar, avaluar, comparar i seleccionar: el
+sistema de control de qualitat més convenient en funció del procés de fabricació, i les funcions, característiques i possibilitats de
+l'esmentat sistema de control de qualitat.
+Activitats vinculades:
+Exercicis pràctics, d'aplicació, problemes i vídeos. Pràctica 1 al Laboratori de Tecnologies de Fabricació a l'ETSEIB.
+Competències relacionades:
+CETI6. Coneixement aplicat de sistemes i processos de fabricació, metrologia i control de qualitat.
+05 TEQ. TREBALL EN EQUIP: Ser capaç de treballar com a membre d'un equip, ja sigui com un membre més, o realitzant tasques
+de direcció amb la finalitat de contribuir a desenvolupar projectes amb pragmatisme i sentit de la responsabilitat, tot assumint
+compromisos considerant els recursos disponibles.
+07 AAT. APRENENTATGE AUTÒNOM: Detectar mancances en el propi coneixement i superar-les mitjançant la reflexió crítica i
+l'elecció de la millor actuació per ampliar aquest coneixement.
+Dedicació: 26h
+Grup gran/Teoria: 8h
+Grup petit/Laboratori: 2h
+Aprenentatge autònom: 16h
+Data: 26/09/2026 Pàgina: 5 / 14
+- 3. Obtenció de peces per arrencament de ferritja
+Descripció:
+3.1 Introducció.
+3.2 Les eines de tall.
+3.3 Tornejament.
+3.4 Fresatge.
+3.5 Foradament.
+3.6 Rectificació.
+Objectius específics:
+Proporcionar als estudiants els coneixements i habilitats necessaris per a identificar, avaluar, comparar i seleccionar: els diferents
+elements més adequats que permeten dissenyar el procés de tall de ferritja més adient, en funció dels tipus de peces, i les
+funcions, característiques i possibilitats dels elements esmentats.
+Activitats vinculades:
+Exercicis pràctics, d'aplicació, problemes i vídeos. Pràctiques 2, 3 i 4 al Laboratori de Tecnologies de Fabricació a l'ETSEIB.
+Competències relacionades:
+CETI6. Coneixement aplicat de sistemes i processos de fabricació, metrologia i control de qualitat.
+05 TEQ. TREBALL EN EQUIP: Ser capaç de treballar com a membre d'un equip, ja sigui com un membre més, o realitzant tasques
+de direcció amb la finalitat de contribuir a desenvolupar projectes amb pragmatisme i sentit de la responsabilitat, tot assumint
+compromisos considerant els recursos disponibles.
+07 AAT. APRENENTATGE AUTÒNOM: Detectar mancances en el propi coneixement i superar-les mitjançant la reflexió crítica i
+l'elecció de la millor actuació per ampliar aquest coneixement.
+Dedicació: 40h
+Grup gran/Teoria: 12h
+Grup petit/Laboratori: 4h
+Aprenentatge autònom: 24h
+- 4. Obtenció de peces per emmotllament
+Descripció:
+4.1 Introducció,
+4.2 Fosa per gravetat
+4.3 Fosa a pressió.
+4.4 Toleràncies en diversos sistemas d'emmotllament.
+Objectius específics:
+Proporcionar als estudiants els coneixements i habilitats necessaris per a identificar, avaluar, comparar i seleccionar: els diferents
+elements més adequats que permeten dissenyar el procés d'emmotllament més adient, en funció dels tipus de peces, i les
+funcions, característiques i possibilitats dels elements esmentats.
+Activitats vinculades:
+Exercicis pràctics, d'aplicació, problemes i vídeos.
+Competències relacionades:
+CETI6. Coneixement aplicat de sistemes i processos de fabricació, metrologia i control de qualitat.
+07 AAT. APRENENTATGE AUTÒNOM: Detectar mancances en el propi coneixement i superar-les mitjançant la reflexió crítica i
+l'elecció de la millor actuació per ampliar aquest coneixement.
+Dedicació: 15h
+Grup gran/Teoria: 5h
+Aprenentatge autònom: 10h
+Data: 26/09/2026 Pàgina: 6 / 14
+- 5. Obtenció de peces per sinteritzat.
+Descripció:
+5.1 Introducció.
+5.2 Operacions del procés de sinteritzat.
+5.3 Disseny de peces sinteritzades.
+5.4 Toleràncies dimensionals en peces obtingudes per sinteritzat.
+Objectius específics:
+Proporcionar als estudiants els coneixements i habilitats necessaris per a identificar els diferents elements més característics del
+procés de sinteritzat, amb les seves funcions i possibilitats.
+Activitats vinculades:
+Vídeos.
+Competències relacionades:
+CETI6. Coneixement aplicat de sistemes i processos de fabricació, metrologia i control de qualitat.
+05 TEQ. TREBALL EN EQUIP: Ser capaç de treballar com a membre d'un equip, ja sigui com un membre més, o realitzant tasques
+de direcció amb la finalitat de contribuir a desenvolupar projectes amb pragmatisme i sentit de la responsabilitat, tot assumint
+compromisos considerant els recursos disponibles.
+07 AAT. APRENENTATGE AUTÒNOM: Detectar mancances en el propi coneixement i superar-les mitjançant la reflexió crítica i
+l'elecció de la millor actuació per ampliar aquest coneixement.
+Dedicació: 5h
+Grup gran/Teoria: 1h
+Grup petit/Laboratori: 2h
+Aprenentatge autònom: 2h
+- 6. Conformació de peces per deformació plàstica
+Descripció:
+6.1 Obtenció de peces de forja.
+6.2 Obtenció de peces d'extrusió.
+6.3 Obtenció de peces de xapa.
+6.4 Fabricació de tubs.
+Objectius específics:
+Proporcionar als estudiants els coneixements i habilitats necessaris per a identificar, avaluar, comparar i seleccionar: els diferents
+elements més adequats que permeten dissenyar el procés de deformació plàstica més adient, en funció dels tipus de peces, i les
+funcions, característiques i possibilitats dels elements esmentats.
+Activitats vinculades:
+Exercicis pràctics, d'aplicació, problemes i vídeos.
+Competències relacionades:
+CETI6. Coneixement aplicat de sistemes i processos de fabricació, metrologia i control de qualitat.
+07 AAT. APRENENTATGE AUTÒNOM: Detectar mancances en el propi coneixement i superar-les mitjançant la reflexió crítica i
+l'elecció de la millor actuació per ampliar aquest coneixement.
+Dedicació: 16h
+Grup gran/Teoria: 6h
+Aprenentatge autònom: 10h
+Data: 26/09/2026 Pàgina: 7 / 14
+- 7. Obtenció de peces de plàstic
+Descripció:
+7.1 Característiques dels plàstics.
+7.2 Conformat de materials plastics.
+Objectius específics:
+Proporcionar als estudiants els coneixements i habilitats necessaris per a identificar els diferents elements més característics de
+l'obtenció de peces de plàstic.
+Activitats vinculades:
+vídeos.
+Competències relacionades:
+CETI6. Coneixement aplicat de sistemes i processos de fabricació, metrologia i control de qualitat.
+05 TEQ. TREBALL EN EQUIP: Ser capaç de treballar com a membre d'un equip, ja sigui com un membre més, o realitzant tasques
+de direcció amb la finalitat de contribuir a desenvolupar projectes amb pragmatisme i sentit de la responsabilitat, tot assumint
+compromisos considerant els recursos disponibles.
+07 AAT. APRENENTATGE AUTÒNOM: Detectar mancances en el propi coneixement i superar-les mitjançant la reflexió crítica i
+l'elecció de la millor actuació per ampliar aquest coneixement.
+Dedicació: 5h
+Grup gran/Teoria: 1h
+Grup petit/Laboratori: 2h
+Aprenentatge autònom: 2h
+- 8. Fabricació additiva
+Descripció:
+8.1 Introducció.
+8.2 Tecnologies basades en fluids.
+8.3 Tecnologies basades en pols.
+8.4 Tecnologies basades en solids.
+Objectius específics:
+Proporcionar als estudiants els coneixements i habilitats necessaris per a identificar els diferents elements més característics dels
+procesos de fabricació additiva, amb les seves funcions i possibilitats.
+Activitats vinculades:
+Vídeos. Pràctica de laboratori 5.
+Competències relacionades:
+CETI6. Coneixement aplicat de sistemes i processos de fabricació, metrologia i control de qualitat.
+07 AAT. APRENENTATGE AUTÒNOM: Detectar mancances en el propi coneixement i superar-les mitjançant la reflexió crítica i
+l'elecció de la millor actuació per ampliar aquest coneixement.
+Dedicació: 3h
+Grup gran/Teoria: 1h
+Aprenentatge autònom: 2h
+Data: 26/09/2026 Pàgina: 8 / 14
+ACTIVITATS
+1. PRÀCTICA 1: METROLOGIA I VERIFICACIÓ DE PECES
+Descripció:
+Introducció i utilització dels instruments bàsics de metrologia i verificació de peces d'un taller. Els alumnes han d'utilitzar els
+diferents instruments per a la mesura i verificació de diferents tipus de peces. Els alumnes treballen en equip i han de realitzar un
+conjunt d'activitats relacionades amb la mesura i verificació de peces i han de contestar les preguntes d'un qüestionari sobre el
+resultat d'aquestes activitats.
+Objectius específics:
+Proporcionar als estudiants els coneixements i habilitats necessaris per a identificar, avaluar, comparar, seleccionar i utilitzar els
+diferents elements bàsics de mesura i verificació de peces.
+Material:
+Instruments de mesura i verificació de peces del Laboratori de Metrologia a l'ETSEIB. Peus de Rei, mesurador de profunditats,
+mesurador d'alçades, micròmetres, comparador, calibres, cales patró, marbres, gra d'ordi. Guió de la pràctica. PowerPoint de
+presentació del contingut.
+Lliurament:
+Al final de la pràctica, en grups, els alumnes lliuren la resposta d'un exercici sobre la mesura d'una determinada peça, el qual
+s'avalua i la nota obtinguda correspon a 1/5 de la Nota de les Sessions de Laboratori (NSL).
+Competències relacionades:
+CETI6. Coneixement aplicat de sistemes i processos de fabricació, metrologia i control de qualitat.
+07 AAT. APRENENTATGE AUTÒNOM: Detectar mancances en el propi coneixement i superar-les mitjançant la reflexió crítica i
+l'elecció de la millor actuació per ampliar aquest coneixement.
+05 TEQ. TREBALL EN EQUIP: Ser capaç de treballar com a membre d'un equip, ja sigui com un membre més, o realitzant tasques
+de direcció amb la finalitat de contribuir a desenvolupar projectes amb pragmatisme i sentit de la responsabilitat, tot assumint
+compromisos considerant els recursos disponibles.
+Dedicació: 4h
+Grup petit/Laboratori: 2h
+Aprenentatge autònom: 2h
+Data: 26/09/2026 Pàgina: 9 / 14
+2. PRÀCTICA 2: TORNEJAMENT I RECTIFICACIÓ DE SUPERFÍCIES CILÍNDRIQUES
+Descripció:
+Mecanització de superfícies cilíndriques. Veure els diferents tipus de torn, el seu funcionament, els diferents tipus d'operacions
+que es poden fer, tipus d'eines i la seva fixació, tipus de peces que es poden mecanitzar i els diferents utillatges per a la seva
+fixació. Veure la rectificadora de peces cilíndriques, el seu funcionament, tipus d'operacions, les eines i la seva fixació, tipus de
+peces que es poden rectificar i la seva fixació. Veure la documentació necessària per a la fabricació de les peces: la fulla de ruta i
+les fulles de fase. A l'última part de la sessió els alumnes, en grups de treball, a partir del plànol d'una peça hauran de generar la
+documentació necessària per a la seva fabricació. Els alumnes treballen en equip.
+Objectius específics:
+Proporcionar als estudiants els coneixements i habilitats necessaris per a identificar, avaluar, comparar i seleccionar els diferents
+elements per a la fabricació de peces de revolució en el torn o en la rectificadora cilíndrica; i per a generar la documentació
+necessària per a la fabricació de les peces.
+Material:
+Màquines i equips del Taller de Tecnologies de Fabricació a l'ETSEIB. Torn Revòlver amb eines i utillatges. Torn Universal amb
+eines i utillatges. Torn amb Control Numèric. Rectificadora Cilíndrica amb eines i utillatges. Guió de la pràctica. PowerPoint de
+presentació del contingut.
+Lliurament:
+Al final de la pràctica, en grups, els alumnes lliuren un programa de control numèric necessari per a la fabricació d'una peça, les
+quals s'avaluen i la nota obtinguda correspon a 1/5 de la Nota de les Sessions de Laboratori (NSL).
+Competències relacionades:
+CETI6. Coneixement aplicat de sistemes i processos de fabricació, metrologia i control de qualitat.
+05 TEQ. TREBALL EN EQUIP: Ser capaç de treballar com a membre d'un equip, ja sigui com un membre més, o realitzant tasques
+de direcció amb la finalitat de contribuir a desenvolupar projectes amb pragmatisme i sentit de la responsabilitat, tot assumint
+compromisos considerant els recursos disponibles.
+07 AAT. APRENENTATGE AUTÒNOM: Detectar mancances en el propi coneixement i superar-les mitjançant la reflexió crítica i
+l'elecció de la millor actuació per ampliar aquest coneixement.
+Dedicació: 4h
+Grup petit/Laboratori: 2h
+Aprenentatge autònom: 2h
+Data: 26/09/2026 Pàgina: 10 / 14
+3. PRÀCTICA 3: FRESATGE, FORADAMENT I RECTIFICACIÓ DE SUPERFÍCIES PLANES
+Descripció:
+Mecanització de superfícies planes. Veure els diferents tipus de fresadora, el seu funcionament, els diferents tipus d'operacions
+que es poden fer, tipus d'eines i la seva fixació, tipus de peces que es poden mecanitzar i els diferents utillatges per a la seva
+fixació. Veure la màquina de foradar, el seu funcionament, tipus d'operacions, les eines i la seva fixació, tipus de peces que es
+poden foradar i la seva fixació. Veure la rectificadora de superfícies planes, el seu funcionament, tipus d'operacions, les eines i la
+seva fixació, tipus de peces que es poden rectificar i la seva fixació. Veure la documentació necessària per a la fabricació de les
+peces: la fulla de ruta i les fulles de fase. A l'última part de la sessió els alumnes, en grups de treball, a partir del plànol d'una
+peça hauran de generar la documentació necessària per a la seva fabricació. Els alumnes treballen en equip.
+Objectius específics:
+Proporcionar als estudiants els coneixements i habilitats necessaris per a identificar, avaluar, comparar i seleccionar els diferents
+elements per a la fabricació de peces a la fresadora, a la màquina de foradar i a la rectificadora de superfícies planes; i per a
+generar la documentació necessària per a la fabricació de les peces.
+Material:
+Màquines i equips del Taller de Tecnologies de Fabricació a l'ETSEIB. Fresadora Universal amb eines i utillatges. Fresadora amb
+Control Numèric. Màquina de foradar amb eines i utillatges. Rectificadora de superfícies planes amb eines i utillatges. Guió de la
+pràctica. PowerPoint de presentació del contingut.
+Lliurament:
+Al final de la pràctica, en grups, els alumnes lliuren el fitxer d'un programa CAM requerit per a la fabricació d'una peça, i la nota
+obtinguda correspon a 1/5 de la Nota de les Sessions de Laboratori (NSL).
+Competències relacionades:
+CETI6. Coneixement aplicat de sistemes i processos de fabricació, metrologia i control de qualitat.
+05 TEQ. TREBALL EN EQUIP: Ser capaç de treballar com a membre d'un equip, ja sigui com un membre més, o realitzant tasques
+de direcció amb la finalitat de contribuir a desenvolupar projectes amb pragmatisme i sentit de la responsabilitat, tot assumint
+compromisos considerant els recursos disponibles.
+07 AAT. APRENENTATGE AUTÒNOM: Detectar mancances en el propi coneixement i superar-les mitjançant la reflexió crítica i
+l'elecció de la millor actuació per ampliar aquest coneixement.
+Dedicació: 4h
+Grup petit/Laboratori: 2h
+Aprenentatge autònom: 2h
+Data: 26/09/2026 Pàgina: 11 / 14
+4. PRÀCTICA 4: FIXACIÓ DE PECES A LES MÀQUINES-EINA
+Descripció:
+Introducció al concepte de fixació de peces. Fixació de peces de revolució al torn i a la rectificadora cilíndrica. Fixaciió de peces
+prismàtiques a la fresadora, a la màquina de foradar i a la rectiificadora de superfícies planes.
+A la segona part de la sessió els alumnes, en grups de treball, hauran de fer el full de ruta necessari per a la fabricació d'una peça
+d'exemple.
+Objectius específics:
+Proporcionar als estudiants els coneixements i habilitats bàsics necessaris per seleccionar les fixacions requerides per fabricara
+una determinada peça mitjançant processos d'arrencada de ferritja.
+Material:
+Màquines i equips del Taller de Tecnologies de Fabricació a l'ETSEIB. Centre de Tornejament. Centre de Mecanització. Guió de la
+pràctica. PowerPoint de presentació del contingut.
+Lliurament:
+Al final de la pràctica, en grups, els alumnes entreguen el Full de Ruta necessari per a la fabricació d'una peça d'exemple, i la
+nota obtinguda correspon a 1/5 de la Nota de les Sessions de Laboratori (NSL).
+Competències relacionades:
+CETI6. Coneixement aplicat de sistemes i processos de fabricació, metrologia i control de qualitat.
+05 TEQ. TREBALL EN EQUIP: Ser capaç de treballar com a membre d'un equip, ja sigui com un membre més, o realitzant tasques
+de direcció amb la finalitat de contribuir a desenvolupar projectes amb pragmatisme i sentit de la responsabilitat, tot assumint
+compromisos considerant els recursos disponibles.
+07 AAT. APRENENTATGE AUTÒNOM: Detectar mancances en el propi coneixement i superar-les mitjançant la reflexió crítica i
+l'elecció de la millor actuació per ampliar aquest coneixement.
+Dedicació: 3h
+Grup petit/Laboratori: 2h
+Aprenentatge autònom: 1h
+5. PRÀCTICA 5: FABRICACIÓ ADDITIVA
+Descripció:
+Veure màquines in conèixer el funcionament de la tecnologia de fusió per modelatge fos (FDM), també anomenada fabricacio per
+fiament fos (FFF).
+Objectius específics:
+Proporcionar als estudiants els coneixements i habilitats necessaris per imprimir amb la tecnologia FDM.
+Material:
+Màquines FDM. Filament plàstic.
+Lliurament:
+Al final de la pràctica, en grups, els alumnes lliuren un exemple del programa requerit per imprimir una certa peça, i la nota
+obtinguda correspon a 1/5 de la Nota de les Sessions de Laboratori (NSL).
+Competències relacionades:
+CETI6. Coneixement aplicat de sistemes i processos de fabricació, metrologia i control de qualitat.
+05 TEQ. TREBALL EN EQUIP: Ser capaç de treballar com a membre d'un equip, ja sigui com un membre més, o realitzant tasques
+de direcció amb la finalitat de contribuir a desenvolupar projectes amb pragmatisme i sentit de la responsabilitat, tot assumint
+compromisos considerant els recursos disponibles.
+07 AAT. APRENENTATGE AUTÒNOM: Detectar mancances en el propi coneixement i superar-les mitjançant la reflexió crítica i
+l'elecció de la millor actuació per ampliar aquest coneixement.
+Dedicació: 3h
+Grup petit/Laboratori: 2h
+Aprenentatge autònom: 1h
+Data: 26/09/2026 Pàgina: 12 / 14
+6. PROVA PARCIAL
+Descripció:
+Preguntes de teoria, preguntes pràctiques i d'aplicació, exercicis i problemes.
+Objectius específics:
+Avaluar els coneixements teòrics, pràctics i d'aplicació adquirits pels alumnes a les classes i a les altres activitats.
+Material:
+Material docent del curs.
+Lliurament:
+Prova escrita, la qual s'avalua i la nota obtinguda correspon a la Nota de la Prova Parcial (NPP).
+Competències relacionades:
+CETI6. Coneixement aplicat de sistemes i processos de fabricació, metrologia i control de qualitat.
+07 AAT. APRENENTATGE AUTÒNOM: Detectar mancances en el propi coneixement i superar-les mitjançant la reflexió crítica i
+l'elecció de la millor actuació per ampliar aquest coneixement.
+Dedicació: 1h 15m
+Grup gran/Teoria: 1h 15m
+7. EXAMEN FINAL
+Descripció:
+Preguntes de teoria, preguntes pràctiques i d'aplicació, exercicis i problemes.
+Objectius específics:
+Avaluar els coneixements teòrics, pràctics i d'aplicació adquirits pels alumnes a les classes i a les altres activitats.
+Material:
+Material docent del curs.
+Lliurament:
+Examen escrit, el qual s'avalua i la nota obtinguda correspon a la Nota de l'Examen Final (NEF).
+Competències relacionades:
+CETI6. Coneixement aplicat de sistemes i processos de fabricació, metrologia i control de qualitat.
+07 AAT. APRENENTATGE AUTÒNOM: Detectar mancances en el propi coneixement i superar-les mitjançant la reflexió crítica i
+l'elecció de la millor actuació per ampliar aquest coneixement.
+Dedicació: 2h 30m
+Grup gran/Teoria: 2h 30m
+Data: 26/09/2026 Pàgina: 13 / 14
+8. PROVA FINAL INDIVIDUAL DE LES SESSIONS DE PRÀCTIQUES
+Descripció:
+Preguntes de caire pràctic relacionades amb les activitats i els continguts de les sessions de pràctiques de laboratori.
+Objectius específics:
+Avaluar els coneixements pràctics i d'aplicació adquirits pels alumnes a les sessions de pràctiques de laboratori.
+Material:
+Material docent de les sessions de pràctiques de laboratori.
+Lliurament:
+Prova escrita, la qual s'avalua i la nota obtinguda correspon a la Nota Individual de Pràctiques de Laboratori (NIPL).
+Competències relacionades:
+CETI6. Coneixement aplicat de sistemes i processos de fabricació, metrologia i control de qualitat.
+07 AAT. APRENENTATGE AUTÒNOM: Detectar mancances en el propi coneixement i superar-les mitjançant la reflexió crítica i
+l'elecció de la millor actuació per ampliar aquest coneixement.
+Dedicació: 0h 30m
+Grup gran/Teoria: 0h 30m
+SISTEMA DE QUALIFICACIÓ
+Qualsevol acte de frau acadèmic, plagi, ús o tinença a l'abast de mitjans no autoritzats en qualsevol activitat d'avaluació comportarà
+la qualificació de zero (0) en la prova o lliurament afectat. A més, d'acord amb la normativa de la Universitat, la possible derivació
+dels fets per a l'obertura d'un expedient disciplinari implicarà que l'assignatura quedi en l'estat provisional de "pendent d'avaluació"
+fins a la resolució de l'expedient. La gestió d'aquestes incidències es desplega d’acord amb el Marc d'actuació per a la integritat
+acadèmica en l'avaluació de la UPC.
+La qualificació es basa en quatre tipus d'avaluacions: una prova parcial, un examen final, la valoració dels lliurables a les sessions de
+pràctiques al laboratori i una prova final individual de pràctiques de laboratori sobre els coneixements adquirits a pràctiques de
+laboratori. A la prova parcial i a l'examen final s'avaluen tant els coneixements teòrics i pràctics adquirits a les classes com els
+coneixements d'aplicació adquirits a les altres sessions. Les sessions de pràctiques de laboratori s'avaluen a través del qüestionari que
+els alumnes contesten, en grups, al final de cada sessió, tenint en compte el grau de comprensió i la claredat en la redacció i
+presentació de les respostes. A la prova final individual sobre les pràctiques de laboratori s'avaluen a nivell individual els
+corresponents coneixements i habilitats adquirits a les sessions de pràctiques de laboratori.
+L'algorisme de càlcul de la nota final és:
+Nfinal = 0,1·NSL + 0,1·NIPL+ 0,8·Max[NEF; 0,6·NEF+0,4·NPP]
+amb: NSL: Nota de les Sessions de Laboratori. NIPL: Nota Individual de Pràctiques de Laboratori. NEF: Nota de l'Examen Final. NPP:
+Nota de la Prova Parcial.
+Reavaluació:
+L'Examen de Reavaluació és de tot el contingut teòric i de problemes de l'assignatura. La nota obtinguda de l'Examen de Reavaluació
+NER substitueix a les notes NPP de la Prova Parcial i NEF de l'Examen Final.
+Nfinal = 0,1·NSL + 0,1·NIPL+ 0,8·NER
+NORMES PER A LA REALITZACIÓ DE LES PROVES.
+Tant a la prova parcial com a l'examen final hi ha una part de teoria i una part de problemes. A la part de teoria no es pot portar res, i
+a la part de problemes, si és necessari, es deixa utilitzar calculadora i portar les taules de metrologia.
+A l'examen de reavaluació només s'avaluarà la part de teoría i d'exercicis, no la part de les practiques.
+Data: 26/09/2026 Pàgina: 14 / 14
+BIBLIOGRAFIA
+Bàsica:
+- Vivancos Calvet, J. ; Buj Corral, I. ; Costa Herrero, Ll. Sistemas de fabricación. Barcelona: Serveis Gràfics de Copisteria Imatge,
+2013. ISBN 9788469584019.
+- Vivancos Calvet, J. Material docente complementario : guiones de prácticas y problemas complementarios. Barcelona: Imatge.
+Serveis Gràfics de Copisteria, 2009.
+- Vivancos Calvet, J ; Buj Corral, I. ; Costa Herrero, Ll. Tecnologías de fabricación : colección de preguntas de teoría. Barcelona:
+Serveis Gràfics de Copisteria Imatge, 2012. ISBN 8469564552.
+- Lamikiz Mentxaka, Aitzol. Fabricación aditiva. Primera edición. Madrid: UNED, 2023. ISBN 9788436279450.
+Complementària:
+- Costa Herrero, Ll. ; Vivancos Calvet, J. Tecnologías de fabricación metrología y verificación. Barcelona: CPDA de la ETSEIB-UPC,
+2006. ISBN 8495355973.
+- Costa Herrero, Ll.; Vivancos Calvet, J. Metrología y verificación : verificación de características geométricas y de acabado superficial.
+Barcelona: CPDA de la ETSEIB-UPC, 2006. ISBN 8495355981.
+- Sierra Alcolea, C.. Fabricación de piezas por fundición. Barcelona: CPDA-ETSEIB, 2009.
+- Buj Corral, I. Fabricación de piezas por deformación plástica y por sinterizado. Barcelona: Serveis Gràfics de Copisteria, 2013.
+- Buj Corral, I.. Fabricación de piezas de plástico. ETSEIB Barcelona: Publicacions d'Abast, 2013.
+- Buj Corral, I. Montajes, uniones, acabados de superficies y tratamientos térmicos. ETSEIB Barcelona: Publicacions d'Abast, Escola
+Tècnica Superior d'Enginyeria Industrial de Barcelona, 2007. ISBN 8469916258.
+- Vivancos Calvet, J. Procesos de mecanizado. Barcelona: CPDA-Escola Tècnica Superior d'Enginyers Industrials de Barcelona, 2012.
+- Vivancos Calvet, J. Fabricación asistida por ordenador. Barcelona: Serveis Gràfics de Copisteria Imatge, SL. ETSEIB, 2015.
+- Groover, Mikell P. Fundamentos de Manufactura Moderna : materiales, procesos y sistemas [en línia]. 3a ed. México: Prentice-Hall
+Hispanoamericana,  S.A,  2007  [Consulta:  21/10/2025].  Disponible  a:
+https://ebookcentral-proquest-com.recursos.biblioteca.upc.edu/lib/upcatalunya-ebooks/reader.action?docID=4585363&c=UERG.
+ISBN 9781456202514.
+- Kalpakjian, S.; Schmid; S. R. Manufactura, Ingeniería y Tecnología [en línia]. 7a ed. México: Pearson Educación de México. Prentice-
+Hall,  2014  [Consulta:  10/09/2018].  Disponible  a:
+http://www.ingebook.com/ib/NPcd/IB_BooksVis?cod_primaria=1000187&codigo_libro=5323. ISBN 9786073227353.
+RECURSOS
+Altres recursos:
+Presentacions PowerPoint de les sessions de pràctiques

@@ -1,0 +1,150 @@
+Data: 01/11/2026 Pàgina: 1 / 4
+Guia docent
+240032 - 240032 - Mètodes Numèrics
+Última modificació: 19/06/2026
+Unitat responsable: Escola Tècnica Superior d'Enginyeria Industrial de Barcelona
+Unitat que imparteix: 749 - MAT - Departament de Matemàtiques.
+Titulació: GRAU EN ENGINYERIA EN TECNOLOGIES INDUSTRIALS (Pla 2010). (Assignatura obligatòria).
+Curs: 2026 Crèdits ECTS: 4.5 Idiomes: Català, Castellà
+PROFESSORAT
+Professorat responsable: Jezabel Curbelo / Joaquim Puig
+Altres:
+COMPETÈNCIES DE LA TITULACIÓ A LES QUALS CONTRIBUEIX L'ASSIGNATURA
+Específiques:
+1. Capacitat per la resolució dels problemes matemàtics que poden plantejar-se en l'enginyeria. Aptitud per aplicar els coneixements
+sobre: àlgebra lineal; geometria; geometria diferencial; càlcul diferencial i integral; equacions diferencials i en derivades parcials;
+mètodes numèrics; algorítmica numèrica; estadística i optimització.
+METODOLOGIES DOCENTS
+Aquesta assignatura consta de lliçons teòriques, classes de problemes i pràctiques amb ordinador. En les classes teóriques el
+professorat presentarà els continguts i els objectius d'aprenentatge, mentre que les classes de problemes estan pensades per a
+resolució d'exercicis i discusió de punts específics que l'alumne haurà treballat primer de manera autónoma. En les classes pràctiques
+s'implementaran i resoldran problemes i casos pràctics proposats. En elles es fomentarà el treball en equip i es faran servir Matlab
+com a eina de programació.
+OBJECTIUS D'APRENENTATGE DE L'ASSIGNATURA
+L'assignatura està pensada per a que l'alumne acabi amb coneixements importants de les técniques d'interpolació i aproximació de
+funcions, amb una visió àmplia d'aplicació, però sobretot també com a suport específic per a la resolució de problemes físics i
+tecnològics via el métode dels elements finits. Un altre objectiu del curs es fer entendre a l'alumne la generalitat del métode dels
+elements finits per a estudiar diferents problemes amb condicions de contorn, que si bé en principi semblen d'ámbits allunyats, la
+formulació general els dóna un substracte comú. Finalment es pretén que l'estudiant entengui de manera detallada tot el procés
+técnic d'implementació d'aquestes metodologies i que pugui aplicar-les a casos concrets.
+HORES TOTALS DE DEDICACIÓ DE L'ESTUDIANTAT
+Tipus Hores Percentatge
+Hores aprenentatge autònom 67,5 60.00
+Hores grup gran 30,0 26.67
+Hores grup petit 15,0 13.33
+Dedicació total: 112.5 h
+Data: 01/11/2026 Pàgina: 2 / 4
+CONTINGUTS
+INTERPOLACIÓ DE FUNCIONS
+Descripció:
+Interpolació de Lagrange. Fórmula de l'error. Fenòmen de Runge. Interpolació d'Hermite. Splines.
+Competències relacionades:
+CE1. Capacitat per la resolució dels problemes matemàtics que poden plantejar-se en l'enginyeria. Aptitud per aplicar els
+coneixements sobre: àlgebra lineal; geometria; geometria diferencial; càlcul diferencial i integral; equacions diferencials i en
+derivades parcials; mètodes numèrics; algorítmica numèrica; estadística i optimització.
+Dedicació: 13h
+Grup gran/Teoria: 3h
+Grup mitjà/Pràctiques: 1h
+Grup petit/Laboratori: 1h
+Aprenentatge autònom: 8h
+APROXIMACIÓ DE FUNCIONS
+Descripció:
+Aproximació per mínims quadrats. Polinomis ortogonals. Aproximació minimax. Aproximació de Fourier.
+Competències relacionades:
+CE1. Capacitat per la resolució dels problemes matemàtics que poden plantejar-se en l'enginyeria. Aptitud per aplicar els
+coneixements sobre: àlgebra lineal; geometria; geometria diferencial; càlcul diferencial i integral; equacions diferencials i en
+derivades parcials; mètodes numèrics; algorítmica numèrica; estadística i optimització.
+Dedicació: 13h 30m
+Grup gran/Teoria: 2h
+Grup mitjà/Pràctiques: 1h
+Grup petit/Laboratori: 2h
+Aprenentatge autònom: 8h 30m
+INTRODUCCIÓ AL MÈTODE DELS ELEMENTS FINITS
+Descripció:
+Introducció al mètode dels elements finits. Mètodes variacionals d'aproximació. Problemes estacionaris i transitoris. Models u
+dimensionals de l'equació de la calor i de l'elasticitat.
+Competències relacionades:
+CE1. Capacitat per la resolució dels problemes matemàtics que poden plantejar-se en l'enginyeria. Aptitud per aplicar els
+coneixements sobre: àlgebra lineal; geometria; geometria diferencial; càlcul diferencial i integral; equacions diferencials i en
+derivades parcials; mètodes numèrics; algorítmica numèrica; estadística i optimització.
+Dedicació: 19h
+Grup gran/Teoria: 4h
+Grup petit/Laboratori: 5h
+Aprenentatge autònom: 10h
+Data: 01/11/2026 Pàgina: 3 / 4
+PROBLEMES ESTACIONARIS U DIMENSIONALS
+Descripció:
+Discretització del domini i conceptes associats. Equació model i forma feble. Equacions elementals. Acoblament. Condicions de
+contorn, resolució i postprocés. Problemes dos i tres dimensionals amb simetries. Altres equacions de balanç. Sessió de treball a
+l'aula informàtica amb casos pràctics u dimensionals.
+Competències relacionades:
+CE1. Capacitat per la resolució dels problemes matemàtics que poden plantejar-se en l'enginyeria. Aptitud per aplicar els
+coneixements sobre: àlgebra lineal; geometria; geometria diferencial; càlcul diferencial i integral; equacions diferencials i en
+derivades parcials; mètodes numèrics; algorítmica numèrica; estadística i optimització.
+Dedicació: 32h
+Grup gran/Teoria: 6h
+Grup mitjà/Pràctiques: 4h
+Grup petit/Laboratori: 2h
+Aprenentatge autònom: 20h
+PROBLEMES ESTACIONARIS DOS DIMENSIONALS
+Descripció:
+Equació model, forma feble i equacions elementals. Famílies d'elements. Acoblament. Balanç de fluxos, condicions de contorn i
+resolució. Sessions de treball a l'aula informàtica sobre casos pràctics dos dimensionals.
+Competències relacionades:
+CE1. Capacitat per la resolució dels problemes matemàtics que poden plantejar-se en l'enginyeria. Aptitud per aplicar els
+coneixements sobre: àlgebra lineal; geometria; geometria diferencial; càlcul diferencial i integral; equacions diferencials i en
+derivades parcials; mètodes numèrics; algorítmica numèrica; estadística i optimització.
+Dedicació: 35h
+Grup gran/Teoria: 6h
+Grup mitjà/Pràctiques: 4h
+Grup petit/Laboratori: 4h
+Aprenentatge autònom: 21h
+ACTIVITATS
+AVALUACIÓ CONTINGUTS PRÀCTICS
+Descripció:
+Diferents tests pràctics a l'aula informàtica o per internet, on s'avaluaran conceptes relacionats amb les pràctiques de Matlab.
+Dedicació: 1h
+Grup petit/Laboratori: 1h
+EXAMEN PARCIAL
+Descripció:
+Avaluació dels coneixements adquirits.
+Lliurament:
+Examen resolt.
+Data: 01/11/2026 Pàgina: 4 / 4
+EXAMEN FINAL
+Descripció:
+Avaluació dels coneixements adquirits.
+Lliurament:
+Examen resolt.
+SISTEMA DE QUALIFICACIÓ
+Qualsevol acte de frau acadèmic, plagi, ús o tinença a l'abast de mitjans no autoritzats en qualsevol activitat d'avaluació comportarà
+la qualificació de zero (0) en la prova o lliurament afectat. A més, d'acord amb la normativa de la Universitat, la possible derivació
+dels fets per a l'obertura d'un expedient disciplinari implicarà que l'assignatura quedi en l'estat provisional de "pendent d'avaluació"
+fins a la resolució de l'expedient. La gestió d'aquestes incidències es desplega d’acord amb el Marc d'actuació per a la integritat
+acadèmica en l'avaluació de la UPC.
+La nota final es calcularà mitjançant,
+NF=max(0.1*MA+0.30*EP+0.60*EF, 0.1*MA+0.90*EF)
+on MA és la nota dels resultats dels exàmens de pràctiques amb Matlab, EP és la nota de l'examen parcial i EF és la nota de l'examen
+final.
+La reavaluació consistirá en una prova on s'avaluarà tot el curs a l'horari que l'Escola estableixi per a la seva realització. En cas de
+revaluació, la nota final es calcularà mitjançant:
+NF= 0.1*MA+0.90*ER
+on ER és la nota de l'examen de reavaluació. En la reavaluació, llevat de la nota MA, no comptarà cap altra nota que s'hagi pogut
+obtenir en quadrimestres anteriors. A la reavaluació, la nota màxima serà de 8.
+BIBLIOGRAFIA
+Bàsica:
+- Masdemont Soler, Josep. Curs d'elements finits amb aplicacions [en línia]. Barcelona: Edicions UPC, 2002 [Consulta: 22/07/2026].
+Disponible a: https://upcommons.upc.edu/entities/publication/630b7e29-9afd-4bdf-900a-704c1a427fc6. ISBN 8483015951.
+Complementària:
+- Reddy, J. N. Introduction to the finite element method [en línia]. 4th ed. New York: McGraw Hill, 2019 [Consulta: 22/07/2026].
+Disponible  a:
+https://www-accessengineeringlibrary-com.recursos.biblioteca.upc.edu/content/book/9781259861901?implicit-login=true.  ISBN
+9781259861901.
+- Johnson, Claes. Numerical solution of partial differential equations by the finite element method. Mineola: Dover, 2009. ISBN
+9780486469003.
+RECURSOS
+Altres recursos:
+Es proporcionarà a l'alumnat:
+- Llistes de problemes.
+- Apunts i/o transparències relacionades amb les classes pràctiques i teòriques
+- Informació detallada pel desenvolupament del curs en una pàgina web.

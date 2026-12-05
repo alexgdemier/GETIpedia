@@ -1,0 +1,261 @@
+Data: 24/11/2026 Pàgina: 1 / 7
+Guia docent
+240652 - 240652 - Enginyeria del Producte
+Última modificació: 08/04/2026
+Unitat responsable: Escola Tècnica Superior d'Enginyeria Industrial de Barcelona
+Unitat que imparteix: 758 - EPC - Departament d'Enginyeria de Projectes i de la Construcció.
+Titulació: GRAU EN ENGINYERIA EN TECNOLOGIES INDUSTRIALS (Pla 2010). (Assignatura optativa).
+Curs: 2026 Crèdits ECTS: 4.5 Idiomes: Català
+PROFESSORAT
+Professorat responsable: Joaquim Lloveras Macià
+Altres:
+CAPACITATS PRÈVIES
+Coneixements bàsics d'enginyeria mecànica, o d'electricitat i electrònica, o de materials, o de processos químics
+COMPETÈNCIES DE LA TITULACIÓ A LES QUALS CONTRIBUEIX L'ASSIGNATURA
+Específiques:
+CEM2. Coneixement del comportament mecànic, electrònic, químic i biològic dels materials, i capacitat per la seva aplicació en el
+disseny, càlcul i modelització dels aspectes d'elements, components i equips.
+CETI9B. Capacitat per l'anàlisi, disseny, simulació i optimització de processos i productes.
+CE15. Coneixements bàsics dels sistemes de producció industrial.
+Transversals:
+05 TEQ. TREBALL EN EQUIP: Ser capaç de treballar com a membre d'un equip, ja sigui com un membre més, o realitzant tasques de
+direcció amb la finalitat de contribuir a desenvolupar projectes amb pragmatisme i sentit de la responsabilitat, tot assumint
+compromisos considerant els recursos disponibles.
+02 SCS. SOSTENIBILITAT I COMPROMÍS SOCIAL: Conèixer i comprendre la complexitat dels fenòmens econòmics i socials típics de la
+societat del benestar; capacitat per relacionar el benestar amb la globalització i la sostenibilitat; habilitat per usar de forma
+equilibrada i compatible la tècnica, la tecnologia, l'economia i la sostenibilitat.
+METODOLOGIES DOCENTS
+Les classes tindran una primera part d'explicacions teòriques resumides, dita teoria s'aplicarà a la segona part de la classe que serà
+de tutoria del treball de grup per anar confeccionant el disseny d'enginyeria d'un producte innovador.
+Els alumnes formaran els grups de treball, d'entre 4 a 6 estudiants, procurant integrar diferents especialitats, i triaran un tema de
+treball amb el vist i plau del professor.
+El treball de disseny d'enginyeria d'un producte serà presentat (escrit i oral), pels grups d'alumnes a mig curs i a final de curs. Es
+promouran les qüestions entre els grups.
+Data: 24/11/2026 Pàgina: 2 / 7
+OBJECTIUS D'APRENENTATGE DE L'ASSIGNATURA
+Objectiu general
+L?estudiant aprengui i practiqui com s'enfoca i es desenvolupa el disseny d?enginyeria del producte, fent èmfasi en la innovació de
+producte, especialment a la fase de disseny conceptual.
+Objectius específics
+· Coneixement del cicle de vida de l'enginyeria del producte en relació amb l'Ecodisseny.
+· Les accions que porten a tenir un disseny conceptual dirigit.
+· Les tasques per aconseguir un disseny conceptual definit.
+· Els anàlisis per tenir un disseny conceptual viable.
+· Coneixement de Patents.
+·Aspectes del disseny de detall i prototipat.
+HORES TOTALS DE DEDICACIÓ DE L'ESTUDIANTAT
+Tipus Hores Percentatge
+Aprenentatge autònom 67,5 60.00
+Grup mitjà/Pràctiques 45,0 40.00
+Dedicació total: 112.5 h
+CONTINGUTS
+1. Cicle de vida d'un producte en relació amb l'Ecodisseny.
+Descripció:
+El cicle de vida d?un producte individual comença amb l?obtenció de les matèries que el composaran i acaba amb el seu
+desballestament. L'Ecodisseny tracta de minimitzar els impactes ambientals al llarg del cicle de vida del producte.
+Objectius específics:
+Donar una visió global dels cicles de vida, analitzant cada un d?ells.
+Preparar els conceptes de les principals fases d'un projecte de disseny.
+Preparar els conceptes per aplicar més endavant l?anàlisi del cicle de vida del producte, a l?ecodisseny.
+Activitats vinculades:
+Exemples de cicles de vida.
+Competències relacionades:
+CE15. Coneixements bàsics dels sistemes de producció industrial.
+CEM2. Coneixement del comportament mecànic, electrònic, químic i biològic dels materials, i capacitat per la seva aplicació en el
+disseny, càlcul i modelització dels aspectes d'elements, components i equips.
+Dedicació: 1h 30m
+Grup mitjà/Pràctiques: 1h 30m
+Data: 24/11/2026 Pàgina: 3 / 7
+2. Accions per tenir un disseny conceptual dirigit
+Descripció:
+La primera etapa per fer un disseny conceptual de producte innovat es treballar cap on es dirigeix la innovació. Per això es fan
+cerques dels aspectes que poden ser innovats ja sigui per exemple implementar noves funcionalitats, o nous materials, o nous
+automatismes.
+S?apliquen tècniques de creativitat, o el TRIZ, i es donen diverses idees de solucions alternatives.
+Es fan cerques de l?Estat de la Tècnica i de la propietat industrial.
+Finalment, en definir una arquitectura bàsica del producte i les seves funcions, es tindrà el disseny conceptual dirigit, per després
+passar a un altre etapa on aprofundir en el desenvolupament i anàlisi de la solució triada per innovar el producte.
+Objectius específics:
+Cercar aspectes d?innovació.
+Usar tècniques creatives.
+Cercar informació de productes similars i patents.
+Requeriments funcionals.
+Activitats vinculades:
+Cercar per Internet en les bases de dades de patents.
+Sessions de creativitat per innovar el producte.
+Si és el cas, preparar enquestes, recollir informació i analitzar-la.
+Competències relacionades:
+CE15. Coneixements bàsics dels sistemes de producció industrial.
+CEM2. Coneixement del comportament mecànic, electrònic, químic i biològic dels materials, i capacitat per la seva aplicació en el
+disseny, càlcul i modelització dels aspectes d'elements, components i equips.
+Dedicació: 3h
+Grup mitjà/Pràctiques: 3h
+3. Tasques per aconseguir un disseny conceptual definit
+Descripció:
+Ja obtinguda la direcció del disseny conceptual cap on es dirigeix el nou producte, es fan diverses accions per acabar de definir el
+disseny conceptual. S?aplicaran diferents metodologies per madurar el disseny com són: Ecodisseny, Disseny Centrat en l?Usuari,
+Ergonomia, Seguretat en el disseny, Simplificació del disseny.
+Objectius específics:
+Ecodisseny: Matriu MET, Ecoperfil i Ecoindicadors.
+Conceptes de Disseny Centrat en l?Usuari
+Conceptes de Ergonomia
+Tècniques per la seguretat en el disseny
+Simplificació del disseny
+Activitats vinculades:
+Sessions de treball de grup amb discussió de solucions, o de millores.
+Competències relacionades:
+CETI9B. Capacitat per l'anàlisi, disseny, simulació i optimització de processos i productes.
+CE15. Coneixements bàsics dels sistemes de producció industrial.
+02 SCS. SOSTENIBILITAT I COMPROMÍS SOCIAL: Conèixer i comprendre la complexitat dels fenòmens econòmics i socials típics
+de la societat del benestar; capacitat per relacionar el benestar amb la globalització i la sostenibilitat; habilitat per usar de forma
+equilibrada i compatible la tècnica, la tecnologia, l'economia i la sostenibilitat.
+Dedicació: 5h
+Grup mitjà/Pràctiques: 5h
+Data: 24/11/2026 Pàgina: 4 / 7
+4. Anàlisis per tenir un disseny conceptual viable
+Descripció:
+Totes les etapes d?un disseny són recurrents i interactives, però hi ha una última etapa d?anàlisi de la viabilitat del disseny
+conceptual definit anteriorment, on s?analitzen els avantatges i inconvenients que el producte innovat presenta, així com les
+seves viabilitats: tècnica i normativa, econòmica, ambiental i social, abans de passar a la següent fase de disseny de detall.
+En aquesta fase (o també en altres), per acabar de veure el comportament del producte, es fa una modelització virtual, o bé un
+prototip físic manual, o amb impressores 3D per ajudar a acabar de definir el producte i la seva viabilitat tècnica.
+S'explicaran les següents fases del disseny de producte.
+Objectius específics:
+Conceptes de viabilitats: tècnica y normativa, econòmica, ambiental i social.
+Modelització.
+Activitats vinculades:
+Realització d?una maqueta virtual, o física del producte o d?una part d?ell, en el seu cas, amb impressora 3D.
+Competències relacionades:
+CETI9B. Capacitat per l'anàlisi, disseny, simulació i optimització de processos i productes.
+CE15. Coneixements bàsics dels sistemes de producció industrial.
+Dedicació: 3h
+Grup mitjà/Pràctiques: 3h
+5. Redacció d'una Patent
+Descripció:
+Superades les tres fases del disseny conceptual, abans de fer el disseny de detall es pot procedir a redactar una patent del
+producte innovat. La protecció de la propietat industrial es necessària per poder rendibilitzar els dissenys desenvolupats.
+La mateixa tasca de redactar la patent obliga a concretar i perfeccionar la invenció i també facilita trobar més alternatives de
+solució.
+Es farà una redacció bàsica de la patent del producte innovat.
+Objectius específics:
+Conèixer millor el món de les patents.
+Aprendre a redactar una patent.
+Activitats vinculades:
+Dibuixos esquemàtics del producte i redacció de la patent.
+Competències relacionades:
+CETI9B. Capacitat per l'anàlisi, disseny, simulació i optimització de processos i productes.
+CE15. Coneixements bàsics dels sistemes de producció industrial.
+Dedicació: 2h 30m
+Grup mitjà/Pràctiques: 2h 30m
+Data: 24/11/2026 Pàgina: 5 / 7
+ACTIVITATS
+Primer Disseny
+Descripció:
+És una primera documentació del treball del grup que es presentarà cap a la meitat del curs.
+Definirà el disseny conceptual del producte innovat.
+Objectius específics:
+Desenvolupar les capacitats personals de creativitat i de racionalitat en el disseny per fer un producte innovat.
+Desenvolupar les capacitats de treball en grup i d?expressió del mateix.
+Tenir coneixements del procés de disseny de producte.
+Material:
+Documentació escrita (en paper i digital)
+Transparències de la presentació (digital)
+Lliurament:
+Consistirà en una presentació d?un text escrit segons uns apartats que s?indicaran i d?una presentació oral del mateix, on cada
+alumne exposarà en uns 5 minuts una part del treball de grup, de manera que entre tots els alumnes del grup donin una visió
+conjunta del treball.
+Al final de l'exposició oral de cada grup, el professor i els altres grups faran valoracions del treball presentat i preguntes.
+Competències relacionades:
+CETI9B. Capacitat per l'anàlisi, disseny, simulació i optimització de processos i productes.
+05 TEQ. TREBALL EN EQUIP: Ser capaç de treballar com a membre d'un equip, ja sigui com un membre més, o realitzant tasques
+de direcció amb la finalitat de contribuir a desenvolupar projectes amb pragmatisme i sentit de la responsabilitat, tot assumint
+compromisos considerant els recursos disponibles.
+Dedicació: 15h
+Grup petit/Laboratori: 15h
+Disseny final
+Descripció:
+És la documentació final del treball de grup.
+Analitzarà una primera viabilitat del disseny conceptual del producte innovat, i es redactarà la patent.
+En el seu cas, es presentarà un model informàtic, o un prototip fet manualment, o amb impressora 3D.
+Objectius específics:
+Desenvolupar les capacitats de treball en grup i d?expressió del mateix.
+Coneixements del procés de disseny de producte. Dibuix de solucions.
+Coneixements de patents.
+Prototipatge.
+Material:
+Documentació escrita (en paper i digital)
+Transparències de la presentació (digital)
+Model informàtic o Prototip, si és el cas.
+Lliurament:
+La documentación final escrita es presentarà segons uns apartats que s?indicaran.
+una presentació oral del mateix, on cada alumne exposarà en uns 5 minuts una part del treball de grup, de manera que entre
+tots els alumnes del grup donin una visió conjunta del treball.
+Al final de l'exposició oral de cada grup, el professor i els altres grups faran valoracions del treball presentat i preguntes.
+S?entregarà el model o prototip.
+Dedicació: 15h
+Grup petit/Laboratori: 15h
+Data: 24/11/2026 Pàgina: 6 / 7
+SISTEMA DE QUALIFICACIÓ
+Qualsevol acte de frau acadèmic, plagi, ús o tinença a l'abast de mitjans no autoritzats en qualsevol activitat d'avaluació comportarà
+la qualificació de zero (0) en la prova o lliurament afectat. A més, d'acord amb la normativa de la Universitat, la possible derivació
+dels fets per a l'obertura d'un expedient disciplinari implicarà que l'assignatura quedi en l'estat provisional de "pendent d'avaluació"
+fins a la resolució de l'expedient. La gestió d'aquestes incidències es desplega d’acord amb el Marc d'actuació per a la integritat
+acadèmica en l'avaluació de la UPC.
+En cas d'aprovat per curs, la nota final serà:
+Nc= 0,5 Ngr + 0,5Nind
+La qualificació de l'estudiant serà en cas de fer l'examen final:
+Nfae= 0,6Nef + 0,4Nc
+On:
+Nc = Nota del curs
+Ngr = Nota de grup, que s'obté = 0,6 Npr2 + 0,2 Npr1 + 0,2 Npfo
+Npr2= Nota del document del treball final
+Npr1= Nota del document previ presentat a mig curs
+Npfo= Nota de grup de la presentació final oral
+Nind = Nota individual, que s'obté = 0,6 Nvp + 0,4 Npoi
+Nvp= Nota valoració professor del treball i assistència de l'alumne
+Npoi= Nota presentació oral individual
+Nfae= Nota final amb examen
+Nef = Nota examen final
+NORMES PER A LA REALITZACIÓ DE LES PROVES.
+Presentacions de les documentacions per escrit:
+· Una primera documentació del treball, es presentarà cap a mig curs.
+· La documentació final es presentarà la setmana anterior a la finalització del curs.
+Presentacions Orals:
+· L'alumne farà dos presentacions orals d?uns 5 minuts cada una, a mig curs i al final del curs, on exposarà part dels treballs que
+presenta amb el grup, de manera que entre tots els alumnes del grup donin una visió conjunta del treball.
+· Al final de l'exposició de cada grup el professor i els altres grups faran valoracions del treball presentat i preguntes.
+· S'avaluarà la qualitat de la presentació final, de cada participació individual i de la del conjunt del grup.
+Examen final o el de reavaluació, per escrit:
+· Cada pregunta d'examen tindrà anotada la seva puntuació màxima.
+· La duració màxima de l'examen serà d'un hora i mitja.
+· Es valorarà la concisió en les respostes.
+· No es permetrà tenir els apunts, ni aparells electrònics.
+· El professor només atendrà les qüestions relacionades amb l'aclariment del text de les preguntes.
+BIBLIOGRAFIA
+Bàsica:
+- Pugh, Stuart. Total design: integrated methods for successful product engineering. Wokingham: Addison-Wesley, 1990. ISBN
+0201416395.
+- Pahl, Gerhard ; Beitz, W. Engineering design: a systematic approach [en línia]. 3a ed. London: Springer, 2007 [Consulta:
+21/11/2025].  Disponible  a:  https://link-springer-com.recursos.biblioteca.upc.edu/book/10.1007/978-1-84628-319-2.  ISBN
+9781846283185.
+- Suh, N.P. The principles of design. New York: Oxford University Press, 1990. ISBN 0195043456.
+Data: 24/11/2026 Pàgina: 7 / 7
+Complementària:
+- IHOBE. Sociedad Pública de Gestión Ambiental. Manual práctico de ecodiseño : operativa de implantación en 7 pasos [en línia].
+Bilbao: País Basc. Gobierno. IHOBE. Sociedad Pública de GEstión Ambiental, 2000 [Consulta: 05/04/2023]. Disponible a:
+https://www.ihobe.eus/publicaciones/manual-practico-ecodiseno-operativa-implantacion-en-7-pasos-2.
+- Boothroyd, Geoffrey ; Dewhurst, Peter ; Knighe, Winston A. Product design for manufacture and assembly. 3rd ed. Boca Raton: CRC
+press, 2011. ISBN 9781420089271.
+- Creus Solé, Antonio. Fiabilidad y seguridad : su aplicación en procesos industriales. 2a ed. Barcelona: Marcombo, 2005. ISBN
+8426713629.
+- Lloveras, Joaquin. "A process of conceptual engineering design for new patentable products". International Conference on
+Engineering Design (18a : 2011 : København, Denmark). 18th International conference on engineering design : 15-18 August 2011
+Technical University of Denmark. København, Denmark: Glaslow: The Design Society, 2011. p. 78-87.
+RECURSOS
+Enllaç web:
+- http://www.triz40.com/TRIZ_GB. Mètode TRIZ
+- http://www.oepm.es/es/index. Oficina Española de Patentes y Marcas
+-  http://www.ihobe.net/Publicaciones/Listado.aspx?IdMenu=750e07f4-11a4-40da-840c-0590b91bc032.  Publicacions  IHOBE,
+Ecodisseny
+- http://www.qfdi.org. Quality Function Deployement Institute
+- http://en.wikipedia.org/wiki/Creativity. Tècniques de creativitat

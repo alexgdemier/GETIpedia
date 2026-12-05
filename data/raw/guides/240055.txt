@@ -1,0 +1,340 @@
+Data: 02/12/2026 Pàgina: 1 / 10
+Guia docent
+240055 - 240055 - Tècniques Estadístiques per a la Qualitat
+Última modificació: 08/04/2026
+Unitat responsable: Escola Tècnica Superior d'Enginyeria Industrial de Barcelona
+Unitat que imparteix: 715 - EIO - Departament d'Estadística i Investigació Operativa.
+Titulació: GRAU EN ENGINYERIA EN TECNOLOGIES INDUSTRIALS (Pla 2010). (Assignatura obligatòria).
+Curs: 2026 Crèdits ECTS: 3.0 Idiomes: Català
+PROFESSORAT
+Professorat responsable: Marco Almagro, Lluís
+Altres: Corral Lopez, Jesus
+Font Valverde, Martín
+Fontdecaba Rigat, Sara
+Grima Cintas, Pedro
+Marco Almagro, Lluís
+Plandolit López, Bernat
+Puig De Dou, Ignacio
+Puig Oriol, Xavier
+Rodero De Lamo, Lourdes
+Sánchez Espigares, Jose Antonio
+Tort-Martorell Llabres, Francisco Javier
+CAPACITATS PRÈVIES
+Cal conèixer els continguts de l'assignatura "Estadística", i concretament:
+- Tenir clara la idea de variabilitat
+- Conèixer distribucions de probabilitat (com la normal, t-student, ...)
+- Saber fer comparacions de tractaments (t-test)
+- Saber trobar models de regressió lineal.
+- Conèixer el paquet de software MINITAB
+COMPETÈNCIES DE LA TITULACIÓ A LES QUALS CONTRIBUEIX L'ASSIGNATURA
+Específiques:
+CEM6. Coneixement aplicat de control de qualitat.
+CETI6. Coneixement aplicat de sistemes i processos de fabricació, metrologia i control de qualitat.
+Transversals:
+07 AAT. APRENENTATGE AUTÒNOM: Detectar mancances en el propi coneixement i superar-les mitjançant la reflexió crítica i l'elecció
+de la millor actuació per ampliar aquest coneixement.
+04 COE. COMUNICACIÓ EFICAÇ ORAL I ESCRITA: Comunicar-se de forma oral i escrita amb altres persones sobre els resultats de
+l'aprenentatge, de l'elaboració del pensament i de la presa de decisions; participar en debats sobre temes de la pròpia especialitat.
+05 TEQ. TREBALL EN EQUIP: Ser capaç de treballar com a membre d'un equip, ja sigui com un membre més, o realitzant tasques de
+direcció amb la finalitat de contribuir a desenvolupar projectes amb pragmatisme i sentit de la responsabilitat, tot assumint
+compromisos considerant els recursos disponibles.
+Data: 02/12/2026 Pàgina: 2 / 10
+METODOLOGIES DOCENTS
+Les sessions de l'assignatura es basen en:
+- Classes expositives i participatives
+- Aprenentatge basat en problemes
+- Aprenentatge cooperatiu
+L'assignatura requereix un aprenentatge autònom de l'estudiant abans de la classe (preparació de la sessió) i després de la classe.
+OBJECTIUS D'APRENENTATGE DE L'ASSIGNATURA
+Es pretén que l'estudiantat conegui les eines estadístiques més rellevants per millorar processos industrials i de serveis, emmarcades
+dins la metodologia de millora de la qualitat Sis Sigma.
+Concretament, en acabar el curs els estudiants seran capaços de:
+- Afrontar un projecte de millora seguint les passes de la metodologia Sis Sigma.
+- Seleccionar dissenys que permetin analitzar el comportament d'un producte o un procés tant pel que fa a la mitjana com a la
+variància transmesa per factors no controlables.
+- Analitzar l'efecte dels factors de control i soroll en la resposta d'interès i seleccionar les condicions més robustes.
+- Fer estudis de capacitat per caracteritzar la variabilitat d'un procés i comparar-la amb les especificacions.
+- Utilitzar gràfics de control per a variables contínues i discretes per saber quan cal actuar sobre un procés per mantenir la variabilitat
+en el seu nivell mínim.
+- Validar els sistemes de mesura fent estudis R&R.
+- Conèixer els conceptes principals en el control de recepció.
+- Realitzar anàlisis de fiabilitat no paramètrics i paramètrics.
+HORES TOTALS DE DEDICACIÓ DE L'ESTUDIANTAT
+Tipus Hores Percentatge
+Hores grup mitjà 30,0 40.00
+Hores aprenentatge autònom 45,0 60.00
+Dedicació total: 75 h
+Data: 02/12/2026 Pàgina: 3 / 10
+CONTINGUTS
+Estadística i qualitat. Eines bàsiques. Metodologia de millora Sis Sigma
+Descripció:
+Relació entre estadística i qualitat. Breu història del control i la gestió de la qualitat. Les dades com a base de les decisions:
+pensament estadístic. Eines bàsiques per a la millora de la qualitat: plantilles de recollida de dades, histogrames, diagrames de
+Pareto, diagrames causa-efecte, diagrames bivariants, estratificació. Idees claus en la metodologia Sis Sigma. Organització Sis
+Sigma. Etapes de la metodologia Sis Sigma: definir, mesurar, analitzar, millorar, controlar. Casos pràctics.
+Objectius específics:
+En acabar el curs els estudiants seran capaços de:
+- Descriure la importància de l'estadística en la qualitat.
+- Aplicar eines bàsiques (bàsicament gràfiques) per a la millora de la qualitat.
+- Descriure en què consisteix la metodologia de millora Sis Sigma.
+- Desenvolupar un projecte de millora seguint les etapes de la metodologia Sis Sigma.
+Activitats vinculades:
+Exercicis de reflexió al voltant de la importància de les decisions basades en dades.
+Aplicació de les eines bàsiques fent servir MINITAB.
+Resolució de casos pràctics seguint la metodologia Sis Sigma
+Competències relacionades:
+CEM6. Coneixement aplicat de control de qualitat.
+04 COE. COMUNICACIÓ EFICAÇ ORAL I ESCRITA: Comunicar-se de forma oral i escrita amb altres persones sobre els resultats de
+l'aprenentatge, de l'elaboració del pensament i de la presa de decisions; participar en debats sobre temes de la pròpia
+especialitat.
+07 AAT. APRENENTATGE AUTÒNOM: Detectar mancances en el propi coneixement i superar-les mitjançant la reflexió crítica i
+l'elecció de la millor actuació per ampliar aquest coneixement.
+05 TEQ. TREBALL EN EQUIP: Ser capaç de treballar com a membre d'un equip, ja sigui com un membre més, o realitzant tasques
+de direcció amb la finalitat de contribuir a desenvolupar projectes amb pragmatisme i sentit de la responsabilitat, tot assumint
+compromisos considerant els recursos disponibles.
+Dedicació: 15h
+Grup mitjà/Pràctiques: 6h
+Aprenentatge autònom: 9h
+Data: 02/12/2026 Pàgina: 4 / 10
+Disseny d'experiments i dissenys robustos
+Descripció:
+El perquè de l'avenç del coneixement. L'estadística com a eina del mètode científic. Relació entre estadística i qualitat. Dissenys
+factorials a 2 nivells. Bloqueig. Dissenys factorials fraccionals. Confusions. Relació amb els models de regressió lineal. Dissenys
+robustos: factors de control i factors de soroll. Plantejament de les matrius del disseny, càlcul dels efectes i interpretació.
+Mètriques i mètodes d'anàlisi: matriu producte i matriu ampliada.
+Objectius específics:
+En acabar el curs els estudiants seran capaços de:
+- Seleccionar dissenys que permetin analitzar el comportament d'un producte o un procés tant pel que fa a la mitjana com a la
+variància transmesa per factors no controlables.
+- Analitzar l'efecte dels factors de control i soroll en la resposta d'interès i seleccionar les condicions més robustes.
+- Explorar la regió d'interès de les variables experimentals que ens maximitzin (minimitzin) la resposta i estudiar la naturalesa de
+la superfície.
+- Dissenyar experiments reals i implementar-los seguint una estratègia seqüencial, des del plantejament del pla experimental fins
+a l'elaboració de conclusions.
+- Treballar en equip per consensuar decisions i solucionar problemes de manera conjunta.
+Activitats vinculades:
+- Resolució de problemes i exercicis amb i sense MINITAB
+- Aplicació del disseny d'experiments a un cas real en grup. Plantejament, realització i anàlisis de l'experiment. Elaboració de
+conclusions, presentació de l'informe
+- Aprenentatge autònom llegint casos i extensions de les tècniques plantejades en la literatura tècnica
+Competències relacionades:
+CEM6. Coneixement aplicat de control de qualitat.
+04 COE. COMUNICACIÓ EFICAÇ ORAL I ESCRITA: Comunicar-se de forma oral i escrita amb altres persones sobre els resultats de
+l'aprenentatge, de l'elaboració del pensament i de la presa de decisions; participar en debats sobre temes de la pròpia
+especialitat.
+07 AAT. APRENENTATGE AUTÒNOM: Detectar mancances en el propi coneixement i superar-les mitjançant la reflexió crítica i
+l'elecció de la millor actuació per ampliar aquest coneixement.
+05 TEQ. TREBALL EN EQUIP: Ser capaç de treballar com a membre d'un equip, ja sigui com un membre més, o realitzant tasques
+de direcció amb la finalitat de contribuir a desenvolupar projectes amb pragmatisme i sentit de la responsabilitat, tot assumint
+compromisos considerant els recursos disponibles.
+Dedicació: 20h
+Grup mitjà/Pràctiques: 8h
+Aprenentatge autònom: 12h
+Data: 02/12/2026 Pàgina: 5 / 10
+Estudis de capacitat. Control estadístic de processos
+Descripció:
+Concepte de capacitat. Índex Cp i Cpk. Interpretació dels índexs de capacitat. Diferència entre curt i llarg termini. Condicions per
+a què el SPC sigui útil. Etapes en la implantació del SPC: recollida de dades, model de referència i criteris d'alarmes. Risc de falsa
+alarma i poder de detecció. Concepte de subgrup racional i ARL. Gràfics Xbarra-R. Gràfics I-MR. Gràfics P i NP. Gràfics C i U. Pros
+i contres d'aquests gràfics. Selecció del gràfic de control adequat segons la variable en què s'ha de monitoritzar.
+Objectius específics:
+En acabar el curs els estudiants seran capaços de:
+- Entendre i explicar per què la variabilitat és enemiga de la qualitat.
+- Fer servir tècniques gràfiques per detectar les fonts més importants de variabilitat d'un sistema.
+- Fer estudis de capacitat per caracteritzar la variabilitat d'un procés i comparar-la amb les especificacions.
+- Utilitzar gràfics de control per a variables contínues i discretes per saber quan cal actuar sobre un procés per mantenir la
+variabilitat en el seu nivell mínim.
+Activitats vinculades:
+- Resolució de casos amb MINITAB
+- Implantar un control estadístic de processos en un procés real, tenint en compte la naturalesa del procés i els costos associats.
+Competències relacionades:
+CEM6. Coneixement aplicat de control de qualitat.
+CETI6. Coneixement aplicat de sistemes i processos de fabricació, metrologia i control de qualitat.
+07 AAT. APRENENTATGE AUTÒNOM: Detectar mancances en el propi coneixement i superar-les mitjançant la reflexió crítica i
+l'elecció de la millor actuació per ampliar aquest coneixement.
+05 TEQ. TREBALL EN EQUIP: Ser capaç de treballar com a membre d'un equip, ja sigui com un membre més, o realitzant tasques
+de direcció amb la finalitat de contribuir a desenvolupar projectes amb pragmatisme i sentit de la responsabilitat, tot assumint
+compromisos considerant els recursos disponibles.
+Dedicació: 15h
+Grup mitjà/Pràctiques: 6h
+Aprenentatge autònom: 9h
+Data: 02/12/2026 Pàgina: 6 / 10
+Estudis R&R, Control de recepció, fiabilitat, anàlisi multivariant
+Descripció:
+Concepte d'error en les mesures. Estudis R&R per variables i per atributs. Control de recepció, risc del comprador i risc del
+venedor, interpretació i càlcul de la corba característica. Normatives existents. Extensió a altres situacions de mostreig,
+interpretació de la fitxa tècnica d'una enquesta. Fiabilitat: proves per determinar la fiabilitat, dades censurades, distribucions
+exponencial i de Weibull. Anàlisi multivariant: anàlisi de components principals i anàlisi clúster
+Objectius específics:
+En acabar el curs els estudiants seran capaços de:
+- Validar sistemes de mesura.
+- Dissenyar un pla de control de recepció a partir de la qualitat desitjada i els riscos del comprador i el venedor
+- Entendre la utilitat i a la vegada la complexitat dels estudis de fiabilitat
+- Realitzar estudis senzills de fiabilitat
+- Fer servir l'anàlisi de components principals i l'anàlisi clúster
+Activitats vinculades:
+Validació d'un sistema de mesura
+Disseny d'un pla de control de recepció
+Utilització del MINITAB per estudis de fiabilitat
+Explotació de bases de dades amb anàlisi de components principals i anàlisi clúster
+Competències relacionades:
+CEM6. Coneixement aplicat de control de qualitat.
+CETI6. Coneixement aplicat de sistemes i processos de fabricació, metrologia i control de qualitat.
+07 AAT. APRENENTATGE AUTÒNOM: Detectar mancances en el propi coneixement i superar-les mitjançant la reflexió crítica i
+l'elecció de la millor actuació per ampliar aquest coneixement.
+05 TEQ. TREBALL EN EQUIP: Ser capaç de treballar com a membre d'un equip, ja sigui com un membre més, o realitzant tasques
+de direcció amb la finalitat de contribuir a desenvolupar projectes amb pragmatisme i sentit de la responsabilitat, tot assumint
+compromisos considerant els recursos disponibles.
+Dedicació: 25h
+Grup mitjà/Pràctiques: 10h
+Aprenentatge autònom: 15h
+ACTIVITATS
+CASOS, PROBLEMES I EXERCICIS
+Descripció:
+Els estudiants resoldran (individualment o en grups) casos, problemes i exercicis sobre el contingut del curs
+Objectius específics:
+Consolidar els conceptes estudiats autònomament i introduïts a les classes de teoria i desenvolupar la capacitat d'aplicar els
+coneixements a situacions reals cada cop més complexes
+Material:
+Els estudiants disposaran del programari Minitab, els enunciats dels casos i exercicis, i amb posterioritat a la seva resolució, en
+molts casos d'una solució estàndard
+Competències relacionades:
+CEM6. Coneixement aplicat de control de qualitat.
+CETI6. Coneixement aplicat de sistemes i processos de fabricació, metrologia i control de qualitat.
+Dedicació: 2h 30m
+Aprenentatge autònom: 2h 30m
+Data: 02/12/2026 Pàgina: 7 / 10
+SEGUIMENT
+Descripció:
+Resposta a preguntes sobre el material de l'assignatura
+Objectius específics:
+Motivar el seguiment de l'assignatura
+Comprovar la comprensió dels conceptes principals.
+Material:
+Explicacions i qüestionaris en línia.
+Lliurament:
+Resposta a qüestionaris amb realimentació immediata
+Competències relacionades:
+CEM6. Coneixement aplicat de control de qualitat.
+CETI6. Coneixement aplicat de sistemes i processos de fabricació, metrologia i control de qualitat.
+07 AAT. APRENENTATGE AUTÒNOM: Detectar mancances en el propi coneixement i superar-les mitjançant la reflexió crítica i
+l'elecció de la millor actuació per ampliar aquest coneixement.
+Dedicació: 2h 30m
+Aprenentatge autònom: 2h 30m
+TREBALL EN GRUP
+Descripció:
+Els estudiants hauran de planificar, executar i analitzar un experiment. Comptaran amb el suport del professorat. El treball es
+farà en grup
+Objectius específics:
+Aplicar tècniques estadístiques a un cas real. Mesurar dades reals.
+Material:
+Es un treball d'aplicació d'una bona part del temari del curs i per tant el material a fer servir és tot l'utilitzat durant el curs, així
+com les referencies addicionals.
+Lliurament:
+Informe escrit i vídeo explicant totes les fases del treball i les conclusions
+Competències relacionades:
+CEM6. Coneixement aplicat de control de qualitat.
+CETI6. Coneixement aplicat de sistemes i processos de fabricació, metrologia i control de qualitat.
+05 TEQ. TREBALL EN EQUIP: Ser capaç de treballar com a membre d'un equip, ja sigui com un membre més, o realitzant tasques
+de direcció amb la finalitat de contribuir a desenvolupar projectes amb pragmatisme i sentit de la responsabilitat, tot assumint
+compromisos considerant els recursos disponibles.
+Dedicació: 12h
+Activitats dirigides: 12h
+Data: 02/12/2026 Pàgina: 8 / 10
+ARTICLE
+Descripció:
+Estudi d'un article relacionat amb els temes de l'assignatura
+Objectius específics:
+Aprofundir en algun aspecte relacionat amb les tècniques estadístiques per al control i la millora de la qualitat.
+Enfrontar-se a un article científic (en anglès)
+Material:
+L'article, que es proporcionarà a través de la intranet, i tot el material del curs.
+Lliurament:
+La forma de lliurament del resultat de l'estudi de l'article s'anunciarà a la intranet, i dependrà cada quadrimestre de la
+disponibilitat de sessions presencials. L'examen final pot incloure alguna pregunta sobre els articles.
+Competències relacionades:
+CETI6. Coneixement aplicat de sistemes i processos de fabricació, metrologia i control de qualitat.
+CEM6. Coneixement aplicat de control de qualitat.
+07 AAT. APRENENTATGE AUTÒNOM: Detectar mancances en el propi coneixement i superar-les mitjançant la reflexió crítica i
+l'elecció de la millor actuació per ampliar aquest coneixement.
+05 TEQ. TREBALL EN EQUIP: Ser capaç de treballar com a membre d'un equip, ja sigui com un membre més, o realitzant tasques
+de direcció amb la finalitat de contribuir a desenvolupar projectes amb pragmatisme i sentit de la responsabilitat, tot assumint
+compromisos considerant els recursos disponibles.
+04 COE. COMUNICACIÓ EFICAÇ ORAL I ESCRITA: Comunicar-se de forma oral i escrita amb altres persones sobre els resultats de
+l'aprenentatge, de l'elaboració del pensament i de la presa de decisions; participar en debats sobre temes de la pròpia
+especialitat.
+Dedicació: 4h
+Activitats dirigides: 4h
+EXAMEN PARCIAL
+Descripció:
+Examen que inclourà tota la matèria vista fins el moment
+Objectius específics:
+Avaluar els coneixements adquirits fins el moment.
+Lliurament:
+El propi examen.
+Competències relacionades:
+CETI6. Coneixement aplicat de sistemes i processos de fabricació, metrologia i control de qualitat.
+CEM6. Coneixement aplicat de control de qualitat.
+07 AAT. APRENENTATGE AUTÒNOM: Detectar mancances en el propi coneixement i superar-les mitjançant la reflexió crítica i
+l'elecció de la millor actuació per ampliar aquest coneixement.
+04 COE. COMUNICACIÓ EFICAÇ ORAL I ESCRITA: Comunicar-se de forma oral i escrita amb altres persones sobre els resultats de
+l'aprenentatge, de l'elaboració del pensament i de la presa de decisions; participar en debats sobre temes de la pròpia
+especialitat.
+Dedicació: 4h
+Grup gran/Teoria: 2h
+Aprenentatge autònom: 2h
+Data: 02/12/2026 Pàgina: 9 / 10
+EXAMEN FINAL
+Descripció:
+Examen que inclourà tota la matèria vista al llarg del curs.
+Objectius específics:
+Avaluar els coneixements adquirits durant el curs.
+Lliurament:
+El propi examen.
+Competències relacionades:
+CEM6. Coneixement aplicat de control de qualitat.
+CETI6. Coneixement aplicat de sistemes i processos de fabricació, metrologia i control de qualitat.
+07 AAT. APRENENTATGE AUTÒNOM: Detectar mancances en el propi coneixement i superar-les mitjançant la reflexió crítica i
+l'elecció de la millor actuació per ampliar aquest coneixement.
+04 COE. COMUNICACIÓ EFICAÇ ORAL I ESCRITA: Comunicar-se de forma oral i escrita amb altres persones sobre els resultats de
+l'aprenentatge, de l'elaboració del pensament i de la presa de decisions; participar en debats sobre temes de la pròpia
+especialitat.
+Dedicació: 5h
+Grup gran/Teoria: 2h
+Aprenentatge autònom: 3h
+SISTEMA DE QUALIFICACIÓ
+Qualsevol acte de frau acadèmic, plagi, ús o tinença a l'abast de mitjans no autoritzats en qualsevol activitat d'avaluació comportarà
+la qualificació de zero (0) en la prova o lliurament afectat. A més, d'acord amb la normativa de la Universitat, la possible derivació
+dels fets per a l'obertura d'un expedient disciplinari implicarà que l'assignatura quedi en l'estat provisional de "pendent d'avaluació"
+fins a la resolució de l'expedient. La gestió d'aquestes incidències es desplega d’acord amb el Marc d'actuació per a la integritat
+acadèmica en l'avaluació de la UPC.
+La qualificació de l'assignatura es calcularà a partir de la següent fórmula:
+Nota = 0,40 AvaluacioContinuada + 0,60 ProvesSintesi
+Per aquells estudiants que tinguin dret a presentar-se a l'examen de reavaluació, la qualificació de l'assignatura es calcularà a partir
+de la següent fórmula:
+Nota = 0,20 AvaluacioContinuada + 0,80 ExamenReavaluacio
+NORMES PER A LA REALITZACIÓ DE LES PROVES.
+Les aplicables d'acord amb les normatives vigents a la UPC i l'ETSEIB
+Data: 02/12/2026 Pàgina: 10 / 10
+BIBLIOGRAFIA
+Bàsica:
+- Prat Bartés, A. [et al.]. Métodos estadísticos : control y mejora de la calidad [en línia]. 2a ed. Barcelona: Edicions UPC, 2004
+[Consulta: 15/09/2026]. Disponible a: https://upcommons.upc.edu/entities/publication/7ea6adf9-3166-438a-82a6-d74a079988e0.
+ISBN 8483017865.
+- Box, George E. P ; Hunter, J. Stuart ; Hunter, William G. Statistics for experimenters : design, innovation, and discovery. 2nd.
+Hoboken: John Wiley & Sons, 2005. ISBN 0471718130.
+- Montgomery, Douglas C. Statistical quality control : a modern introduction. 7th. Hoboken: Wiley, 2013. ISBN 9781118322574.
+- Kenett, Ron; Shelemyahu Zacks; Daniele Amberti. Modern industrial statistics: with applications in R, MINITAB and JMP [en línia].
+2nd  ed.  Sussex:  Wiley,  2014  [Consulta:  15/09/2026].  Disponible  a:
+https://onlinelibrary-wiley-com.recursos.biblioteca.upc.edu/doi/book/10.1002/9781118763667. ISBN 9781118456064.
+- Grima, Pere ; Marco, Lluís ; Tort-Martorell, Xavier. Estadística con Minitab : aplicaciones para el control y la mejora de la calidad.
+Madrid: Garceta, 2010. ISBN 9788492812394.
+Complementària:
+- Montgomery, Douglas C; George C. Runger. Probabilidad y estadística aplicadas a la ingeniería. 2a. México: Limusa, 2002. ISBN
+9681859154.
+- Hahn, Gerald J; Doganaksoy, Necip. The role of statistics in business and industry [en línia]. Hoboken: Wiley, 2008 [Consulta:
+09/09/2025].  Disponible  a:
+https://ebookcentral-proquest-com.recursos.biblioteca.upc.edu/lib/upcatalunya-ebooks/detail.action?pq-origsite=primo&docID=8191
+42. ISBN 9780471218746.
+- Hoerl, Roger ; Ron, Snee. Statistical thinking: improving business performance. 3rd ed. Hoboken: Wiley, 2020. ISBN
+9781119605713.

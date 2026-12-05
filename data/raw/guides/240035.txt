@@ -1,0 +1,134 @@
+Data: 05/09/2026 Pàgina: 1 / 4
+Guia docent
+240035 - 240035 - Expressió Gràfica II
+Última modificació: 16/07/2026
+Unitat responsable: Escola Tècnica Superior d'Enginyeria Industrial de Barcelona
+Unitat que imparteix: 717 - DEGD - Departament d’Enginyeria Gràfica i de Disseny.
+Titulació: GRAU EN ENGINYERIA EN TECNOLOGIES INDUSTRIALS (Pla 2010). (Assignatura obligatòria).
+Curs: 2026 Crèdits ECTS: 3.0 Idiomes: Català, Castellà
+PROFESSORAT
+Professorat responsable: JOSE MARIA ALSINA TORRENT
+Primer quadrimestre:
+JOSE MARIA ALSINA TORRENT - Grup: 12, Grup: 22, Grup: 23, Grup: 41
+Altres: Primer quadrimestre:
+JOSE MARIA ALSINA TORRENT - Grup: 12, Grup: 22, Grup: 23, Grup: 41
+FRANCISCO JOSÉ GARCÍA GÓMEZ - Grup: 21, Grup: 51
+EDGAR ISAAC RIVAS HERNÁNDEZ - Grup: 11, Grup: 31, Grup: 52
+MARIA ARANTZAZU VILLA SICILIA - Grup: 32, Grup: 42
+METODOLOGIES DOCENTS
+El curs es presencial i eminentment pràctic, basat en l'aprenentatge i posterior realització de diferents exercicis d'aplicació.
+Aquests exercicis es realitzen mitjançant un ordinador per alumne, amb el suport d'un programa comercial de C.A.D.
+Les classes es donen en les aules informàtiques, amb una capacitat per aula de 32 alumnes, 2 hores setmanals.
+Els enunciats dels exercicis a realitzar es publiquen amb antelació en el Campus Digital ATENEA, per facilitar que l'alumne pugui
+preparar els exercicis abans d'assistir a classe.
+Ademés cal que cada estudiant lliuri a final de curs un treball, individual o en grup, d'un mecanismo o d’una aplicació de disseny a la
+resolució d'un problema. L'estudiant té la possibilitat d'instal·lar de forma legal i gratuïta el programa de C.A.D.
+OBJECTIUS D'APRENENTATGE DE L'ASSIGNATURA
+GENERAL
+Aprendre a aplicar eines informàtiques gràfiques relacionades amb el disseny industrial.
+El conjunt de classes de l'assignatura estan orientades a familiaritzar l'alumne amb les eines gràfiques i mètode de treball para la
+creació, representació, anàlisi i modificación del disseny d'un objecte o mecanisme.
+ESPECÍFICS
+Els objectius es compleixen mitjançant la realització d'uns exercicis específics d'aplicació, segons la següent classificació i amb els
+continguts que més endavant s'especifiquen.
+- Modelar i representar objectes individuals en 3D (peces i conjunts), de dificultat variada, dels quals es faciliten els plànols
+corresponents i una imatge per ajudar a la seva visualització.
+- Realitzar animacions de muntatge i funcionament de mecanismes.
+- Emprar aplicacions industrials, com xapa metàlíca i elements soldats.
+- Introduir algunes eines per a validar un disseny, com anàlisi de moviment, aplicació de motors, gravetat o interaccions per contacte.
+- Introduir eines com taules de disseny i equacions per generar diferents configuracions i optimitzar el procés de modelatge.
+- Introduir els conceptes bàsics de simulació a Solidworks mitjançant tècniques d'anàlisi en elements finits per validar el disseny
+- Fer un treball final d'un mecanisme o d'aplicació del disseny a la resolució d'un problema aplicant el que s'ha après durant el curs.
+Data: 05/09/2026 Pàgina: 2 / 4
+HORES TOTALS DE DEDICACIÓ DE L'ESTUDIANTAT
+Tipus Hores Percentatge
+Hores aprenentatge autònom 45,0 60.00
+Hores grup mitjà 30,0 40.00
+Dedicació total: 75 h
+CONTINGUTS
+1. GENERALITATS DELS PROGRAMES DE C.A.D. EN TRES DIMENSIONS.
+Descripció:
+Models, presentacions i funcionament dels programes de C.A.D.
+Aplicacions a exercicis d'entrenament.
+Model de treball en tres dimensions.
+Dedicació: 7h 30m
+Grup mitjà/Pràctiques: 3h
+Aprenentatge autònom: 4h 30m
+2. REALITZACIÓ DEL DISSENY INDUSTRIAL AMB ORDINADOR
+Descripció:
+Representació , transformació i visualització d'objectes en dues i tres dimensions.
+Aplicacions de les tècniques de C.A.D.
+Entorn i visualització.
+Croquització.
+Operacions de disseny.
+Dedicació: 7h 30m
+Grup mitjà/Pràctiques: 3h
+Aprenentatge autònom: 4h 30m
+3. MANIPULACIO EN TRES DIMENSIONS
+Descripció:
+Tècniques de treball en el modelat de sòlids.
+Aplicació al disseny, representació, construcció i manipulació d'objectes d'ús tècnic en tres dimensions.
+Assemblatge de peces, conjunts
+Dedicació: 7h 30m
+Grup mitjà/Pràctiques: 3h
+Aprenentatge autònom: 4h 30m
+Data: 05/09/2026 Pàgina: 3 / 4
+4. TECNIQUES EN LA CONSTRUCCIO DE SUPERFICIES
+Descripció:
+Construcció de superfícies.
+Edició de superfícies.
+Tipus de corbes i superfícies empleats.
+Dedicació: 7h 30m
+Grup mitjà/Pràctiques: 3h
+Aprenentatge autònom: 4h 30m
+5. INTRODUCCIÓ TAULES DE DISSENY I EQUACIONS
+Descripció:
+Creació de macros i disseny paramétric.
+Creació de peces amb variació de paràmetres bàsics.
+Aplicació a la simulació.
+Dedicació: 7h 30m
+Grup mitjà/Pràctiques: 3h
+Aprenentatge autònom: 4h 30m
+6. TECNIQUES DE REPRESENTACIO DEL MOVIMENT
+Descripció:
+Animacions.
+Representació cinemàtica de cossos mòbils.
+Dedicació: 15h
+Grup mitjà/Pràctiques: 6h
+Aprenentatge autònom: 9h
+7. INTRODUCCIO DE APLICACIONS INDUSTRIALS.
+Descripció:
+Xapa metàl·lica.
+Soldadura.
+Estructura metàl·lica.
+Dedicació: 15h
+Grup mitjà/Pràctiques: 6h
+Aprenentatge autònom: 9h
+Data: 05/09/2026 Pàgina: 4 / 4
+8. APRENDRE LES EINES PER SIMULAR EL COMPORTAMENT FÍSIC REAL D'UN PRODUCTE MITJANÇANT ANÀLISI
+ESTRUCTURAL
+Descripció:
+L´objectiu és aprendre les eines de Solidworks d´anàlisi estructural que mitjançant l´anàlisi d´elements finits permet predir el
+comportament físic real d´un producte mitjançant proves virtuals del model CAD. Aquestes eines permeten optimitzar un disseny
+simulant condicions físiques i millorant la qualitat del producte.
+Dedicació: 7h 30m
+Grup mitjà/Pràctiques: 3h
+Aprenentatge autònom: 4h 30m
+SISTEMA DE QUALIFICACIÓ
+Qualsevol acte de frau acadèmic, plagi, ús o tinença a l'abast de mitjans no autoritzats en qualsevol activitat d'avaluació comportarà
+la qualificació de zero (0) en la prova o lliurament afectat. A més, d'acord amb la normativa de la Universitat, la possible derivació
+dels fets per a l'obertura d'un expedient disciplinari implicarà que l'assignatura quedi en l'estat provisional de "pendent d'avaluació"
+fins a la resolució de l'expedient. La gestió d'aquestes incidències es desplega d’acord amb el Marc d'actuació per a la integritat
+acadèmica en l'avaluació de la UPC.
+Cal que cada estudiant lliuri un treball final, individual o en grup, d'un mecanismo o d’una aplicació de disseny
+La nota de curs s'obtindrà : Ncurs: 0,55 Nef + 0,20 Nep + 0,25 Nt.
+Nef : Nota examen final
+Nep: Nota examen parcial
+Nt: Nota treball
+Si el Treball final està fet en grup, 0,15 Nt correspon a una mateixa nota pel grup i 0,05 Nt és individual
+Hi ha un Examen de Reavaluació (ER). La nota d'aquest examen de reavaluació té un pes del 75% en la Nota Final. El 25% restant
+correspon a la nota del Treball (Nt) realitzat durant el curs.
+BIBLIOGRAFIA
+Bàsica:
+- Bertoline, Gary R. Technical graphics communication. 4th ed. Boston: McGraw-Hill, cop. 2009. ISBN 9781853175275.
+- Félez , Jesús ; Martínez, Ma. Luisa. Ingeniería gráfica y diseño. Madrid: Síntesis, 2008. ISBN 9788497564991.
