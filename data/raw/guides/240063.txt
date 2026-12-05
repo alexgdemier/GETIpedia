@@ -1,0 +1,150 @@
+Data: 22/11/2026 Pàgina: 1 / 4
+Guia docent
+240063 - 240063 - Resistència de Materials
+Última modificació: 08/04/2026
+Unitat responsable: Escola Tècnica Superior d'Enginyeria Industrial de Barcelona
+Unitat que imparteix: 737 - RMEE - Departament de Resistència de Materials i Estructures a l'Enginyeria.
+Titulació: GRAU EN ENGINYERIA EN TECNOLOGIES INDUSTRIALS (Pla 2010). (Assignatura obligatòria).
+Curs: 2026 Crèdits ECTS: 6.0 Idiomes: Català, Castellà
+PROFESSORAT
+Professorat responsable: MIQUEL CASAFONT RIBERA
+Altres: Jordi Bonada Bo
+Miquel Casafont Ribera
+Agustín Gómez Saez
+Xavier Centelles Soler
+Jordi Fábrega Freixas
+Jordi Guilera Domingo
+Romà Suñé Lago
+COMPETÈNCIES DE LA TITULACIÓ A LES QUALS CONTRIBUEIX L'ASSIGNATURA
+Específiques:
+1. Coneixements i capacitats per aplicar els fonaments de l'elasticitat i resistència de materials al comportament de sòlids reals.
+METODOLOGIES DOCENTS
+Classes combinades de teoria i problemes: s'exposa un tema i a continuació es plantegen i resolen problemes relacionats amb aquest
+contingut. Cada setmana es proposen uns quants exercicis perquè cada alumne els resogui a casa i els presenti la setmana següent.
+Aquests exercicis es tornen a l'alumne un cop feta la correcció a classe, i revisats per el professor.
+Cada alumne realitza 4 pràctiques laboratori (de 2h), i un treball en equip, de 3 estudiants, consistent en el disseny, anàlisi,
+construcció i assaig d'un element resistent.
+OBJECTIUS D'APRENENTATGE DE L'ASSIGNATURA
+- Determinar esforços de secció en peces prismàtiques, en el pla i a l'espai.
+- Verificar peces prismàtiques en l'aspecte resistent i de rigidesa
+- Elegir el tipus de secció i dimensionar la secció per a peces prismàtiques sotmeses a sol·licitacions estàtiques.
+- Resoldre els tipus elementals de peces hiperestàtiques
+- Comprovar a vinclament les peces sotmeses a compressió pura.
+HORES TOTALS DE DEDICACIÓ DE L'ESTUDIANTAT
+Tipus Hores Percentatge
+Hores grup petit 10,0 6.67
+Hores grup gran 50,0 33.33
+Hores aprenentatge autònom 90,0 60.00
+Data: 22/11/2026 Pàgina: 2 / 4
+Dedicació total: 150 h
+CONTINGUTS
+1. Peces prismàtiques
+Descripció:
+La peça prismàtica. Enllaços i accions. El mètode de les seccions. Diagrames d'esforços.
+Dedicació: 25h
+Grup gran/Teoria: 10h
+Aprenentatge autònom: 15h
+2. Esforç normal. Esforç de cisalladura.
+Descripció:
+Esforç normal. estructures reticulars planes. Cisalladura pura. Càlcul de reblons, cargols i pasadors.
+Dedicació: 15h
+Grup gran/Teoria: 6h
+Aprenentatge autònom: 9h
+3. Moment flector
+Descripció:
+Flexió pura: Hipòtesi de Navier. Flexió desviada. Flexió composta
+Dedicació: 17h
+Grup gran/Teoria: 8h
+Aprenentatge autònom: 9h
+4. Esforç tallant
+Descripció:
+Teoria general de les tensions tangencials degudes a l'esforç tallant.Seccions massisses: fòrmula de Collignon. Seccions de paret
+prima. Flexió simple: hipòtesi de Navier generalitzada. Dimensionat de seccions compostes.
+Dedicació: 19h
+Grup gran/Teoria: 8h
+Aprenentatge autònom: 11h
+5. Moment torsor
+Descripció:
+Teoria de Coulomb per a seccions circulars. Teoria de Saint Venant: aplicació a la secció rectangular. Fòrmules de Bredt per a
+perfils de paret prima. Flexió simple i torsió combinades.
+Dedicació: 15h
+Grup gran/Teoria: 6h
+Aprenentatge autònom: 9h
+Data: 22/11/2026 Pàgina: 3 / 4
+6. Deformacions a les peces prismàtiques
+Descripció:
+Teoremes i mètodes energètics. Equació diferencial de l'elàstica. Teoremes de Mohr.
+Dedicació: 14h
+Grup gran/Teoria: 6h
+Aprenentatge autònom: 8h
+7. Peces hiperestàtiques
+Descripció:
+Peces rectes d'un tram, i de diversos trams. Sistemes composts de vàries peces.
+Dedicació: 15h
+Grup gran/Teoria: 6h
+Aprenentatge autònom: 9h
+8. Vinclament de peces rectes
+Descripció:
+Vinclament de peces rectes. Fòrmula d'Euler. Càlcul de peces a vinclament.
+Dedicació: 5h
+Grup gran/Teoria: 2h
+Aprenentatge autònom: 3h
+Pràctiques de Laboratori
+Descripció:
+Pràctica 1. EXTENSOMETRIA ELÈCTRICA.
+Anàlisi, mitjançant galgues extensomètriques, de peces sotmeses a tracció uniaxial, biaxial i a flexió.
+Pràctica 2. MÈTODE DELS ELEMENTS FINITS.
+Anàlisi de peces prismàtiques mitjançant models de elements finits.
+Pràctica 3. FLEXIÓ DESVIADA.
+Estudi de la flexió d'un perfil segons eixos no principals d'inèrcia.
+Pràctica 4. ASSAIG D'UN ELEMENT RESISTENT.
+Assaig resistent i de rigidesa d'un element resistent construït per l'estudiant.
+Dedicació: 10h
+Grup petit/Laboratori: 8h
+Aprenentatge autònom: 2h
+Treball
+Descripció:
+El treball es realitza en grups de 3 estudiants. Consisteix en el disseny, càlcul, construcció i assaig (a la Pràctica 4) d'un element
+resistent.
+Dedicació: 15h
+Aprenentatge autònom: 15h
+Data: 22/11/2026 Pàgina: 4 / 4
+SISTEMA DE QUALIFICACIÓ
+Qualsevol acte de frau acadèmic, plagi, ús o tinença a l'abast de mitjans no autoritzats en qualsevol activitat d'avaluació comportarà
+la qualificació de zero (0) en la prova o lliurament afectat. A més, d'acord amb la normativa de la Universitat, la possible derivació
+dels fets per a l'obertura d'un expedient disciplinari implicarà que l'assignatura quedi en l'estat provisional de "pendent d'avaluació"
+fins a la resolució de l'expedient. La gestió d'aquestes incidències es desplega d’acord amb el Marc d'actuació per a la integritat
+acadèmica en l'avaluació de la UPC.
+Nota Final = 0,2 NT + 0,6 NE + 0,2 NLT
+NT: Nota de Test presencial, obtinguda al Test que es realitza a mitjans de quadrimestre
+NE: Nota de l'Examen Final presencial, nota ponderada de tots els exercicis de l'examen final
+NLT: Nota de Laboratori, obtinguda mitjançant les pràctiques de laboratori i del treball de curs
+Reavaluació: La Nota de l'Examen de Reavaluació (NER) substitueix la Nota de l'Examen Final (NE) i la Nota de l'Examen Parcial test
+(NT)
+NORMES PER A LA REALITZACIÓ DE LES PROVES.
+- Al Test i a la part de teoria de l'Examen Final i de l'Examen de Reavaluació, no es pot consultar res
+- A la part de Problemes de l'Examen Final i de l'Examen de Reavaluació només es pot consultar el formlari oficial (1 full DIN A4)
+- Al Test, a l'Examen Final i a l'Examen de Reavaluació només es pot emprar una calculadora no programable
+BIBLIOGRAFIA
+Bàsica:
+- Roure, Francesc; Frederic Marimon ; Xavier Ayneto. Resistencia de Materiales (Fascicles 1 a 8). Barcelona: Copistería Imatge, 2012.
+- Ayneto, Xavier ; Marimon, Frederic ; Pastor, M.Magcdalena ; Roure, Francesc. Enunciats de problemes amb solucions. Barcelona:
+Copisteria Imatge, 2018.
+- Ferrer, M. Resistencia de materiales : problemas resueltos [en línia]. 2a ed. Barcelona: Edicions UPC, 2002 [Consulta: 28/09/2026].
+Disponible a: https://upcommons.upc.edu/entities/publication/b6306ea6-5edf-4ef6-8866-13df14a2202e. ISBN 8483016214.
+- Marimon, Frederic ; Pastor, M. Magdalena ; Roure, Francesc ; Sanz, Jesús. Elasticitat i resistència de materials: pràctiques de
+laboratori i problemes. Barcelona: Copisteria Imatge, 2014.
+Complementària:
+- Ortiz Berrocal, Luis. Resistencia de materiales [en línia]. 3a. Madrid: Mc Graw-Hill, 2007 [Consulta: 23/09/2026]. Disponible a:
+https://www-ingebook-com.recursos.biblioteca.upc.edu/ib/NPcd/IB_BooksVis?cod_primaria=1000187&codigo_libro=3962.  ISBN
+9788448174613.
+- Gere, James M ; Goodno, Barry J ;. Mecánica de materiales. 9a. México: Cengage, 2019. ISBN 9786075268194.
+- Courbon, Jean. Tratado de resistencia de materiales. 2a. Madrid: Aguilar, 1968.
+- Fornons, José-María. El método de los elementos finitos en la ingeniería de estructuras. Barcelona: Universidad Politécnica de
+Barcelona, 1982. ISBN 8460026477.
+- Universitat politècnica de catalunya. Departament de resistència de materials i estructures a l'enginyeria. Elasticidad y resistencia de
+materiales : tablas. Barcelona: Serveis Gràfics de Copisteria Imatge, 2018.
+RECURSOS
+Material informàtic:
+- PRISMATIC 1.0 (http://www.upc.edu/demormee/index.htm). Material multimedia de suport a l'autoaprenentatge, accesible per
+Internet. Te continguts de teoria resumits, problemes resolts i problemes per a resoldre, amb possibilitat d'autoavaluació.

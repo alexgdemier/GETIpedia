@@ -1,0 +1,374 @@
+Data: 11/09/2026 Pàgina: 1 / 10
+Guia docent
+240051 - 240051 - Tecnologia del Medi Ambient i Sostenibilitat
+Última modificació: 18/06/2026
+Unitat responsable: Escola Tècnica Superior d'Enginyeria Industrial de Barcelona
+Unitat que imparteix: 713 - EQ - Departament d'Enginyeria Química.
+Titulació: GRAU EN ENGINYERIA EN TECNOLOGIES INDUSTRIALS (Pla 2010). (Assignatura obligatòria).
+GRAU EN ENGINYERIA D'AUTOMOCIÓ (Pla 2017). (Assignatura optativa).
+Curs: 2026 Crèdits ECTS: 6.0 Idiomes: Català, Castellà
+PROFESSORAT
+Professorat responsable: Puig Duran, Martí
+Bou Serra, Jorge
+Altres: Saperas Plana, Nuria
+Vinardell Cruañas, Sergi
+Hortós Lobera, Martí
+Villasante Dueñas, Juliana
+Marti Gregorio, Vicenç
+Darbra Roman, Rosa Maria
+Corruchaga Guerrero, Agustín
+Folch Beltran, Jaime
+Gonzalez Fernandez, Oscar
+Soler Turu, Lluis
+Jiménez Divins, Núria
+CAPACITATS PRÈVIES
+Fase inicial
+REQUISITS
+Fase inicial
+COMPETÈNCIES DE LA TITULACIÓ A LES QUALS CONTRIBUEIX L'ASSIGNATURA
+Específiques:
+4. Coneixements bàsics i aplicació de tecnologies mediambientals i sostenibilitat.
+Transversals:
+1. APRENENTATGE AUTÒNOM: Detectar mancances en el propi coneixement i superar-les mitjançant la reflexió crítica i l'elecció de la
+millor actuació per ampliar aquest coneixement.
+2. SOSTENIBILITAT I COMPROMÍS SOCIAL: Conèixer i comprendre la complexitat dels fenòmens econòmics i socials típics de la
+societat del benestar; capacitat per relacionar el benestar amb la globalització i la sostenibilitat; habilitat per usar de forma
+equilibrada i compatible la tècnica, la tecnologia, l'economia i la sostenibilitat.
+Data: 11/09/2026 Pàgina: 2 / 10
+METODOLOGIES DOCENTS
+L'assignatura es fonamenta en una metodologia expositiva (classe magistral) utilitzant com a suport transparències en Power Point
+per impartir la part teòrica (25%), una metodologia expositiva/participativa per impartir la part de problemes pràctics relacionats amb
+la teoria (20%), aprenentatge actiu i col·laboratiu per realitzar diferents pràctiques al llarg del curs (5%) i l'aprenentatge autònom
+(50%).
+Les pràctiques, les quals són obligatòriament presencials, es faran durant les hores de classe dedicades per aquesta activitat. Segons
+la tipologia de la pràctica i prèviament a la seva realització, els alumnes hauran de presentar un informe individual sobre la pràctica
+esmentada seguint les indicacions del guió d'aquesta, l'informe previ és obligatori per a què la sessió pràctica sigui avaluada. En
+finalitzar la classe, els alumnes lliuraran un informe amb la resolució del problema plantejat a la pràctica.
+Es contempla la possibilitat d'introduir metodologies d'innovació docent.
+OBJECTIUS D'APRENENTATGE DE L'ASSIGNATURA
+L'assignatura pretén proporcionar als estudiants un seguit de coneixements per analitzar i resoldre la problemàtica mediambiental,
+així com tenir la capacitat per proposar alternatives sostenibles, sobretot en aquells aspectes relacionats amb l'activitat industrial. Per
+tant, en finalitzar el curs l'estudiant ha de ser capaç de:
+1. Avaluar l'impacte ambiental d'una activitat.
+2. Calcular i dissenyar equips per reduir l'impacte ambiental d'una activitat.
+3. Identificar i formular alternatives per minimitzar l'impacte ambiental d'una activitat.
+4. Descriure i avaluar propostes que facin més sostenible una activitat.
+HORES TOTALS DE DEDICACIÓ DE L'ESTUDIANTAT
+Tipus Hores Percentatge
+Hores grup petit 6,0 4.00
+Hores grup gran 54,0 36.00
+Hores aprenentatge autònom 90,0 60.00
+Dedicació total: 150 h
+CONTINGUTS
+TEMA 1-INTRODUCCIÓ
+Descripció:
+Sostenibilitat: capacitat de carrega, concepte, variables i definicions;
+desenvolupament sostenible; triangle de la sostenibilitat; paper tecnològic; indicadors de sostenibilitat. Gestió Ambiental:
+resposta als principis de sostenibilitat; principis i evolució de la gestió ambiental; punts crítics de la gestió ambiental; impacte del
+producte; eines de gestió ambiental. ACV. Ecodisseny; indicadors d'impacte ambiental. Balanços de matèria i energia.
+Objectius específics:
+Objectius 1 a 4.
+Activitats vinculades:
+Classes de teoria
+Classes de problemes
+Aprenentatge autònom
+Dedicació: 23h
+Grup gran/Teoria: 5h
+Grup mitjà/Pràctiques: 4h
+Aprenentatge autònom: 14h
+Data: 11/09/2026 Pàgina: 3 / 10
+TEMA 2-EL MEDI AMBIENT DE LES AIGÜES SUPERFICIALS
+Descripció:
+El cicle hidrològic de l'aigua: utilització de l'aigua. La qualitat de l'aigua: paràmetres físics, químics i biològics; indicadors de la
+qualitat de l'aigua. Mecanismes naturals de la depuració de l'aigua: classificació dels diferents mecanismes; DBO i DQO; cinètica
+de la degradació aeròbica de la matèria orgànica; efecte de la matèria orgànica en els rius; eutrofització. Tractaments d'aigües
+d'abastament: potabilització i condicionament de l'aigua. Tractament d'aigües residuals: característiques de les aigües residuals;
+pretractaments; tractaments primaris; tractaments secundaris; tractaments terciaris; reutilització. Gestió dels fangs. El pla de
+sanejament i el seu finançament.
+Objectius específics:
+Objectius 1 a 4
+Activitats vinculades:
+Classes de teoria
+Classes de problemes
+Pràctica
+Aprenentatge autònom
+Dedicació: 32h
+Grup gran/Teoria: 6h
+Grup mitjà/Pràctiques: 7h
+Aprenentatge autònom: 19h
+TEMA 3-EL MEDI AMBIENT ATMOSFÈRIC
+Descripció:
+Contaminació atmosfèrica: tipus de contaminants; qualitat de l'aire (ICQA). Els contaminants atmosfèrics: origen,
+característiques i efectes. Mecanismes naturals de depuració de l'aire: factors meteorològics; mecanismes de dispersió de
+contaminants; models de dispersió de contaminants. Mecanismes de prevenció, control i correcció de la contaminació: tipus
+d'equip i selecció; equips pel control de l'emissió de partícules; equips pel control de l'emissió de gasos.
+Objectius específics:
+Objectius 1 a 4
+Activitats vinculades:
+Classes teoria
+Classes problemes
+Pràctica
+Apenentatge autònom
+Dedicació: 27h
+Grup gran/Teoria: 5h
+Grup mitjà/Pràctiques: 6h
+Aprenentatge autònom: 16h
+Data: 11/09/2026 Pàgina: 4 / 10
+TEMA 4-EL MEDI AMBIENT DEL SÒL I DE LES AIGÜES SUBTERRÀNIES
+Descripció:
+El sòl i les aigües subterrànies: flux de les aigües subterrànies, llei de Darcy. La degradació del sòl: mecanismes de degradació;
+metalls pesants; hidrocarburs; altres compostos tòxics. Mecanismes naturals que afecten els contaminants en el sòl: transport
+per advecció, dispersió i difusió, retenció i atenuació. Tractaments per a la recuperació de sòls: classificació i selecció; retirada i
+deposició a l'abocador; estabilització i confinament; tractaments fisicoquímics, biològics i tèrmics. Tractaments per a la
+recuperació d'aigües subterrànies.
+Objectius específics:
+Objectius 1 a 4
+Activitats vinculades:
+Classes de teoria
+Classes de problemes
+Aprenentatge autònom
+Dedicació: 21h
+Grup gran/Teoria: 4h
+Grup mitjà/Pràctiques: 4h
+Aprenentatge autònom: 13h
+TEMA 5-EL MEDI AMBIENT I ELS RESIDUS
+Descripció:
+Definició de residu: la problemàtica dels residus sòlids. Classificació dels residus. Gestió dels residus: minimització, valoració,
+reutilització i reciclatge, aprofitament energètic. Tractament dels residus sòlids urbans (RSU): característiques dels RSU; recollida
+selectiva; tractament biològic: compostatge; tractament tèrmic; abocadors. Els residus industrials i el seu tractament:
+característiques; el catàleg de residus; tractaments fisicoquímics i biològics; tractaments tèrmics; abocadors.
+Objectius específics:
+Objectius 1 a 4
+Activitats vinculades:
+Classes de teoria
+Classes de problemes
+Aprenentatge autònom
+Dedicació: 20h
+Grup gran/Teoria: 5h
+Grup mitjà/Pràctiques: 3h
+Aprenentatge autònom: 12h
+Data: 11/09/2026 Pàgina: 5 / 10
+TEMA 6-IMPACTE AMBIENTAL ACCIDENTAL
+Descripció:
+Introducció: definició de risc, tipus i paràmetres de mesura. Riscos greus: legislació. L'anàlisi de risc: mètodes d'identificació de
+riscos. Tipus d'accidents: incendis; explosions; BLEVE-bola de foc; dispersió de núvols tòxics; el perill dels gasos inerts. Avaluació
+de conseqüències: models de vulnerabilitat (Pròbit).
+Objectius específics:
+Objectius 1 a 4
+Activitats vinculades:
+Classes de teoria
+Classes de problemes
+Pràctica
+Aprenentatge autònom
+Dedicació: 27h
+Grup gran/Teoria: 5h
+Grup mitjà/Pràctiques: 6h
+Aprenentatge autònom: 16h
+ACTIVITATS
+PRÀCTICA 1. CANON DE L'AIGUA
+Descripció:
+Estimació del canon a pagar per l'abocament d'aigua residual.
+Objectius específics:
+Objectius 1 a 4
+Material:
+Guió de la pràctica. Apunts de classe. Transparències.
+Lliurament:
+Informe previ abans de realitzar la pràctica.
+Informe amb la resolució del problema proposat a la pràctica en finalitzar la classe.
+Competències relacionades:
+CE16. Coneixements bàsics i aplicació de tecnologies mediambientals i sostenibilitat.
+02 SCS. SOSTENIBILITAT I COMPROMÍS SOCIAL: Conèixer i comprendre la complexitat dels fenòmens econòmics i socials típics
+de la societat del benestar; capacitat per relacionar el benestar amb la globalització i la sostenibilitat; habilitat per usar de forma
+equilibrada i compatible la tècnica, la tecnologia, l'economia i la sostenibilitat.
+07 AAT. APRENENTATGE AUTÒNOM: Detectar mancances en el propi coneixement i superar-les mitjançant la reflexió crítica i
+l'elecció de la millor actuació per ampliar aquest coneixement.
+Dedicació: 4h
+Grup mitjà/Pràctiques: 2h
+Aprenentatge autònom: 2h
+Data: 11/09/2026 Pàgina: 6 / 10
+PRÀCTICA 2. ESTIMACIÓ D'EMISSIONS EN DIPÒSITS D'EMMAGATZEMATGE DE DISSOLVENTS
+Descripció:
+Aplicació del programari TANKS de l'EPA per estimar l'emissió de dissolvents des de dipòsits d'emmagatzematge.
+Objectius específics:
+Objectius 1 a 4
+Material:
+Guió de la pràctica. Apunts de classe. Transparències. Problemes resolts. Programari TANKS.
+Lliurament:
+Informe previ abans de realitzar la pràctica.
+Informe amb la resolució del problema proposat a la pràctica en finalitzar la classe.
+Competències relacionades:
+CE16. Coneixements bàsics i aplicació de tecnologies mediambientals i sostenibilitat.
+02 SCS. SOSTENIBILITAT I COMPROMÍS SOCIAL: Conèixer i comprendre la complexitat dels fenòmens econòmics i socials típics
+de la societat del benestar; capacitat per relacionar el benestar amb la globalització i la sostenibilitat; habilitat per usar de forma
+equilibrada i compatible la tècnica, la tecnologia, l'economia i la sostenibilitat.
+07 AAT. APRENENTATGE AUTÒNOM: Detectar mancances en el propi coneixement i superar-les mitjançant la reflexió crítica i
+l'elecció de la millor actuació per ampliar aquest coneixement.
+Dedicació: 4h
+Grup mitjà/Pràctiques: 2h
+Aprenentatge autònom: 2h
+PRÀCTICA 3. SIMULACIÓ DE LA DISPERSIÓ DE GASOS TÒXICS I INFLAMABLES MITJANÇANT EL PROGRAMARI
+ALOHA
+Descripció:
+Estudi de l'evolució de la dispersió de gasos tòxics i inflamanbles emprant el progamari ALOHA de l'EPA.
+Objectius específics:
+Objectius 1 a 4.
+Material:
+Guió de la pràctica. Apunts de classe. Transparències. Problemes resolts. Programari ALOHA
+Lliurament:
+Informe previ abans de realitzar la pràctica.
+Informe amb la resolució del problema proposat a la pràctica en finalitzar la classe.
+Competències relacionades:
+CE16. Coneixements bàsics i aplicació de tecnologies mediambientals i sostenibilitat.
+02 SCS. SOSTENIBILITAT I COMPROMÍS SOCIAL: Conèixer i comprendre la complexitat dels fenòmens econòmics i socials típics
+de la societat del benestar; capacitat per relacionar el benestar amb la globalització i la sostenibilitat; habilitat per usar de forma
+equilibrada i compatible la tècnica, la tecnologia, l'economia i la sostenibilitat.
+07 AAT. APRENENTATGE AUTÒNOM: Detectar mancances en el propi coneixement i superar-les mitjançant la reflexió crítica i
+l'elecció de la millor actuació per ampliar aquest coneixement.
+Dedicació: 4h
+Grup mitjà/Pràctiques: 2h
+Aprenentatge autònom: 2h
+Data: 11/09/2026 Pàgina: 7 / 10
+PRACTICA 4. QUALITAT DE L'AIGUA
+Descripció:
+Determinació al laboratori d'indicadors de contaminació d'aigües i avaluació de la seva qualitat
+Objectius específics:
+1 a 4
+Material:
+Laboratori de química ambiental amb sensors i espectrofotòmetres per a la detecció i quantificació de contaminants
+Lliurament:
+Treball previ i informe de pràctiques
+Competències relacionades:
+CE16. Coneixements bàsics i aplicació de tecnologies mediambientals i sostenibilitat.
+02 SCS. SOSTENIBILITAT I COMPROMÍS SOCIAL: Conèixer i comprendre la complexitat dels fenòmens econòmics i socials típics
+de la societat del benestar; capacitat per relacionar el benestar amb la globalització i la sostenibilitat; habilitat per usar de forma
+equilibrada i compatible la tècnica, la tecnologia, l'economia i la sostenibilitat.
+07 AAT. APRENENTATGE AUTÒNOM: Detectar mancances en el propi coneixement i superar-les mitjançant la reflexió crítica i
+l'elecció de la millor actuació per ampliar aquest coneixement.
+Dedicació: 4h
+Grup mitjà/Pràctiques: 2h
+Aprenentatge autònom: 2h
+EXAMEN PARCIAL 1
+Descripció:
+Examen tipus test que es realitza a meitat de curs, durant la setmana d’exàmens parcials.
+Objectius específics:
+Objectius 1 a 4
+Material:
+Formulari de l'assignatura
+Calculadora no programable
+Lliurament:
+Respostes a les preguntes d'examen
+Full en brut utilitzat per a la resolució
+Competències relacionades:
+CE16. Coneixements bàsics i aplicació de tecnologies mediambientals i sostenibilitat.
+02 SCS. SOSTENIBILITAT I COMPROMÍS SOCIAL: Conèixer i comprendre la complexitat dels fenòmens econòmics i socials típics
+de la societat del benestar; capacitat per relacionar el benestar amb la globalització i la sostenibilitat; habilitat per usar de forma
+equilibrada i compatible la tècnica, la tecnologia, l'economia i la sostenibilitat.
+07 AAT. APRENENTATGE AUTÒNOM: Detectar mancances en el propi coneixement i superar-les mitjançant la reflexió crítica i
+l'elecció de la millor actuació per ampliar aquest coneixement.
+Dedicació: 12h
+Grup gran/Teoria: 1h
+Aprenentatge autònom: 11h
+Data: 11/09/2026 Pàgina: 8 / 10
+EXAMEN PARCIAL 2
+Descripció:
+Examen tipus test que es realitza a final de curs, en la franja horària assignada a l’examen final.
+Objectius específics:
+Objectius 1 a 4
+Material:
+Formulari de l'assignatura
+Calculadora no programable
+Lliurament:
+Respostes a les preguntes d'examen
+Full en brut utilitzat per a la resolució
+Dedicació: 12h
+Grup gran/Teoria: 1h
+Aprenentatge autònom: 11h
+EXAMEN FINAL
+Descripció:
+Examen final de l’assignatura, consistent en la resolució de 3 problemes.
+Objectius específics:
+Objectius 1 a 4
+Material:
+Formulari de l'assignatura
+Lliurament:
+Resolució dels 3 problemes de l’examen final, lliurada en 3 fulls individuals, un per a cada problema.
+Competències relacionades:
+CE16. Coneixements bàsics i aplicació de tecnologies mediambientals i sostenibilitat.
+02 SCS. SOSTENIBILITAT I COMPROMÍS SOCIAL: Conèixer i comprendre la complexitat dels fenòmens econòmics i socials típics
+de la societat del benestar; capacitat per relacionar el benestar amb la globalització i la sostenibilitat; habilitat per usar de forma
+equilibrada i compatible la tècnica, la tecnologia, l'economia i la sostenibilitat.
+07 AAT. APRENENTATGE AUTÒNOM: Detectar mancances en el propi coneixement i superar-les mitjançant la reflexió crítica i
+l'elecció de la millor actuació per ampliar aquest coneixement.
+Dedicació: 30h
+Grup gran/Teoria: 2h
+Aprenentatge autònom: 28h
+Data: 11/09/2026 Pàgina: 9 / 10
+SISTEMA DE QUALIFICACIÓ
+Qualsevol acte de frau acadèmic, plagi, ús o tinença a l'abast de mitjans no autoritzats en qualsevol activitat d'avaluació comportarà
+la qualificació de zero (0) en la prova o lliurament afectat. A més, d'acord amb la normativa de la Universitat, la possible derivació
+dels fets per a l'obertura d'un expedient disciplinari implicarà que l'assignatura quedi en l'estat provisional de "pendent d'avaluació"
+fins a la resolució de l'expedient. La gestió d'aquestes incidències es desplega d’acord amb el Marc d'actuació per a la integritat
+acadèmica en l'avaluació de la UPC.
+La nota final de l'assignatura serà la nota obtinguda segons la fórmula següent.
+NOTA FINAL: NF = 0,1·NP + 0,2·NEP1 + 0,2·NEP2 + 0,5·NEF
+NP: nota mitjana de pràctiques
+NEP1: nota examen parcial a meitat de curs
+NEP2: nota de l'examen parcial a final de curs
+NEF: nota examen final
+En els exàmens parcials hi entren els temes impartits a cada meitat de quadrimestre. A l'examen final hi entra tota l'assignatura.
+En cas de realitzar l'examen de re-avaluació, la nota obtinguda en el mateix constituirà el 90% de la nota final, mantenint-se el 10%
+corresponent a la nota de pràctiques (NP) obtinguda durant el curs o bé convalidada d'algun curs anterior.
+NORMES PER A LA REALITZACIÓ DE LES PROVES.
+Les proves, tant dels exàmens parcials, com de l'examen final, com el de re-avaluació, són escrites i només es pot dur el formulari
+autoritzat de l'assignatura. En els exàmens parcials de tipus test no es podrà utilitzar calculadora programable, però sí una
+calculadora no programable. L’ús de calculadora programable només estarà permès en l’examen final (resolució de 3 problemes).
+Després de la realització dels exàmens parcials de tipus test, es recollirà també el full en brut utilitzat per a la resolució.
+L'examen parcial a meitat de curs (1 h, tipus test) es realitzarà durant la setmana dels parcials. L'examen parcial a final de curs (1 h,
+tipus test) es realitzarà a l'hora designada per fer l'examen final. L'examen final (2 h, problemes) es realitzarà a l'hora designada per
+fer l'examen final.
+L'examen de re-avaluació constarà d'un test (30% de la nota de l'examen de Reava) una resolució de problemes (70 % de la nota de
+l'examen de Reava).
+BIBLIOGRAFIA
+Bàsica:
+- Davis, Mackenzie Leo ; David A. Cornwell. Introduction to environmental engineering [en línia]. 6th ed. New York: McGraw-Hill,
+2023  [Consulta:  09/12/2025].  Disponible  a:
+https://ebookcentral-proquest-com.recursos.biblioteca.upc.edu/lib/upcatalunya-ebooks/detail.action?pq-origsite=primo&docID=6883
+028. ISBN 9781264360932.
+- Glynn, Henry J. ; Heinke, Gary W. Ingeniería ambiental. 2a ed.. México: Prentice-Hall, 1999. ISBN 9701702662.
+- Kiely, Gerard. Environmental engineering. Boston: McGraw-Hill, 2007. ISBN 99780070634299.
+- Peavy, Howard S. Environmental engineering. Nova York: McGraw-Hill, 1985. ISBN 0070491348.
+-  Arnaldos,  Josep.  Tecnologia  del  medi  ambient  :  fonaments,  problemes  i  qüestions.  Barcelona:  Kit-Book,  2016.  ISBN
+9788494576225.
+Complementària:
+- Casal, Joaquim [et al.]. Análisis del riesgo en instalaciones industriales [en línia]. Barcelona: Edicions UPC, 1999 [Consulta:
+09/12/2025].  Disponible  a:  https://upcommons.upc.edu/entities/publication/3ef319fb-839b-48fa-945e-7c46035ece45.  ISBN
+8483012278.
+- Torres López, A. L. Medi ambient i tecnologia : guia ambiental de la UPC [en línia]. Barcelona: Edicions UPC, 1998 [Consulta:
+09/12/2025].  Disponible  a:  https://upcommons.upc.edu/entities/publication/5368b7f8-857e-4012-8896-28b0c433011e.  ISBN
+8483012782.
+- Casal, Joaquim. Evaluation of the effects and consequences of major accidents in industrial plants [en línia]. 2nd ed. Amsterdam:
+Elsevier,  2018  [Consulta:  10/09/2026].  Disponible  a:
+https://ebookcentral-proquest-com.recursos.biblioteca.upc.edu/lib/upcatalunya-ebooks/detail.action?pq-origsite=primo&docID=5056
+836. ISBN 9780444638830.
+Data: 11/09/2026 Pàgina: 10 / 10
+- LaGrega, Michael D. Gestión de residuos tóxicos : tratamiento, eliminación y recuperación de suelos. Madrid: McGraw-Hill, 1996.
+ISBN 8448107128.
+- Metcalf & Eddy, Inc. Wastewater engineering : treatment and resource recovery [en línia]. 5th ed. New York: MacGraw-Hill, 2014
+[Consulta:  18/06/2025].  Disponible  a:
+https://ebookcentral-proquest-com.recursos.biblioteca.upc.edu/lib/upcatalunya-ebooks/detail.action?pq-origsite=primo&docID=5662
+641. ISBN 9780073401188.
+- Edzwald, James K. Water quality & treatment : a handbook on drinking water [en línia]. 6th. Nova York: Mc Graw-Hill, cop. 2011
+[Consulta:  18/06/2025].  Disponible  a:
+https://www-accessengineeringlibrary-com.recursos.biblioteca.upc.edu/content/book/9780071630115?implicit-login=true.  ISBN
+9780071630115.
+- Dorf, Richard C. Technology, humans and society : toward a sustainable world [en línia]. San Diego: Academic Press, 2001
+[Consulta:  14/07/2025].  Disponible  a:
+https://www-sciencedirect-com.recursos.biblioteca.upc.edu/book/9780122210907/technology-humans-and-society.  ISBN
+1281038156.
+RECURSOS
+Material audiovisual:
+- Tecnologia Medi ambient i Sostenibilitat. Transparències part teòrica. Recurs
+- Tecnologia Medi Ambient i Sostenibilitat. Problemes i pràctiques. Recurs
+Enllaç web:
+- http://www.eea.europa.eu/- http://www20.gencat.cat/portal/site/mediambient- http://www.epa.gov/
+Altres recursos:

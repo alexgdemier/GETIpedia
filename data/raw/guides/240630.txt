@@ -1,0 +1,119 @@
+Data: 28/11/2026 Pàgina: 1 / 4
+Guia docent
+240630 - 240630 - Sistemes de Distribució de Canonades
+Última modificació: 08/04/2026
+Unitat responsable: Escola Tècnica Superior d'Enginyeria Industrial de Barcelona
+Unitat que imparteix: 729 - MF - Departament de Mecànica de Fluids.
+Titulació: GRAU EN ENGINYERIA EN TECNOLOGIES INDUSTRIALS (Pla 2010). (Assignatura optativa).
+Curs: 2026 Crèdits ECTS: 4.5 Idiomes: Anglès
+PROFESSORAT
+Professorat responsable: FRANCESC XAVIER ESCALER PUIGORIOL
+Altres: FRANCESC XAVIER ESCALER PUIGORIOL
+CAPACITATS PRÈVIES
+Fonaments de la Mecànica de Fluids
+COMPETÈNCIES DE LA TITULACIÓ A LES QUALS CONTRIBUEIX L'ASSIGNATURA
+Transversals:
+1. APRENENTATGE AUTÒNOM: Detectar mancances en el propi coneixement i superar-les mitjançant la reflexió crítica i l'elecció de la
+millor actuació per ampliar aquest coneixement.
+METODOLOGIES DOCENTS
+Aquesta assignatura s'impartirà mitjançant classes expositives i classes de problemes. Les classes expositives serviran per que el
+professor expliqui la teoria i la comenti amb els alumnes. Les classes de problemes seran participatives on el professor orientarà els
+alumnes en la resolució de casos pràctics.
+OBJECTIUS D'APRENENTATGE DE L'ASSIGNATURA
+L'objectiu de l'assignatura és que l'estudiant aprengui a aplicar de forma organitzada i sistemàtica els principis fonamentals que
+regeixen el transport dels fluids per l'interior de conductes. Amb aquestes competències l'estudiant ha de ser capaç de plantejar i/o
+resoldre un sistema de distribució, tant d'un líquid com d'un gas, a través d'una xarxa de conductes de complexitat diversa.
+Concretament, l'estudiant ha de:
+- Saber identificar el tipus de flux objecte d'estudi i les seves característiques físiques.
+- Comprendre les equacions que regeixen el flux intern.
+- Resoldre fluxos permanents incompressibles en xarxes.
+- Resoldre fluxos transitoris. Predicció del cop d'ariet.
+- Resoldre fluxos permanents compressibles.
+HORES TOTALS DE DEDICACIÓ DE L'ESTUDIANTAT
+Tipus Hores Percentatge
+Hores grup gran 45,0 40.00
+Hores aprenentatge autònom 67,5 60.00
+Dedicació total: 112.5 h
+Data: 28/11/2026 Pàgina: 2 / 4
+CONTINGUTS
+- REPÀS DE LA MECÀNICA DE FLUIDS
+Dedicació: 15h
+Grup gran/Teoria: 3h
+Grup mitjà/Pràctiques: 3h
+Aprenentatge autònom: 9h
+- FLUX INTERN INCOMPRESSIBLE
+Dedicació: 22h 30m
+Grup gran/Teoria: 4h 30m
+Grup mitjà/Pràctiques: 4h 30m
+Aprenentatge autònom: 13h 30m
+- FLUX INTERN TRANSITORI. COP D'ARIET
+Dedicació: 37h 30m
+Grup gran/Teoria: 7h 30m
+Grup mitjà/Pràctiques: 7h 30m
+Aprenentatge autònom: 22h 30m
+- FLUX INTERN COMPRESSIBLE
+Dedicació: 37h 30m
+Grup gran/Teoria: 7h 30m
+Grup mitjà/Pràctiques: 7h 30m
+Aprenentatge autònom: 22h 30m
+ACTIVITATS
+RESOLUCIÓ PROBLEMES PER ESCRIT TEMA 1
+Dedicació: 6h
+Aprenentatge autònom: 6h
+RESOLUCIÓ PROBLEMES PER ESCRIT TEMA 2
+Dedicació: 9h
+Aprenentatge autònom: 9h
+RESOLUCIÓ PROBLEMES PER ESCRIT TEMA 3
+Dedicació: 10h
+Aprenentatge autònom: 10h
+Data: 28/11/2026 Pàgina: 3 / 4
+RESOLUCIÓ PROBLEMES PER ESCRIT TEMA 4
+Dedicació: 10h
+Aprenentatge autònom: 10h
+SIMULACIÓ NUMÈRICA AMB COMPUTADOR 1
+Dedicació: 5h
+Activitats dirigides: 5h
+SIMULACIÓ NUMÈRICA AMB COMPUTADOR 2
+Dedicació: 5h
+Activitats dirigides: 5h
+ASSISTÈNCIA I PARTICIPACIÓ A L'AULA
+Dedicació: 22h 30m
+Grup mitjà/Pràctiques: 22h 30m
+SISTEMA DE QUALIFICACIÓ
+Qualsevol acte de frau acadèmic, plagi, ús o tinença a l'abast de mitjans no autoritzats en qualsevol activitat d'avaluació comportarà
+la qualificació de zero (0) en la prova o lliurament afectat. A més, d'acord amb la normativa de la Universitat, la possible derivació
+dels fets per a l'obertura d'un expedient disciplinari implicarà que l'assignatura quedi en l'estat provisional de "pendent d'avaluació"
+fins a la resolució de l'expedient. La gestió d'aquestes incidències es desplega d’acord amb el Marc d'actuació per a la integritat
+acadèmica en l'avaluació de la UPC.
+Nota final = 0.25*nota examen final + 0.25*nota exercicis resolts + 0.25*nota treballs grup +0.25*nota participació a l'aula
+NORMES PER A LA REALITZACIÓ DE LES PROVES.
+Per aprovar, cal tenir una nota diferent de cero en tres de les quatre qualificacions parcials.
+Data: 28/11/2026 Pàgina: 4 / 4
+BIBLIOGRAFIA
+Bàsica:
+- White, F.M. Mecánica de fluidos [en línia]. 6a ed. Madrid: McGraw-Hill, cop. 2008 [Consulta: 09/09/2026]. Disponible a:
+https://www-ingebook-com.recursos.biblioteca.upc.edu/ib/NPcd/IB_BooksVis?cod_primaria=1000187&codigo_libro=4144.  ISBN
+9788448166038.
+- Streeter, Victor L; Wylie, E. Benjamin; Bedford, Keith W; Saldarriaga, Juan G. Mecánica de fluidos. 9a ed. México: McGraw-Hill, cop.
+2000. ISBN 9586009874.
+- Shames, Irving Herman. Mecánica de fluidos. 3a ed. Colombia: McGraw-Hill, 1995. ISBN 9586002462.
+- Potter, Merle C ; Wigger, David C. ; Ramadan, Bassem. Mecánica de fluidos. 4ª ed. México: Cengage, cop. 2015. ISBN
+9786075194509.
+- Çengel, Yunus A; Cimbala, John M; Fadeeva Sknarina, Sofía. Mecánica de fluidos : fundamentos y aplicaciones [en línia]. 4a ed.
+México,  DF:  McGraw-Hill,  2018  [Consulta:  09/09/2026].  Disponible  a:
+https://www-ingebook-com.recursos.biblioteca.upc.edu/ib/NPcd/IB_BooksVis?cod_primaria=1000187&codigo_libro=8102.  ISBN
+9781456260941.
+- Gerhart, Philip M; Gross, Richard J; Hochstein, John I. Fundamentos de mecánica de fluidos. 2a ed. Argentina: Addison-Wesley
+Iberoamericana, cop. 1995. ISBN 0201601052.
+- Munson, Bruce Roy; Young, Donald F; Okiishi, Theodore Hisao. Fundamentos de mecánica de fluidos. México: Limusa-Wiley, 1999.
+ISBN 9681850424.
+Complementària:
+- Larock, Bruce E; Jeppson, Roland W; Watters, Gary Z. Hydraulics of pipeline systems. Boca Raton, etc: CRC, cop. 2000. ISBN
+0849318068.
+- Anderson, John David. Modern compressible flow : with historical perspective [en línia]. 4th ed. Boston: McGraw-Hill, 2021
+[Consulta:  09/09/2026].  Disponible  a:
+https://ebookcentral-proquest-com.recursos.biblioteca.upc.edu/lib/upcatalunya-ebooks/detail.action?pq-origsite=primo&docID=6212
+892. ISBN 9781260570823.
+RECURSOS
+Altres recursos:
+Documentació a ATENEA de l'assignatura

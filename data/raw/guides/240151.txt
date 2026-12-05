@@ -1,0 +1,197 @@
+Data: 22/11/2026 Pàgina: 1 / 5
+Guia docent
+240151 - 240151 - Tecnologia i Selecció de Materials
+Última modificació: 30/06/2026
+Unitat responsable: Escola Tècnica Superior d'Enginyeria Industrial de Barcelona
+Unitat que imparteix: 702 - CEM - Departament de Ciència i Enginyeria de Materials.
+Titulació: GRAU EN ENGINYERIA EN TECNOLOGIES INDUSTRIALS (Pla 2010). (Assignatura obligatòria).
+Curs: 2026 Crèdits ECTS: 4.5 Idiomes: Català, Castellà
+PROFESSORAT
+Professorat responsable: ANTONIO MANUEL MATEO GARCIA (Q1)
+ELISA RUPÉREZ (Q2)
+Altres: Hernández Expósito, Ana
+Villalobos Gutiérrez, Crisanto José
+COMPETÈNCIES DE LA TITULACIÓ A LES QUALS CONTRIBUEIX L'ASSIGNATURA
+Específiques:
+1. Coneixement dels fonaments de ciència, tecnologia i química de materials. Comprendre la relació entre la microestructura, la
+síntesi o processat i les propietats dels materials.
+METODOLOGIES DOCENTS
+Durant el curs s'imparteixen classes teòriques i pràctiques de laboratori, així com aprenentatge autònom, relacionant-se els
+coneixements adquirits en la pràctica amb els fonaments teòrics.
+Hores presencials:
+Teoria: 45 h (3h/setmana = 2 sessions de 1.5h)
+Laboratoris: 6 h (4 sessions de 1.5 hores, 1 sessió per setmana. Grups fins a 15 estudiants)
+OBJECTIUS D'APRENENTATGE DE L'ASSIGNATURA
+En finalitzar el curs, l'estudiantat hauria de ser capaç de:
+- Implementar les metodologies per a seleccionar materials i processos de conformació en vers a la seva aplicació industrial.
+- Coneixer els fonaments de les tècniques de processament (conformació, tractaments tèrcmics i soldadura) més comunes per a les
+diferents families de materials, així com valorar la seva idoneitat segons l'aplicació final.
+- Saber com el processament afecta a la estructura i a les propietats dels materials.
+HORES TOTALS DE DEDICACIÓ DE L'ESTUDIANTAT
+Tipus Hores Percentatge
+Hores grup gran 39,2 34.81
+Hores aprenentatge autònom 67,5 59.95
+Hores grup petit 5,9 5.24
+Dedicació total: 112.6 h
+Data: 22/11/2026 Pàgina: 2 / 5
+CONTINGUTS
+6. SELECCIÓ DE MATERIALS
+Descripció:
+- Presentació de l'assignatura i entrega del full amb informació sobre avaluació i calendari previst.
+- Procés de disseny
+- Tipus de disseny
+- Eines de disseny
+- Interaccions entre funció, material, forma i procés
+- Gràfics de propietats dels materials
+- Propietats dels materials
+- Representació dels materials en els gràfics d'Ashby
+- Selecció de materials
+- Estratègies de selecció
+- Índexs de prestacions
+- Influència de la forma en la selecció
+Dedicació: 23h
+Grup gran/Teoria: 5h
+Grup petit/Laboratori: 6h
+Aprenentatge autònom: 12h
+1. MATERIES PRIMES I PRODUCTES SEMIELABORATS
+Descripció:
+- Processos siderúrgics: del mineral als productes semielaborats de colada continua
+- Alto forn
+- Convertidors
+- Forn elèctric
+- Operacions d'afí
+- Colada continua
+- Cubilot
+- Producció de l'alumini
+- Procés Bayer
+- Electròlisis
+- Producció de pols metàl·lics
+- Característiques del pols
+- Atomització
+- Matèries primes ceràmiques
+- Matèries primes polimèriques
+- Síntesi dels polímers: polimerització
+- Additius
+Dedicació: 7h
+Grup gran/Teoria: 2h
+Aprenentatge autònom: 5h
+Data: 22/11/2026 Pàgina: 3 / 5
+3. CONFORMAT DE METALS PER EMMOTLLAMENT
+Descripció:
+- Solidificació: pell tancada i pell oberta
+- Defectologia de solidificació
+- Tecnologia d'emmotllament
+- Tipus de motllos
+- Sistemes d'omplerta i alimentació
+- Altres tècniques d'emmotllament
+- En càscara
+- A la cera perduda
+- Per injecció
+- Avantatges i limitacions del conformat per emmotllament
+Dedicació: 6h
+Grup gran/Teoria: 2h
+Aprenentatge autònom: 4h
+4. CONFORMAT DE CERÀMIQUES
+Descripció:
+- Treball del vidre
+- Corba viscositat - temperatura
+- Premsat
+- Bufat
+- Estirat
+- Vitroceràmiques
+- Conformat de partícules
+- Premsat
+- Conformat hidroplàstic
+- Moldeig en barbotina
+- Secat i cocció
+- El ciment
+- Moldeig en cinta (Tape casting)
+Dedicació: 6h
+Grup gran/Teoria: 2h
+Aprenentatge autònom: 4h
+Data: 22/11/2026 Pàgina: 4 / 5
+2. TRACTAMENTS TÈRMICS
+Descripció:
+- Teoria metal·lúrgica dels tractaments tèrmics dels acers
+- Classificació general dels tractaments tèrmics
+- Transformacions isotèrmiques: Diagrames TTT
+- Transformacions per refredament continu: Diagrames CCT
+- Tractaments tèrmics màssics
+- Recuits: normalitzat, total i isotèrmic
+- Tractaments subcrítics: recuits de globulització, de recristal·lització i d'eliminació de tensions
+- Austempering i martempering
+- Tremp i revingut: Concepte de trempabilitat i mitjans de refredament
+- Tractaments tèrmics de superfície
+- Tremp per inducció
+- Tremp a la flama
+- Cementació
+- Carbonitruració
+- Nitruració
+- Tractaments tèrmics de les foses: l'austrempat
+- Tractaments tèrmics d'aliatges no fèrrics: envelliment o maduració
+Dedicació: 20h
+Grup gran/Teoria: 4h
+Grup petit/Laboratori: 6h
+Aprenentatge autònom: 10h
+5. COMPORTAMENT EN SERVEI
+Descripció:
+Fractura i fatiga
+Desgast
+Corrosió
+Tractaments superficials
+Objectius específics:
+Estudiar els mecanismes que provoquen la degradació i fallida en servei
+Dedicació: 4h
+Grup gran/Teoria: 4h
+ACTIVITATS
+LABORATORI DE TECNOLOGIA DE MATERIALS
+Descripció:
+Es faran les següents pràctiques d'assistència obligatòria:
+1.- Assaig de templabilitat Jominy
+2.- Tractaments tèrmics dels acers i avaluació de propietats mecàniques
+3.- Metal·lografia
+4.- Assaigs de flexió de compostos
+Cada una d'elles tindrà una durada d'1,5 hores.
+Dedicació: 12h
+Grup petit/Laboratori: 6h
+Aprenentatge autònom: 6h
+Data: 22/11/2026 Pàgina: 5 / 5
+SISTEMA DE QUALIFICACIÓ
+Qualsevol acte de frau acadèmic, plagi, ús o tinença a l'abast de mitjans no autoritzats en qualsevol activitat d'avaluació comportarà
+la qualificació de zero (0) en la prova o lliurament afectat. A més, d'acord amb la normativa de la Universitat, la possible derivació
+dels fets per a l'obertura d'un expedient disciplinari implicarà que l'assignatura quedi en l'estat provisional de "pendent d'avaluació"
+fins a la resolució de l'expedient. La gestió d'aquestes incidències es desplega d’acord amb el Marc d'actuació per a la integritat
+acadèmica en l'avaluació de la UPC.
+1.- Dues proves parcials (EP1 i EP2) de caràcter obligatori: una a meitat de quadrimestre amb una durada aprox. de 1 hora. i una
+altra a final de quadrimestre de 1.5 h
+2.- Un examen sobre les pràctiques (PR) obligatori en acabar el quadrimestre amb una durada estimada de 0.5 hores.
+3.- Un examen de revaluació (RV)
+Totes les avaluacions seran en l'escala de 0 a 10.
+La nota final (NF) serà calculada a partir de la següent expressió:
+NF = 0.4 EP1 + 0.4 EP2 + 0.2 PR
+No s'aplica funció màxima.
+La nota de l'examen de revaluació (RV) reemplaçarà a la notes EP1 i EP2.
+No hi ha revaluació de la part de pràctiques. Es manté la nota assolida a l'examen de pràctiques fet final de quadrimestre.
+La nota màxima després de la revaluació serà de 5.
+NORMES PER A LA REALITZACIÓ DE LES PROVES.
+Proves parcials: Durada 1.5 h.
+Examen de pràctiques: es farà juntament amb el segon parcial.
+No es permet l'ús d'apunts.
+Prohibits els dispositius de telefonia mòbil i calculadores programables.
+BIBLIOGRAFIA
+Bàsica:
+- Groover, Mikell P. Fundamentos de manufactura moderna : materiales, procesos y sistemas [en línia]. 3a ed. México: Prentice-Hall
+Hispanoamericana,  2007  [Consulta:  21/10/2025].  Disponible  a:
+https://ebookcentral.proquest.com/lib/upcatalunya-ebooks/detail.action?docID=4585363. ISBN 9789701062401.
+- Ashby, MF ; D.R.H. Jones. Engineering materials. Vol. 1 : An introduction to their properties and applications [en línia]. 3a ed.
+Oxford:  Elsevier  Butterworth-Heinemann,  2019  [Consulta:  17/11/2025].  Disponible  a:
+https://www-sciencedirect-com.recursos.biblioteca.upc.edu/book/monograph/9780081020517/engineering-materials-1.  ISBN
+9780750663809.
+Complementària:
+- Dieter, George Ellwood. Mechanical metallurgy. SI metric ed.. London: McGraw-Hill, 1988. ISBN 007084187X.
+RECURSOS
+Material audiovisual:
+- Apuntes en PDF en Atenea elaborados por los profesores
+Enllaç web:
+- http://science.discovery.com/tv/how-its-made/. videos de la serie documental
+- http://www.steeluniversity.org/. actividades e información

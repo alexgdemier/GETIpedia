@@ -1,0 +1,20 @@
+{
+  "sourceUrl": "https://www.upc.edu/indicadors/ca/docencia/continguts/bi-rendiment-academic-de-grau-i-master",
+  "consultedAt": "2026-12-05",
+  "dataAsOf": "2026-06",
+  "view": "Taxa de rendiment i d’èxit per assignatures",
+  "filters": {
+    "Curs": "25-26",
+    "Centres": "240 ETSEIB",
+    "Titulacio": "ENGINYERIA EN TECNOLOGIES INDUSTRIALS",
+    "Estudiantat": "Oficial",
+    "QM": "All",
+    "Convocatoria": "All",
+    "Genere": "All",
+    "NivellQM": "All",
+    "TipusAssignatura": "All"
+  },
+  "planFilter": null,
+  "method": "Transcripció de les files visibles de la matriu; exportació CSV i XLSX intentada sense fitxer retornat.",
+  "note": "La matriu inclou aprovats per compensació en les taxes. No especifica un filtre de pla. No s’agreguen quadrimestres, persones ni percentatges. Les dades a juny de 2026 no es presenten com a resultats definitius de tot el curs."
+}

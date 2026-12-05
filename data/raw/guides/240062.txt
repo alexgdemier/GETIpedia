@@ -1,0 +1,257 @@
+Data: 26/11/2026 Pàgina: 1 / 7
+Guia docent
+240062 - 240062 - Organització i Gestió
+Última modificació: 19/06/2026
+Unitat responsable: Escola Tècnica Superior d'Enginyeria Industrial de Barcelona
+Unitat que imparteix: 732 - OE - Departament d'Organització d'Empreses.
+Titulació: GRAU EN ENGINYERIA EN TECNOLOGIES INDUSTRIALS (Pla 2010). (Assignatura obligatòria).
+GRAU EN ENGINYERIA D'AUTOMOCIÓ (Pla 2017). (Assignatura optativa).
+Curs: 2026 Crèdits ECTS: 4.5 Idiomes: Català, Castellà
+PROFESSORAT
+Professorat responsable: Manel Mateo
+Altres: Mateo Doll, Manuel
+Gras Basañez, Iñaki
+Gil Sola, Oscar
+Moliné Boixareu, Joan Ignasi
+Corella Calleja, Enrique
+Costejà Lázaro, David
+Boj Indurain, Ines
+Casanovas Rubio, Maria Del Mar
+COMPETÈNCIES DE LA TITULACIÓ A LES QUALS CONTRIBUEIX L'ASSIGNATURA
+Específiques:
+1. Coneixements aplicats d'organització d'empreses.
+2. Coneixements bàsics dels sistemes de producció industrial.
+METODOLOGIES DOCENTS
+L'assignatura constarà de les següents activitats formatives:
+Una part de les sessions de "teoria" correspon al format de classe magistral o bé a resoldre dubtes o donar explicacions sobre temari
+que s'ha de treballar prèviament. La resta del temps de les sessions de "teoria" es correspon al format de classe participativa -
+dirigida.
+Les sessions de "pràctiques" es corresponen al format de classe de laboratori, on grups de 3 a 4 estudiants apliquen instruments de
+càlcul per comprendre l'aplicació pràctica dels procediments introduïts a les classes de teoria.
+Això es complementa amb treball no presencial per assolir conceptes teòrics i pràctics.
+Finalment, es considera les activitats d'avaluació (examen parcial, de pràctiques i examen final).
+Data: 26/11/2026 Pàgina: 2 / 7
+OBJECTIUS D'APRENENTATGE DE L'ASSIGNATURA
+L'objectiu central és presentar un conjunt de decisions relacionades amb l'organització i gestió dels sistemes productius i logístics i de
+les cadenes de subministrament, centrant l'atenció en aquelles enfocades a la direcció de les operacions, i proporcionar a l'estudiant
+una visió conceptual de base i una sèrie d'instruments de treball.
+Es pretén que en acabar l'assignatura l'estudiant:
+* Identifiqui els tipus de problemes de gestió en l'àmbit productiu i logístic, desenvolupi els procediments de resolució adequats i
+proveeixi solucions factibles i raonades.
+* Identifiqui quines són les decisions a prendre en el curt i mitjà termini en l'entorn de l'enginyeria d'organització (direcció
+d'operacions) i els criteris més freqüents.
+* Utilitzi les tècniques quantitatives adequades d'ajuda a la presa de les citades decisions.
+* Desenvolupi la capacitat de raonament davant situacions reals d'organització i gestió.
+* Tingui capacitat per gestionar globalment diferents tipus de sistemes productius i logístics (siguin de béns, de serveis, organitzats
+per producte o per procés,...).
+HORES TOTALS DE DEDICACIÓ DE L'ESTUDIANTAT
+Tipus Hores Percentatge
+Hores grup gran 30,0 26.67
+Hores grup mitjà 15,0 13.33
+Hores aprenentatge autònom 67,5 60.00
+Dedicació total: 112.5 h
+CONTINGUTS
+TEMA 1. Introducció a la gestió i l'enginyeria d'organització
+Descripció:
+Definició de producció, sistema productiu i logístic, i cadena de subministrament. Decisions: disseny de sistemes i direcció
+d'operacions. Context.
+Objectius específics:
+Identificar les característiques organitzatives i gestionals de les diferents organitzacions i en particular dels sistemes productius i
+logístics.
+Situar cadascuna de les decisions en sistemes productius i logístics en l'esquema general de presa de decisions.
+Activitats vinculades:
+Explicació teòrica
+Exercici pràctic
+Dedicació: 5h
+Grup gran/Teoria: 3h
+Aprenentatge autònom: 2h
+Data: 26/11/2026 Pàgina: 3 / 7
+TEMA 2. Costos i inversions
+Descripció:
+Costos. Classificació de costos. Punt d'equilibri. Productivitat. Capacitat productiva.
+Inversions: moviment de fons; factor intertemporal (actualització, capitalització). Avaluació d'inversions: VAN, TIR.
+Objectius específics:
+Classificar els costos que intervenen en una decisió de gestió.
+Determinar les millors opcions d'inversions a partir d'un o més criteris.
+Activitats vinculades:
+Explicació teòrica.
+Exercici pràctic.
+Dedicació: 6h 30m
+Grup gran/Teoria: 2h
+Grup mitjà/Pràctiques: 1h
+Aprenentatge autònom: 3h 30m
+TEMA 3. Gestió de projectes singulars
+Descripció:
+Planificació i programació de projectes. Característiques de la gestió. Definició de tasques i tipus de lligadures: potencials,
+acumulatives, disjuntives. Problemes d'ordenació: potencials, acumulatius i disjuntius. Representacions: diagrama de Gantt, Roy i
+PERT; corbes de càrrega. Pressupostos.
+Objectius específics:
+Identificar els elements principals en la planificació i programació de projectes.
+Utilitzar el procediment adequat per gestionar problemes de lligadures potencials entre tasques.
+Elaborar un pressupost tècnic.
+Activitats vinculades:
+Explicació teòrica.
+Exercici pràctic.
+Dedicació: 7h
+Grup gran/Teoria: 2h
+Grup mitjà/Pràctiques: 1h
+Aprenentatge autònom: 4h
+Data: 26/11/2026 Pàgina: 4 / 7
+TEMA 4. Gestió d'estocs
+Descripció:
+Definició d'estocs, classificació i costos. Mètodes de gestió d'estocs. Models deterministes: fórmula del lot òptim; entrades
+progressives; rebaixes uniformes; cas de diversos articles; elaboració de diferents peces en una màquina; demanda no
+homogènia en el temps. Anàlisi ABC.
+Objectius específics:
+Identificar els diversos tipus de costos i elements a considerar en la gestió d'estocs.
+Resoldre una situació de gestió d'estocs en context determinista, utilitzant el model apropiat.
+Identificar la importància de cada producte en un context global.
+Activitats vinculades:
+Explicació teòrica.
+Exercicis pràctics (gestió d'un i de més productes).
+Dedicació: 24h
+Grup gran/Teoria: 5h
+Grup mitjà/Pràctiques: 4h
+Aprenentatge autònom: 15h
+TEMA 5. Planificació d'operacions
+Descripció:
+Concepte i nivells de planificació. Característiques d'un pla. El Pla Mestre de Producció. Pla Mestre Agregat i Pla Mestre Detallat.
+Determinació d'un Pla Mestre Agregat: anàlisi gràfica, intuïtiva, i mitjançant models (mètode de Bowman).
+Objectius específics:
+Identificar els diversos elements a considerar en la planificació (demanda, capacitat i costos).
+Obtenir una planificació de forma intuïtiva o de forma òptima.
+Activitats vinculades:
+Explicació teòrica.
+Exercicis pràctics.
+Dedicació: 15h
+Grup gran/Teoria: 4h
+Grup mitjà/Pràctiques: 2h
+Aprenentatge autònom: 9h
+Data: 26/11/2026 Pàgina: 5 / 7
+TEMA 6. Planificació de necessitats
+Descripció:
+Consideracions generals del càlcul de necessitats. Estructura de producte: llistes de materials. Determinació de les necessitats de
+materials (MRP) i de càrrega (CRP). L'MRP-II. Planificació de les necessitats de distribució (DRP).
+Objectius específics:
+Interpretar la llista de materials d'un producte.
+Determinar les comandes a proveïdors i les ordres de fabricació per satisfer un pla.
+Determinar la quantitat de recursos necessaris per fabricar i/o distribuir.
+Activitats vinculades:
+Explicació teòrica.
+Exercici pràctic.
+Dedicació: 17h 30m
+Grup gran/Teoria: 3h
+Grup petit/Laboratori: 2h
+Aprenentatge autònom: 12h 30m
+TEMA 7. Programació d'operacions
+Descripció:
+Assignació, seqüenciació, temporització. Classificació de problemes. Notació. El cas d'una màquina. Criteris de seqüenciació. El
+flux regular: procediments de resolució exactes (2 màquines) i heurístiques (més de 2 màquines). El flux general: dispatching.
+Objectius específics:
+Determinar el tipus de flux en un sistema productiu.
+Obtenir una solució per a la programació d'operacions productives, utilitzant el procediment apropiat.
+Activitats vinculades:
+Explicació teòrica.
+Exercicis pràctics (referits a operacions de fabricació).
+Dedicació: 23h
+Grup gran/Teoria: 6h
+Grup petit/Laboratori: 4h
+Aprenentatge autònom: 13h
+TEMA 8. Gestió global en les organitzacions
+Descripció:
+Control: KPI. Lean Management i les seves eines de gestió. Els ERPs i la seva implantació. Evolució: millora contínua i
+reenginyeria.
+Objectius específics:
+Identificar els punts de millora d'un procés de treball.
+Adquirir un vocabulari de conceptes usats en gestió (ERP, TQM, JIT, TOC, B2B ...).
+Activitats vinculades:
+Explicació teòrica.
+Avaluació global dels exercicis pràctics.
+Dedicació: 14h 30m
+Grup gran/Teoria: 5h
+Grup mitjà/Pràctiques: 1h
+Aprenentatge autònom: 8h 30m
+Data: 26/11/2026 Pàgina: 6 / 7
+SISTEMA DE QUALIFICACIÓ
+Qualsevol acte de frau acadèmic, plagi, ús o tinença a l'abast de mitjans no autoritzats en qualsevol activitat d'avaluació comportarà
+la qualificació de zero (0) en la prova o lliurament afectat. A més, d'acord amb la normativa de la Universitat, la possible derivació
+dels fets per a l'obertura d'un expedient disciplinari implicarà que l'assignatura quedi en l'estat provisional de "pendent d'avaluació"
+fins a la resolució de l'expedient. La gestió d'aquestes incidències es desplega d’acord amb el Marc d'actuació per a la integritat
+acadèmica en l'avaluació de la UPC.
+L'avaluació es realitza mitjançant diversos procediments:
+(1) un examen final (EF), d'un màxim de tres hores de durada, consistent en diversos exercicis teòrico-pràctics en què l'estudiant ha
+de demostrar la seva capacitat per aplicar els coneixements apresos i desenvolupar procediments de resolució extensos;
+(2) una prova parcial (PP), d'un màxim d'1h15' de durada, en què l'estudiant s'enfronta bàsicament a exercicis d'agilitat i de
+reconeixement d'allò après;
+(3) avaluació del treball a les classes de pràctiques (TP), en què l'estudiant ha de demostrar el seu aprenentatge progressiu responent
+a 3 o 4 preguntes representatives de resposta curta, sobre els coneixements que ha de dominar en acabar la sessió;
+(4) una prova de pràctiques (EP), a realitzar l’última setmana de classe i que dura un màxim d’1 hora, en la qual l'estudiant a partir
+de l’enunciat i la seva resolució ha d’interpretar aquesta i també refer el procediment davant possibles canvis en les dades de entrada.
+La nota final de l'assignatura Nfinal es calcularà:
+Nfinal = 0,6·EF + 0,2·max{PP;EF} + 0,2·max{0,5*TP+0,5*EP;EP}
+En cas que l'estudiant es presenti a la reavaluació de l'assignatura, la nota serà la major entre l'obtinguda en l'examen final (Nfinal) i
+la que resulti de fer l’examen de reavaluació (Nrea). Llavors, la nota amb reavaluació Nrea es calcularà:
+Nrea = 0,8·REA + 0,2·max{EP;REA}
+NORMES PER A LA REALITZACIÓ DE LES PROVES.
+Tant a l'examen final EF, i a l'examen equivalent de reavaluació REA, com a les proves parcial PP i de pràctiques EP, l'estudiant pot
+consultar el material escrit de les diapositives de classe de teoria com s'indiqui a classe; a més, a EP els enunciats i les soluciones de
+totes les pràctiques avaluables. Només es permet l'ús de calculadora no programable dins del material electrònic (no es pot disposar
+de telèfon mòbil ni cap altra eina que no sigui la calculadora no programable).
+L'avaluació de la prova parcial PP es basarà en el contingut dels temes 1 a 4. L'avaluació de l'examen final EF i de l'examen de
+reavaluació REA es basarà en tot el contingut de l’assignatura.
+L'avaluació del treball a les classes de pràctiques TP es realitzarà responent a una sèrie de preguntes al final de la sessió
+corresponent, segons el que sol·liciti el professorat de pràctiques. Aquesta avaluació es produeix en totes les sessions de pràctiques.
+És responsabilitat de l'estudiant tenir els coneixements adequats, impartits a la classe de teoria, i utilitzar-los de la manera oportuna
+durant el temps de què disposa.
+Si es detecta qualsevol intent de trampa a l’avaluació TP de les classes pràctiques d’un subgrup, la qualificació serà 0 per a tots els
+estudiants del subgrup.
+Per tal d'obtenir aquesta avaluació, l'estudiant ha d'assistir al grup de pràctiques on està matriculat/da. En cas contrari, la qualificació
+serà 0. Donades n pràctiques, la nota es basarà en les n-1 millors notes. S'avalua el treball a pràctiques; l'alternativa a l'assistència a
+classe és l'examen de pràctiques. En cas que hi hagi un dia de vaga i l’estudiant no assisteixi a classe, el seu valor n quedarà reduït
+en una unitat. Això es repetirà per a cadascuna dels dies de vaga que afectin algun grup de pràctiques.
+Sobre l'examen de pràctiques tindrà 4 o 5 preguntes sobre els enunciats treballats i es realitzarà a final del quadrimestre.
+L'estudiant es pot presentar sempre a la reavaluació de l'assignatura i es conserva la nota més alta entre l'avaluació ordinària i la de
+reavaluació. A l'examen de reavaluació es demana, a més de la resolució, omplir un full de respostes a les preguntes proposades.
+Data: 26/11/2026 Pàgina: 7 / 7
+BIBLIOGRAFIA
+Bàsica:
+- Heizer, Jay H ; Render, Barry ; Martínez Parra, José Luis. Dirección de la producción y de operaciones : decisiones tácticas [en línia].
+11a  ed.  Madrid  [etc.]:  Pearson  Educación,  2015  [Consulta:  04/11/2025].  Disponible  a:
+https://www-ingebook-com.recursos.biblioteca.upc.edu/ib/NPcd/IB_BooksVis?cod_primaria=1000187&codigo_libro=5776.  ISBN
+9788490352854.
+- Heizer, Jay H. Dirección de la producción y de operaciones : decisiones estratégicas [en línia]. 11a ed. Madrid [etc.]: Pearson
+Educación,  2015  [Consulta:  04/11/2025].  Disponible  a:
+https://www-ingebook-com.recursos.biblioteca.upc.edu/ib/NPcd/IB_BooksVis?cod_primaria=1000187&codigo_libro=5779.  ISBN
+9788490352878.
+- Vollmann, Thomas E. Manufacturing planning and control for supply chain management. 5th ed. New York: McGraw-Hill, 2005. ISBN
+0072299908.
+- Bordoloi, Sanjeev K ; Fitzsimmons, James A ; Fitzsimmons, Mona J. Service management : operations, strategy, and information
+technology. 10a ed. New York: McGraw-Hill Irwin, 2023. ISBN 9781265075538.
+- Chase, Richard B.; Jacobs, F. Robert. Administración de operaciones : producción y cadena de suministros [en línia]. 16a ed.
+México:  McGraw  Hill  Education,  2022  [Consulta:  15/09/2026].  Disponible  a:
+https://www-ingebook-com.recursos.biblioteca.upc.edu/ib/NPcd/IB_BooksVis?cod_primaria=1000187&codigo_libro=13700.  ISBN
+9781456293215.
+Complementària:
+- Dominguez Machuca, J.A. et al. Dirección de operaciones: aspectos tácticos y operativos en la producción y los servicios. Madrid:
+McGraw-Hill, 1995. ISBN 8448118030.
+- Domínguez Machuca, J.A. et al. Dirección de operaciones: aspectos estratégicos en la producción y los servicios. Madrid: McGraw-
+Hill, 1995. ISBN 8448118480.
+- Waller, D. L. Operations management : a supply chain approach. 2nd ed. London: Cengage Learning EMEA, 2003. ISBN
+1861528035.
+- Krajewski, L. J.; Ritzman, L. P.; Malhotra, M. K. Operations management : processes and value chains. 10th ed. Harlow: Prentice
+Hall, 2013. ISBN 9780273766834.
+- Chapman, Stephen N. Planificación y control de la producción [en línia]. México: Pearson Educación, 2006Disponible a:
+https://www-ingebook-com.recursos.biblioteca.upc.edu/ib/NPcd/IB_BooksVis?cod_primaria=1000187&codigo_libro=18897.  ISBN
+970260771X.
+- Nahmias, Steven. Análisis de la producción y las operaciones [en línia]. 6th ed. México, D.F: McGraw-Hill Interamericana, 2015
+[Consulta:  13/04/2026].  Disponible  a:
+https://www-ingebook-com.recursos.biblioteca.upc.edu/ib/NPcd/IB_BooksVis?cod_primaria=1000187&codigo_libro=5696.  ISBN
+9781456239725.
+- Rajadell Carreras, Manel ; José Luis Sánchez García. Lean manufacturing: la evidencia de una necesidad [en línia]. Madrid: Díaz de
+Santos,  2010  [Consulta:  19/06/2025].  Disponible  a:
+https://ebookcentral-proquest-com.recursos.biblioteca.upc.edu/lib/upcatalunya-ebooks/reader.action?docID=3196599&c=UERG&ppg
+=1. ISBN 9788479789671.
+RECURSOS
+Altres recursos:
+* Organització i Gestió. Transparències.
+* Organització i Gestió. Enunciats de les pràctiques.

@@ -1,0 +1,149 @@
+Data: 24/11/2026 Pàgina: 1 / 5
+Guia docent
+240012 - 240012 - Càlcul I
+Última modificació: 20/10/2026
+Unitat responsable: Escola Tècnica Superior d'Enginyeria Industrial de Barcelona
+Unitat que imparteix: 749 - MAT - Departament de Matemàtiques.
+Titulació: GRAU EN ENGINYERIA EN TECNOLOGIES INDUSTRIALS (Pla 2010). (Assignatura obligatòria).
+Curs: 2026 Crèdits ECTS: 6.0 Idiomes: Català, Castellà
+PROFESSORAT
+Professorat responsable: Ramírez Ros, Rafael (Tardor)
+Villanueva Castelltort, Jordi (Primavera)
+Altres:
+COMPETÈNCIES DE LA TITULACIÓ A LES QUALS CONTRIBUEIX L'ASSIGNATURA
+Específiques:
+1. Capacitat per la resolució dels problemes matemàtics que poden plantejar-se en l'enginyeria. Aptitud per aplicar els coneixements
+sobre: àlgebra lineal; geometria; geometria diferencial; càlcul diferencial i integral; equacions diferencials i en derivades parcials;
+mètodes numèrics; algorítmica numèrica; estadística i optimització.
+METODOLOGIES DOCENTS
+A les classes de teoria es presenta el cos teòric bàsic il·lustrant amb exemples les nocions i resultats més importants.
+A les sessions de problemes es resolen exercicis per consolidar els conceptes introduïts a les classes de teoria..
+Amb les pràctiques de Matlab/Octave es realitzaran exercicits mitjançant el programari Matlab/Octave que reforçaran els continguts
+de l’assignatura, en especial les eines gràfiques i numèriques.
+OBJECTIUS D'APRENENTATGE DE L'ASSIGNATURA
+L'assignatura de Càlcul 1 pretén donar les eines bàsiques, analítiques i numèriques, de l'anàlisi de funcions reals d'una variable, i
+mostrar alhora la seva utilització en la modelització de problemes científics i tècnics.
+Aquesta assignatura pretén també servir d'introducció a la metodologia d'estudi del grau, així com a suport fonamental per a la bona
+comprensió de la resta d'assignatures, per la qual cosa es farà èmfasi en el seu caràcter instrumental.
+Competències Específiques: Capacitat per la resolució dels problemes matemàtics que puguin plantejar-se en l'enginyeria. Aptitud per
+aplicar els coneixements sobre: àlgebra lineal; geometria; geometria diferencial; càlcul diferencial i integral; equacions diferencials i
+en derivades parcials; mètodes numèrics; algorísmica numèrica; estadística i optimització.
+HORES TOTALS DE DEDICACIÓ DE L'ESTUDIANTAT
+Tipus Hores Percentatge
+Hores aprenentatge autònom 90,0 60.00
+Hores grup gran 56,0 37.33
+Hores grup petit 4,0 2.67
+Data: 24/11/2026 Pàgina: 2 / 5
+Dedicació total: 150 h
+CONTINGUTS
+1.-Continuïtat
+Descripció:
+Dominis de funcions. Composició de funcions i funció inversa Límits laterals. Límits. Continuïtat. Límits infinits. Límits en el infinit.
+Asímptotes.
+Competències relacionades:
+CE1. Capacitat per la resolució dels problemes matemàtics que poden plantejar-se en l'enginyeria. Aptitud per aplicar els
+coneixements sobre: àlgebra lineal; geometria; geometria diferencial; càlcul diferencial i integral; equacions diferencials i en
+derivades parcials; mètodes numèrics; algorítmica numèrica; estadística i optimització.
+Dedicació: 25h
+Grup gran/Teoria: 10h
+Aprenentatge autònom: 15h
+2.-Derivació
+Descripció:
+Concepte de derivació. Regles bàsiques de derivada. La regla de la cadena. Derivació implícita i derivada de la funció inversa.
+Extrems. Teoremes de Rolle i del valor mig, polinomi de Taylor. Monotonia. Concavitat i convexitat. Gràfiques.
+Competències relacionades:
+CE1. Capacitat per la resolució dels problemes matemàtics que poden plantejar-se en l'enginyeria. Aptitud per aplicar els
+coneixements sobre: àlgebra lineal; geometria; geometria diferencial; càlcul diferencial i integral; equacions diferencials i en
+derivades parcials; mètodes numèrics; algorítmica numèrica; estadística i optimització.
+Dedicació: 35h
+Grup gran/Teoria: 14h
+Aprenentatge autònom: 21h
+3.-Integració
+Descripció:
+Primitives. Mètodes bàsics d'integració. Canvis de variables. Integrals racionals i trigonomètriques. Integració definida. Càlcul
+d'àrees. Regla de Barrow. Concepte d'ntegral impròpia. Criteris de convergència.
+Competències relacionades:
+CE1. Capacitat per la resolució dels problemes matemàtics que poden plantejar-se en l'enginyeria. Aptitud per aplicar els
+coneixements sobre: àlgebra lineal; geometria; geometria diferencial; càlcul diferencial i integral; equacions diferencials i en
+derivades parcials; mètodes numèrics; algorítmica numèrica; estadística i optimització.
+Dedicació: 37h 30m
+Grup gran/Teoria: 15h
+Aprenentatge autònom: 22h 30m
+Data: 24/11/2026 Pàgina: 3 / 5
+4.-Sèries
+Descripció:
+Successions de nombres reals. Sèries numèriques i convergència. Criteris de convergència. Sèries de potències. Sèries de Taylor .
+Sèries de Fourier.
+Competències relacionades:
+CE1. Capacitat per la resolució dels problemes matemàtics que poden plantejar-se en l'enginyeria. Aptitud per aplicar els
+coneixements sobre: àlgebra lineal; geometria; geometria diferencial; càlcul diferencial i integral; equacions diferencials i en
+derivades parcials; mètodes numèrics; algorítmica numèrica; estadística i optimització.
+Dedicació: 37h 30m
+Grup gran/Teoria: 15h
+Aprenentatge autònom: 22h 30m
+5.-Taller de matemàtiques
+Descripció:
+Introducció al Matlab/Octave: representació gràfica de funcions, zeros de funcions. Integració numèrica.
+Competències relacionades:
+CE1. Capacitat per la resolució dels problemes matemàtics que poden plantejar-se en l'enginyeria. Aptitud per aplicar els
+coneixements sobre: àlgebra lineal; geometria; geometria diferencial; càlcul diferencial i integral; equacions diferencials i en
+derivades parcials; mètodes numèrics; algorítmica numèrica; estadística i optimització.
+Dedicació: 15h
+Grup petit/Laboratori: 6h
+Aprenentatge autònom: 9h
+ACTIVITATS
+TALLER DE MATEMÀTIQUES
+Descripció:
+Introducció a Matlab/Octave i representació gràfica de funcions (2h)
+Zeros de funcions: bisecció, Newton,... (2h)
+Integració numèrica (2h)
+Dedicació: 15h
+Grup petit/Laboratori: 6h
+Aprenentatge autònom: 9h
+Data: 24/11/2026 Pàgina: 4 / 5
+SISTEMA DE QUALIFICACIÓ
+Qualsevol acte de frau acadèmic, plagi, ús o tinença a l'abast de mitjans no autoritzats en qualsevol activitat d'avaluació comportarà
+la qualificació de zero (0) en la prova o lliurament afectat. A més, d'acord amb la normativa de la Universitat, la possible derivació
+dels fets per a l'obertura d'un expedient disciplinari implicarà que l'assignatura quedi en l'estat provisional de "pendent d'avaluació"
+fins a la resolució de l'expedient. La gestió d'aquestes incidències es desplega d’acord amb el Marc d'actuació per a la integritat
+acadèmica en l'avaluació de la UPC.
+L'avaluació constarà de tres proves:
+- Una prova parcial a mig quadrimestre (EP), en la data que determini l'Escola.
+- Una prova del laboratori del Taller de Matemàtiques (ET) durant el curs.
+- L'examen final (EF), en la data que fixi l'Escola.
+La nota final (NF) es calcularà de la següent forma:
+NF = max(0.60*EF + 0.30*EP + 0.10*ET, 0.9*EF + 0.10*ET)
+No es reavaluarà la part corresponent al Taller de Matemàtiques. Per tant, si es realitza l'examen de reavaluació (ER), la nota final
+vindrà donada per:
+NF = 0.9*ER+0.1*ET
+NORMES PER A LA REALITZACIÓ DE LES PROVES.
+Als exàmens es podrà portar un full formulari manuscrit, fet pel mateix/a l'aumne/a, no fotocopiat, DINA4.
+BIBLIOGRAFIA
+Bàsica:
+- Spivak, Michael; Castellet, Manuel; Casacuberta, Carles. Calculus : càlcul infinitesimal [en línia]. 2a ed. Barcelona: Editorial Reverté,
+1995  [Consulta:  17/07/2025].  Disponible  a:
+https://research-ebsco-com.recursos.biblioteca.upc.edu/c/ik5pvi/search/details/jzjtcrnabr?db=nlebk. ISBN 8429151370.
+- Puig i Sadurní, J. Taller de matemàtiques : pràctiques en matlab/octave, amb un apèndix en python [en línia]. Barcelona: Iniciativa
+Digital Politècnica, 2011 [Consulta: 25/06/2025]. Disponible a: https://upcommons.upc.edu/handle/2099.3/36550.
+- Larson, Ron ; Edwarda, Bruce. Cálculo. 10a ed. México: Cengage Learning, 2016. ISBN 9786075220154.
+- Quarteroni, A. ; Saleri, F. Cálculo Científico con MATLAB y Octave [en línia]. Milano: Springer, 2006 [Consulta: 16/07/2025].
+Disponible a: https://link-springer-com.recursos.biblioteca.upc.edu/book/10.1007/978-88-470-0504-4. ISBN 9788847005037.
+- Leseduarte Milán, M. Carme ... [et al.]. Càlcul d'una variable [en línia]. 1st. ed. Barcelona: Serveis Gràfics Copisteria Imatge, 2010
+[Consulta: 16/07/2025]. Disponible a: https://upcommons.upc.edu/handle/2099.3/36643. ISBN 9788469362051.
+- Ortega Aramburu, Joaquín M. Introducció a l'anàlisi matemàtica. 2a ed. Bellaterra: Publicacions de la Universitat Autònoma de
+Barcelona, 2002. ISBN 8449022711.
+- Jarauta Bragulat, Eusebi. Anàlisi matemàtica d'una variable : fonaments i aplicacions [en línia]. Barcelona: Edicions UPC, 2001
+[Consulta: 30/09/2025]. Disponible a: https://upcommons.upc.edu/handle/2099.3/36152. ISBN 8483015161.
+- Stewart, James. Cálculo de una variable : trascendentes tempranas. 6a ed. México: Cengage Learning, cop. 2008. ISBN
+9789706866530.
+- Burgos Román, Juan de. Cálculo infinitesimal de una variable [en línia]. 2a ed. Madrid: McGraw-Hill, cop. 2007 [Consulta:
+16/07/2025].  Disponible  a:
+https://www-ingebook-com.recursos.biblioteca.upc.edu/ib/NPcd/IB_BooksVis?cod_primaria=1000187&codigo_libro=3964.  ISBN
+9788448156343.
+- Perelló, Carles. Càlcul infinitesimal : amb mètodes numèrics i aplicacions. Barcelona: Enciclopèdia Catalana, 1994. ISBN
+8477395187.
+RECURSOS
+Data: 24/11/2026 Pàgina: 5 / 5
+Altres recursos:
+L'assignatura disposarà d'una pàgina web on s'hi penjarà tot el material de l'assignatura, com ara els llistats de problemes o les
+pràctiques, i tota aquella informació que faciliti l'aprenentatge autònom dels i les estudiants.

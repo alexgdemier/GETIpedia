@@ -1,0 +1,59 @@
+Data: 13/11/2026 Pàgina: 1 / 2
+Guia docent
+240618 - 240618 - Fonaments d'Enginyeria Nuclear
+Última modificació: 09/06/2026
+Unitat responsable: Escola Tècnica Superior d'Enginyeria Industrial de Barcelona
+Unitat que imparteix: 748 - FIS - Departament de Física.
+Titulació: GRAU EN ENGINYERIA EN TECNOLOGIES INDUSTRIALS (Pla 2010). (Assignatura optativa).
+Curs: 2026 Crèdits ECTS: 3.0 Idiomes: Anglès
+PROFESSORAT
+Professorat responsable: de Blas del Hoyo, Alfredo
+Altres: Futatani, Shimpei
+COMPETÈNCIES DE LA TITULACIÓ A LES QUALS CONTRIBUEIX L'ASSIGNATURA
+Transversals:
+1. APRENENTATGE AUTÒNOM: Detectar mancances en el propi coneixement i superar-les mitjançant la reflexió crítica i l'elecció de la
+millor actuació per ampliar aquest coneixement.
+2. TREBALL EN EQUIP: Ser capaç de treballar com a membre d'un equip, ja sigui com un membre més, o realitzant tasques de
+direcció amb la finalitat de contribuir a desenvolupar projectes amb pragmatisme i sentit de la responsabilitat, tot assumint
+compromisos considerant els recursos disponibles.
+METODOLOGIES DOCENTS
+Classes expositives i participatives
+Classes de problemes
+OBJECTIUS D'APRENENTATGE DE L'ASSIGNATURA
+Consulteu la versió en anglès (l'assignatura es imparteix en anglès).
+HORES TOTALS DE DEDICACIÓ DE L'ESTUDIANTAT
+Tipus Hores Percentatge
+Hores grup gran 30,0 40.00
+Hores aprenentatge autònom 45,0 60.00
+Dedicació total: 75 h
+Data: 13/11/2026 Pàgina: 2 / 2
+CONTINGUTS
+Mòdul 1: Principis físics de l'aprofitament de l'energia nuclear
+Descripció:
+Consulteu la versió en anglès (les classes es realitzan en anglès).
+Activitats vinculades:
+Consulteu la versió en anglès (les classes es realitzan en anglès).
+Dedicació: 19h
+Grup mitjà/Pràctiques: 10h
+Aprenentatge autònom: 9h
+Mòdul 2: Aplicacions. Enginyeria Nuclear
+Descripció:
+Consulteu la versió en anglès (el curs es imparteix en anglès).
+Activitats vinculades:
+Consulteu la versió en anglès (les classes es realitzan en anglès).
+Dedicació: 43h 20m
+Grup gran/Teoria: 20h
+Aprenentatge autònom: 23h 20m
+SISTEMA DE QUALIFICACIÓ
+Qualsevol acte de frau acadèmic, plagi, ús o tinença a l'abast de mitjans no autoritzats en qualsevol activitat d'avaluació comportarà
+la qualificació de zero (0) en la prova o lliurament afectat. A més, d'acord amb la normativa de la Universitat, la possible derivació
+dels fets per a l'obertura d'un expedient disciplinari implicarà que l'assignatura quedi en l'estat provisional de "pendent d'avaluació"
+fins a la resolució de l'expedient. La gestió d'aquestes incidències es desplega d’acord amb el Marc d'actuació per a la integritat
+acadèmica en l'avaluació de la UPC.
+Consulteu la versión en anglès (l'assignatura s'imparteix en anglès).
+BIBLIOGRAFIA
+Bàsica:
+- Ortega Aramburu, X.; Jorba Bisbal, J., eds. Las radiaciones ionizantes : utilización y riesgos [en línia]. 2a ed. Barcelona: Edicions
+UPC, 1996-2001 [Consulta: 19/06/2025]. Disponible a: https://upcommons.upc.edu/handle/2099.3/36551. ISBN 8483011700.
+- Glasstone, Samuel; Sesonske, Alexander. Nuclear reactor engineering. 4th ed. Malabar, Florida: Krieger Pub. Co, 1998. ISBN
+8123906471.

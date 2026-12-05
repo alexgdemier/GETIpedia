@@ -1,0 +1,247 @@
+Data: 09/10/2026 Pàgina: 1 / 7
+Guia docent
+240044 - 240044 - Projecte I
+Última modificació: 19/06/2026
+Unitat responsable: Escola Tècnica Superior d'Enginyeria Industrial de Barcelona
+Unitat que imparteix: 709 - DEE - Departament d'Enginyeria Elèctrica.
+707 - ESAII - Departament d'Enginyeria de Sistemes, Automàtica i Informàtica Industrial.
+710 - EEL - Departament d'Enginyeria Electrònica.
+758 - EPC - Departament d'Enginyeria de Projectes i de la Construcció.
+748 - FIS - Departament de Física.
+713 - EQ - Departament d'Enginyeria Química.
+712 - EM - Departament d'Enginyeria Mecànica.
+715 - EIO - Departament d'Estadística i Investigació Operativa.
+756 - THATC - Departament de Teoria i Història de l'Arquitectura i Tècniques de Comunicació.
+732 - OE - Departament d'Organització d'Empreses.
+729 - MF - Departament de Mecànica de Fluids.
+702 - CEM - Departament de Ciència i Enginyeria de Materials.
+737 - RMEE - Departament de Resistència de Materials i Estructures a l'Enginyeria.
+Titulació: GRAU EN ENGINYERIA EN TECNOLOGIES INDUSTRIALS (Pla 2010). (Assignatura obligatòria).
+Curs: 2026 Crèdits ECTS: 3.0 Idiomes: Català, Castellà, Anglès
+PROFESSORAT
+Professorat responsable: Jordi Nebot, Lluïsa
+Altres: Aguilar Pérez, Marta
+Boix Aragonés, Oriol
+Cenciarini, Massimo
+Koubychine Merkulov, Youri Alexandrovich
+Moraga González, Greco Alonso
+Pacios Pujadó, Mercè
+Rodríguez Montañes, Rosa
+Sierra Garriga, Carlos
+Suescun Pérez, Yolanda
+Vallverdú Ferrer, Maria Montserrat
+COMPETÈNCIES DE LA TITULACIÓ A LES QUALS CONTRIBUEIX L'ASSIGNATURA
+Transversals:
+1. APRENENTATGE AUTÒNOM: Detectar mancances en el propi coneixement i superar-les mitjançant la reflexió crítica i l'elecció de la
+millor actuació per ampliar aquest coneixement.
+2. COMUNICACIÓ EFICAÇ ORAL I ESCRITA: Comunicar-se de forma oral i escrita amb altres persones sobre els resultats de
+l'aprenentatge, de l'elaboració del pensament i de la presa de decisions; participar en debats sobre temes de la pròpia especialitat.
+3. TREBALL EN EQUIP: Ser capaç de treballar com a membre d'un equip, ja sigui com un membre més, o realitzant tasques de
+direcció amb la finalitat de contribuir a desenvolupar projectes amb pragmatisme i sentit de la responsabilitat, tot assumint
+compromisos considerant els recursos disponibles.
+METODOLOGIES DOCENTS
+La major part de les classes es desenvoluparà en base a activitats pràctiques dirigides on l'estudiantat treballarà en grup amb la
+tutorització del seu professor o professora. No obstant, també es seguiran classes expositives, sobretot, al principi del curs.
+Data: 09/10/2026 Pàgina: 2 / 7
+OBJECTIUS D'APRENENTATGE DE L'ASSIGNATURA
+L'assignatura pretén aconseguir un triple impacte:
+1 - Iniciació a la realització de projectes d'enginyeria
+2 - Consolidació i aplicació dels coneixements prèviament adquirits.
+3 - Adquisició de competències genèriques:
+- Comunicació eficaç oral i escrita
+- Aprenentatge autònom
+- Treball en equip
+Resultat de l'aprenentatge:
+- Planifica i porta a terme una presentació oral, respon de manera adequada a les qüestions formulades i redacta correctament texts
+tècnics de nivell bàsic.
+- És capaç d'aprendre de forma autònoma nous coneixements i tècniques adequades per a la concepció, el desenvolupament de
+sistemes senzills dins dels àmbits de l'enginyeria industrial.
+- Identifica la seva aportació al grup de treball, es responsabilitza del seu assoliment i afavoreix l'èxit del col·lectiu.
+- Comprèn i fa anar aplicacions de comunicació i informàtiques (ofimàtiques, bases de dades, visualització, etc. ).
+- Sap utilitzar eines informàtiques de cerca de recursos bibliogràfics o d'informació relacionada amb l'enginyeria industrial.
+- Segueix un model de gestió del procés de disseny basat en un estàndard.
+HORES TOTALS DE DEDICACIÓ DE L'ESTUDIANTAT
+Tipus Hores Percentatge
+Hores grup petit 30,0 40.00
+Hores aprenentatge autònom 45,0 60.00
+Dedicació total: 75 h
+CONTINGUTS
+Grup 11 - Dilluns 12h - 14h - Aula 10.3
+Descripció:
+Comunicació d'un projecte en anglès
+Professora: Marta Aguilar - Teoria Història de l'Arquitectura i Tècniques de Comunicació
+Els estudiants s'agruparan en equips per treballar tipus de comunicació bàsica professional, oral i escrita, sobre una tecnologia
+innovadora o encara no resolta (tipus de combustible i/o tipus de generació d'energia), emprant Realitat Virtual.
+Els estudiants aniran passant per diferents escenaris imaginaris on hauran de practicar com comuniquen la tecnologia segons la
+fase on es trobi:
+-Escenari I: Imagina que has acabat el MUEI i vas a una entrevista de feina. Aquesta activitat es realitzarà amb Realitat Virtual.
+-Escenari II: Has estat escollit i comences a treballar; reunions amb grup tècnic de treball on estudieu la viabilitat de la tecnologia
+per l'empresa, informant a la direcció.
+-Escenari III: Tot va endavant; producció de la tecnologia i contacte amb proveïdors internacionals
+-Escenari IV: La qualitat, sostenibilitat i aspectes ètics s'han d'assegurar
+-Escenari V: Finalment es llença el producte al mercat i has de vendre'l, persuadint amb un elevator pitch
+Dedicació: 30h
+Grup petit/Laboratori: 30h
+Data: 09/10/2026 Pàgina: 3 / 7
+Grup 12 - Dilluns 12h -14h - Aula 10.2
+Descripció:
+Estudi del flux al voltant d'un dispositiu sustentador
+Professor: Greco Alonso Moraga - Mecànica de Fluids
+El projecte consisteix en fer la simulació d'un flux (aire) al voltant d'un perfil sustentador.
+Parts del projecte:
+-Estudi bibliogràfic del flux al voltant de perfils d'ala
+-Disseny d'un perfil sustentador en 2D
+-Mallat. Estudi de sensibilitat de la malla.
+-Simulació fluidodinàmica per diferents angles d'atac. Determinació dels perfils de velocitat i de pressions. Determinació dels
+coeficients de resistència a l'avanç i de sustentació.
+El programa a utilitzar serà l'ANSYS-FLUENT, disponible a les aules informàtiques (el nostre departament té la llicència
+acadèmica)
+Dedicació: 30h
+Grup petit/Laboratori: 30h
+Grup 21 - Dimarts 12h - 14h - Aula LS.8
+Descripció:
+Desenvolupament d'una aplicació per a mòbils Android
+Professor: Oriol Boix - Enginyeria Elèctrica
+Aquest projecte es proposa per al quadrimestre de tardor del curs 2026-2027. Si esteu veient aquest text més tard serà perquè
+la fitxa no està actualitzada.
+Cada subgrup dissenyarà una aplicació per a mòbils Android. El subgrup proposarà quina aplicació desenvoluparà i el tema haurà
+de ser validat pel professor. Són preferibles aquelles aplicacions que tinguin utilitat en la vida real, les que facilitin la vida a les
+persones, les destinades a persones grans o amb discapacitats o malalties així com aquelles que puguin servir per exercitar la
+memòria o la capacitat de reacció.
+Es podrà triar entre dues formes de programació. Una opció serà fer servir AppInventor (entorn de blocs desenvolupat pel MIT) i
+l'altra la interfase de programació Flutter programada en Dart (un entorn potent i modern per desenvolupar aplicacions).
+És molt recomanable que les persones que triïn aquest projecte disposin d’un telèfon mòbil o una tauleta amb sistema Android.
+Les aplicacions creades amb Flutter també haurien de poder funcionar amb iOS, però no es donarà suport a aquesta opció.
+Aquest projecte requereix treball en equip, amb grups formats pel professor, durant unes 75 hores de treball per estudiant (el
+que correspon als crèdits de l’assignatura). A més dels objectius generals de l’assignatura, les persones que triïn aquest projecte
+aprendran conceptes bàsics de programació d'aplicacions mòbils.
+Dedicació: 30h
+Grup petit/Laboratori: 30h
+Data: 09/10/2026 Pàgina: 4 / 7
+Grup 22 - Dimarts 12h - 14h - Aula 10.2
+Descripció:
+Simulació de sistemes fisiològics des de l'enginyeria per al desenvolupament d'equips clínics per al diagnòstic/teràpia/rehabilitació
+Professora: Montserrat Vallverdú - Enginyeria de Sistemes, Automàtica, Informàtica Industrial
+La utilització de la tecnologia per ajudar a la medicina en salvar vides, en mesures preventives i opcions de tractament ens porta
+que no totes les persones són iguals en la seva resposta fisiològica, i cadascuna pot respondre a un tractament de manera
+diferent. La simulació per computador i processat dels sistemes fisiològics són aportacions novedoses en el desenvolupament dels
+dispositius mèdics adaptats a cada biologia humana i en poder planificar amb precisió el tractament de tota una sèrie de malalties
+sense procediments invasius.
+Amb aquests reptes plantejats, en aquest projecte es treballarà en grups d'entre 3 i quatre persones en l'aplicació dels
+coneixements de l'enginyeria a la modelització i processat dels sistemes fisiològics. Es treballarà inicialment en l'entorn Matlab.
+Dedicació: 30h
+Grup petit/Laboratori: 30h
+Grup 23 - Dimarts 12h - 14h - Lab. Dept. 9.36
+Descripció:
+Disseny i construcció d'una figura lluminosa 3D basada en LEDs
+Professora: Rosa Rodríguez - Enginyeria Electrònica
+El projecte consisteix en dissenyar i construir el hardware corresponent a una estructura 3D basada en LEDs (díodes
+emissors de llum). Es podran utilitzar LEDs de diferents colors, si cal. La finalitat del muntatge pot ser ornamental
+o bé específica per solventar un problema d'enginyeria. La seqüència lluminosa de l'estructura es controlarà amb
+un microcontrolador comercial PIC (del fabricant microchip) àmpliament utilitzat en el món industrial.
+Dedicació: 30h
+Grup petit/Laboratori: 30h
+Grup 24 - Dimarts 15h - 17h - Aula LS.8
+Descripció:
+Desenvolupament d’un videojoc senzill basat en un microcontrolador
+Professor: Oriol Boix - Enginyeria Elèctrica
+Aquest projecte es proposa per al quadrimestre de tardor del curs 2026-2027. Si esteu veient aquest text més tard serà perquè
+la fitxa no està actualitzada.
+Cada subgrup d’estudiants disposarà d’una placa amb un microcontrolador Arduino amb connectivitat Wi-Fi, una pantalla, un
+brunzidor i tres polsadors. Es tracta de desenvolupar un programa per al microcontrolador que permeti jugar a algun joc gràfic
+fent servir els elements de la placa.
+Cada subgrup podrà triar quin joc implementa, com hi interaccionen els usuaris i com s'utilitza.
+Aquest projecte requereix treball en equip, amb grups formats pel professor, durant unes 75 hores de treball per estudiant (el
+que correspon als crèdits de l’assignatura). A més dels objectius generals de l’assignatura, les persones que triïn aquest projecte
+aprendran conceptes bàsics de programació en Arduino.
+Dedicació: 30h
+Grup petit/Laboratori: 30h
+Data: 09/10/2026 Pàgina: 5 / 7
+Grup 31 - Dimecres 12h - 14h - Aula G.2
+Descripció:
+Títol: Disseny d'un accelerador d'electrons
+Professor: Youri Koubychine - Física
+El projecte consisteix en el disseny general d'un accelerador d’electrons i de simulacions dels seus sistemes, magnètic i
+d'acceleració. En l’assignatura es fa una introducció als principis de funcionament d'acceleradors de partícules i als seus sistemes
+principals, així com a aplicacions de feixos d’electrons d’altes i baixes energies.
+Els alumnes realitzen les tasques de disseny en petits grups de treball amb la supervisió del professor fent servir uns codis com a
+eines.
+Dedicació: 30h
+Grup petit/Laboratori: 30h
+Grup 32 - Dimecres 12h - 14h - Aula 4.6
+Descripció:
+Biomecànica del moviment humà
+Professor: Massimo Cenciarini - Enginyeria Mecànica
+L'objectiu del projecte és aprendre les tècniques i metodologies bàsiques per estudiar la biomecànica del moviment humà, que
+inclouen: captura de moviment, anàlisi cinemàtica i dinàmica i simulacions de moviments humans. El cos humà es modelarà com
+un sistema mecànic multisòlid amb articulacions, segments (ossos) i actuadors (músculs). Les articulacions tenen el paper
+d'acoblament cinemàtic (restriccions), els músculs són els actuadors i el sistema nerviós central s'encarrega de controlar els
+moviments. Per a l'aplicació pràctica d'aquests coneixements, els estudiants tindran accés al laboratori de biomecànica,
+participaran en el disseny d'experiments biomecànics que impliquen la recollida de dades de moviment, analitzaran la cinemàtica
+i la dinàmica del moviment, i extrauran resultats i conclusions de les dades recollides sobre el moviment que triïn estudiar.
+Dedicació: 30h
+Grup petit/Laboratori: 30h
+Grup 33 - Dimecres 12h - 14h - Aula 8.1
+Descripció:
+Desenvolupament d'un projecte amb dispositius Arduino
+Professor: Carlos Sierra - Enginyeria de Projectes i Construcció
+Es proposen 4 projectes diferents, cadascun desenvolupat per un grup d'alumnes:
+1. Unes ulleres amb una càmera incorporada per tal d'avaluar l'ambient lumínic que percep una persona.
+2. Un dispositiu que permeti controlar el sistema motor d'una escala mecànica.
+3. Un dispositiu per tal de dissenyar una pantalla de baixa resolució per mostrar imatges o missatges al carrer.
+4. Anàlisi cinemàtica de parts del cos humà (cames, braços, etc.)
+Dedicació: 30h
+Grup petit/Laboratori: 30h
+Data: 09/10/2026 Pàgina: 6 / 7
+Grup 34 - Dimecres 12h - 14h - Aula LS.14
+Descripció:
+Orientació cap al procés emprenedor d'una start-up
+Professora: Yolanda Suescun - Organització d'Empreses
+L'objectiu de l’assignatura és identificar, definir i/o redefinir una oportunitat de negoci de base tecnològica i orientada al model de
+negoci start up. Des de la idea fins a la validació de la proposta.
+Incrementarem el coneixement sobre les àrees que més impacte tenen en un projecte d’emprenedoria. Crearem consciència
+sobre els valors, el propòsit i significat del projecte. Impulsarem la innovació i el valor diferencial a partir del coneixement
+profund de les necessitats dels clients objectiu. Impulsarem els comportaments que fomenten la creativitat i la innovació.
+Fomentarem habilitats de gestió intra i interpersonal.
+Es treballarà en base al coneixement i aplicació de quatre documents:
+1. Objectius de Desenvolupament Sostenible de les Nacions Unides (ODS).
+2. Business Model Canvas.
+3. Resum executiu.
+4. Pitch.
+El projecte es fa a partir de la iniciativa dels alumnes, el treball en equip, la participació activa i el debat.
+Dedicació: 30h
+Grup petit/Laboratori: 30h
+Grup 41 - Divendres, 12h - 14h - Aula G.2
+Descripció:
+Títol: Disseny i acreditació d'un laboratori d'anàlisi de mostres dels processos de tractament d'aigües residuals urbanes
+Professora: Mercè Pacios - Enginyeria Química
+En el projecte es presentaran els principals processos de tractament d’aigües residuals urbanes i algunes de les tècniques
+analítiques que s’utilitzen pel control de la qualitat d’aigües tant d’entrada com sortida.
+Es farà una visita a una planta de tractament d’aigües residuals urbanes.
+L’objectiu del projecte és que els alumnes es familiaritzin amb el procés de tractament i com es monitoritza analíticament a partir
+del què diu la legislació. Una vegada realitzat aquest primer punt, els alumnes han de dissenyar un laboratori i un pla de mostreig
+per tal de complir amb la legislació actual. Finalment, hauran de comprovar que aquest pla està d’acord amb el que s’ha de
+complir a la norma ISO 17025 per tal d’acreditar el laboratori. Per fer tot això, els alumnes hauran de consultar una sèrie de
+documents tècnics i redactar textos tècnics senzills.
+Dedicació: 30h
+Grup petit/Laboratori: 30h
+Data: 09/10/2026 Pàgina: 7 / 7
+SISTEMA DE QUALIFICACIÓ
+Qualsevol acte de frau acadèmic, plagi, ús o tinença a l'abast de mitjans no autoritzats en qualsevol activitat d'avaluació comportarà
+la qualificació de zero (0) en la prova o lliurament afectat. A més, d'acord amb la normativa de la Universitat, la possible derivació
+dels fets per a l'obertura d'un expedient disciplinari implicarà que l'assignatura quedi en l'estat provisional de "pendent d'avaluació"
+fins a la resolució de l'expedient. La gestió d'aquestes incidències es desplega d’acord amb el Marc d'actuació per a la integritat
+acadèmica en l'avaluació de la UPC.
+Nfinal = 0,15 Np1 + 0,2 Np2 + 0,4 Nf + 0,25 Nind
+Nfinal: Nota final de l'assignatura
+Np1: nota parcial 1 del projecte (infome escrit i presentació oral). Nota per grup.
+Np2: nota parcial 2 del projecte (infome escrit i presentació oral). Nota per grup.
+Nf: nota final del projecte (infome escrit i presentació oral). Nota per grup.
+NORMES PER A LA REALITZACIÓ DE LES PROVES.
+L'estudiantat realitza en grups de 3-6 persones un projecte durant el quadrimestre, i ha de lliurar una sèrie d'informes escrits
+(exercicis) i orals relacionats amb aquest projecte. Al final del quadrimestre, ha de fer una presentació pública del projecte.
+· Informe 1: Plantejament del problema (setmana 4).
+· Informe 2: Proposta de projecte i de solució (setmana 8)
+· Informe 3: Anàlisi de resultats (setmana 13)
+· Presentació oral (setmana 13)
+No hi haurà cap examen escrit.

@@ -1,0 +1,75 @@
+Data: 26/11/2026 Pàgina: 1 / 3
+Guia docent
+240658 - 240658 - Projecte d'Automoció
+Última modificació: 08/04/2026
+Unitat responsable: Escola Tècnica Superior d'Enginyeria Industrial de Barcelona
+Unitat que imparteix: 709 - DEE - Departament d'Enginyeria Elèctrica.
+Titulació: GRAU EN ENGINYERIA EN TECNOLOGIES INDUSTRIALS (Pla 2010). (Assignatura optativa).
+GRAU EN ENGINYERIA D'AUTOMOCIÓ (Pla 2017). (Assignatura optativa).
+Curs: 2026 Crèdits ECTS: 4.5 Idiomes: Català, Castellà
+PROFESSORAT
+Professorat responsable: DANIEL MONTESINOS MIRACLE
+Altres: Segon quadrimestre:
+JOSE ANTONIO ANDRES MARTINEZ - Grup: 10
+METODOLOGIES DOCENTS
+S'imparteixen classes de teoria i de laboratori basades en un aprenentatge cooperatiu
+OBJECTIUS D'APRENENTATGE DE L'ASSIGNATURA
+L'objectiu de l'assignatura és introduir als estudiants en el món dels projectes electrònics dins els sector de l'automoció, tenint en
+compte les normatives, els aspectes constructius i disseny de sistemes electrònics.
+HORES TOTALS DE DEDICACIÓ DE L'ESTUDIANTAT
+Tipus Hores Percentatge
+Hores grup gran 45,0 50.00
+Hores aprenentatge autònom 45,0 50.00
+Dedicació total: 90 h
+Data: 26/11/2026 Pàgina: 2 / 3
+CONTINGUTS
+Tema 1: Conceptes bàsics dels elements de protecció a l'automoció
+Descripció:
+- Tensió a la bateria.
+- Sobretensions transitòries, llei de Faraday - Lenz
+- Commutació amb carregues inductives, relés.
+- Diode de lliure circulació, "FREEWHEELING"
+- Circuits integrats especifics per la commutació de càrregues inductives. Concepte parell Darlington.
+Activitats vinculades:
+P1. - Experimentació amb càrregues inductives.
+Dedicació: 32h 30m
+Grup gran/Teoria: 6h
+Activitats dirigides: 7h
+Aprenentatge autònom: 19h 30m
+Tema 2: Elements discrets de protecció en automoció
+Descripció:
+- Protecció inversió de polaritat, aplicació d'exemple a la batería.
+- TVS, transient voltage supresor, definició i aplicacions.
+- Varistors, definició i aplicacions.
+- ICL, inrush current limiters, actius i pasius, exemples d'aplicació.
+- SMART SWITCH, inteligent high side drivers de potència amb mosfets integrats
+- Aspectes normatius d'automoció UNECE R10 / CISPR 25, pulsos ISO 7637
+Activitats vinculades:
+P2.- Aplicacions amb ICL actius i pasius.
+Dedicació: 37h 30m
+Grup gran/Teoria: 7h
+Activitats dirigides: 8h
+Aprenentatge autònom: 22h 30m
+Tema 3: Aplicacions d'automoció
+Descripció:
+- Bateries, tipus i aplicacions.
+- Gestors de càrrega intel·ligents ( BMS )
+- Carregadors de bateria, métodes de càrrega.
+- Controladors de motors DC, exemples d'aplicació ( elevallunes, tancament centralitzat, neteja vidres )
+- Comunicacions a l'automòbil, model de capes OSI. Bus CAN i bus de comunicacions LIN
+Activitats vinculades:
+P3.- Control d'un motor DC amb uC ( Arduino o similar )
+Dedicació: 39h 30m
+Grup gran/Teoria: 8h
+Activitats dirigides: 9h
+Aprenentatge autònom: 22h 30m
+Data: 26/11/2026 Pàgina: 3 / 3
+SISTEMA DE QUALIFICACIÓ
+Qualsevol acte de frau acadèmic, plagi, ús o tinença a l'abast de mitjans no autoritzats en qualsevol activitat d'avaluació comportarà
+la qualificació de zero (0) en la prova o lliurament afectat. A més, d'acord amb la normativa de la Universitat, la possible derivació
+dels fets per a l'obertura d'un expedient disciplinari implicarà que l'assignatura quedi en l'estat provisional de "pendent d'avaluació"
+fins a la resolució de l'expedient. La gestió d'aquestes incidències es desplega d’acord amb el Marc d'actuació per a la integritat
+acadèmica en l'avaluació de la UPC.
+L'avaluació serà continuada i en base als treballs o activitats de les pràctiques. Es contemplen tres activitats que es ponderaran de la
+mateixa manera:
+Nf=(Nact1+Nact2+Nact3)/3

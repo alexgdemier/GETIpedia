@@ -1,0 +1,266 @@
+Data: 28/11/2026 Pàgina: 1 / 7
+Guia docent
+240162 - 240162 - Optimització i Simulació
+Última modificació: 16/06/2026
+Unitat responsable: Escola Tècnica Superior d'Enginyeria Industrial de Barcelona
+Unitat que imparteix: 732 - OE - Departament d'Organització d'Empreses.
+Titulació: GRAU EN ENGINYERIA EN TECNOLOGIES INDUSTRIALS (Pla 2010). (Assignatura obligatòria).
+GRAU EN ENGINYERIA D'AUTOMOCIÓ (Pla 2017). (Assignatura optativa).
+Curs: 2026 Crèdits ECTS: 4.5 Idiomes: Català, Castellà
+PROFESSORAT
+Professorat responsable: Antonin Ponsich
+Altres: Roberto Arjones Rodríguez
+Sara Hatami
+Marc Juanpera Gallel
+COMPETÈNCIES DE LA TITULACIÓ A LES QUALS CONTRIBUEIX L'ASSIGNATURA
+Específiques:
+1. Capacitat per l'anàlisi, disseny, simulació i optimització de processos i productes.
+CEEORG2. Dissenyar, desenvolupar i aplicar mètodes analítics (mètodes quantitatius, estadística, models i eines de decisió) per a la
+presa de decisions estratègiques, tàctiques i operatives en les organitzacions. (Competència específica associada a l'especialitat en
+Organització Industrial).
+Transversals:
+07 AAT. APRENENTATGE AUTÒNOM: Detectar mancances en el propi coneixement i superar-les mitjançant la reflexió crítica i l'elecció
+de la millor actuació per ampliar aquest coneixement.
+05 TEQ. TREBALL EN EQUIP: Ser capaç de treballar com a membre d'un equip, ja sigui com un membre més, o realitzant tasques de
+direcció amb la finalitat de contribuir a desenvolupar projectes amb pragmatisme i sentit de la responsabilitat, tot assumint
+compromisos considerant els recursos disponibles.
+METODOLOGIES DOCENTS
+Les sessions presencials es divideixen en dues categories:
+-- Les sessions teòriques (grup gran), durant les quals es combinaran la presentació de conceptes teòrics amb exemples (per il·lustrar
+els conceptes i procediments) i la realització d'exercicis per part de l'alumnat.
+-- Les sessions pràctiques (grup petit), es realitzaran activitats, en la seva majoria a través d’eines computacionals, utilitzant els
+conceptes teòrics vists prèviament.
+Durant les sessions pràctiques i algunes sessions teòriques (si la disposició física de l'aula ho permet), es faran activitats dirigides on
+es tractarà de treballar en grups sobre l'enunciat d'un cas o problema; el professor o la professora dóna orientacions generals o
+específiques per a un grup i resol els dubtes que se li plantegen. No són classes de problemes en què el professor o la professora
+explica com es resolen; és l'estudiant qui, amb les orientacions pertinents, ha de descobrir les dificultats i la manera de resoldre els
+problemes. Les sessions pràctiques es faran en aules informàtiques. Algunes activitats les farà l'estudiant fora de l'aula pels seus
+propis medis o bé de forma guiada pel professor o per la professora.
+A més de la participació a les sessions presencials, hi haurà diverses entregues que formaran part de l'avaluació continuada. Les
+consultes al professorat de l'assignatura s'han de considerar un element essencial en el procés d'aprenentatge.
+Data: 28/11/2026 Pàgina: 2 / 7
+OBJECTIUS D'APRENENTATGE DE L'ASSIGNATURA
+Al finalitzar l'assignatura l'estudiant ha de ser capaç d'elaborar un model d'optimització o de simulació per a un problema de disseny o
+de gestió d'un sistema i d'obtenir i interpretar els resultats corresponents al model.
+Específicament:
+Pel que fa a la optimització:
+1) Formular programes matemàtics (optimització d'una funció amb les variables subjectes a restriccions, que poden ser equacions o
+inequacions).
+2) Conèixer algorismes per a resoldre diversos tipus de programes matemàtics i les condicions en què poden aplicar-se.
+3) Interpretar i analitzar les solucions obtingudes mitjançant l'aplicació d'algorismes de resolució de programes matemàtics.
+Entesa la simulació com l'estudi, mitjançant un model, del comportament d'un sistema al llarg del temps:
+4) Dissenyar i implementar models de simulació, deterministes i aleatoris.
+5) Fer el tractament numèric dels models de simulació.
+6) Dissenyar plans d'explotació dels models de simulació, executar-los i interpretar-ne els resultats.
+HORES TOTALS DE DEDICACIÓ DE L'ESTUDIANTAT
+Tipus Hores Percentatge
+Hores grup gran 30,0 26.67
+Hores grup mitjà 15,0 13.33
+Hores aprenentatge autònom 67,5 60.00
+Dedicació total: 112.5 h
+CONTINGUTS
+TEMA 1. SIMULACIÓ
+Descripció:
+Concepte, classificació i aplicacions. Fases d'un estudi de simulació. Desenvolupament d'un model de simulació. Disseny i
+execució d'un experiment de simulació. Anàlisi de resultats d'un experiment de simulació. Sessions teòriques i pràctiques en aula
+informàtica.
+Objectius específics:
+Coneixer el significat i la utilitat de simular
+Coneixer les fases d'un estudi de simulació
+Fer un model de simulació d'un sistema senzill.
+Mostrejar variables aleatòries d'algunes lleis específiques
+Simular un sistema senzill amb python i/o una altra eina computacional
+Dissenyar plans d'explotació dels models de simulació
+Decidir els aspectes rellevants per dissenyar un experiment de simulació
+Executar un experiment de simulació i analitzar els resultats.
+Activitats vinculades:
+Classes participatives (exposicions teòriques).
+Sessions pràctiques (aules informàtiques).
+Estudi (aprenentatge autònom).
+Activitats d'avaluació (dins d'aprenentatge autònom).
+Competències relacionades:
+CETI9B. Capacitat per l'anàlisi, disseny, simulació i optimització de processos i productes.
+Dedicació: 23h 30m
+Grup gran/Teoria: 10h 30m
+Aprenentatge autònom: 13h
+Data: 28/11/2026 Pàgina: 3 / 7
+TEMA 2. OPTIMITZACIÓ NO LINEAL
+Descripció:
+Optimització sense restriccions (OSR): tècniques clàssiques de resolució de problemes d'OSR, mètodes iteratius per resoldre
+problemes d'OSR.
+Optimització amb restriccions (PNL): condicions de Karush, Kuhn i Tucker, anàlisi de sensibilitat en PNL, resolució de models
+simples.
+Sessions teòriques.
+Objectius específics:
+Resoldre problemes d'OSR utilitzant mètodes iteratius explicats
+Resoldre un PNL fent servir les condicions de Karush, Kuhn i Tucker d'un PNL
+Demostrar si una funció simple és convexa
+Demostrar si un conjunt simple és convex
+Decidir si és útil utilitzar les condicions de Karush, Kuhn i Tucker per resoldre un problema
+Utilitzar les condicions de Karush, Kuhn i Tucker per resoldre problemes de PNL
+Activitats vinculades:
+Classes participatives (exposicions teòriques i realització de pràctiques a l'aula).
+Realització i entrega d'exercicis (dins d'aprenentatge autònom i realització de pràctiques a l'aula).
+Estudi (aprenentatge autònom).
+Activitats d'avaluació (dins d'aprenentatge autònom).
+Competències relacionades:
+CETI9B. Capacitat per l'anàlisi, disseny, simulació i optimització de processos i productes.
+Dedicació: 23h 30m
+Grup gran/Teoria: 10h 30m
+Aprenentatge autònom: 13h
+TEMA 3. PROGRAMACIÓ LINEAL
+Descripció:
+Resolució de programes lineals: Algorisme símplex. Anàlisi de sensibilitat. Dualitat. Casos particulars. Implantació.
+Sessions teòriques.
+Objectius específics:
+Conèixer algorismes per a resoldre Programes Lineals i les condicions en què poden aplicar-se.
+Interpretar i analitzar les solucions obtingudes mitjançant l'aplicació dels algorismes de resolució.
+Activitats vinculades:
+Classes participatives (exposicions teòriques i realització de pràctiques a l'aula).
+Realització i entrega d'exercicis (dins d'aprenentatge autònom i realització de pràctiques a l'aula).
+Estudi (aprenentatge autònom).
+Activitats d'avaluació (dins d'aprenentatge autònom).
+Competències relacionades:
+CETI9B. Capacitat per l'anàlisi, disseny, simulació i optimització de processos i productes.
+Dedicació: 24h
+Grup gran/Teoria: 8h 30m
+Aprenentatge autònom: 15h 30m
+Data: 28/11/2026 Pàgina: 4 / 7
+TEMA 4. PROGRAMACIÓ LINEAL ENTERA I MIXTA
+Descripció:
+Dificultat en la resolució de programes lineals enters i mixtos. Introducció a algorismes de resolució, per exemple Land & Doig.
+Sessions teòriques.
+Objectius específics:
+Conèixer per sobre el funcionament dels algorismes per a resoldre Programes Lineals Enters i Mixtos (PLEM) i els paràmetres més
+comuns que afecten a la resolució de models de PLEM.
+Activitats vinculades:
+Classes participatives (exposicions teòriques i realització de pràctiques a l'aula).
+Realització i entrega de exercicis (dins d'aprenentatge autònom i realització de pràctiques a l'aula).
+Estudi (aprenentatge autònom).
+Activitats d'avaluació (dins d'aprenentatge autònom).
+Competències relacionades:
+CETI9B. Capacitat per l'anàlisi, disseny, simulació i optimització de processos i productes.
+Dedicació: 5h
+Grup gran/Teoria: 2h
+Aprenentatge autònom: 3h
+TEMA 5. PROGRAMACIÓ MATEMÀTICA
+Descripció:
+Concepte de Programa Matemàtic. Programes Lineals, Programes Lineals Enters Mixtos, Programes Lineals Enters. Tècniques de
+modelització i de linealització. Exemples. Pràctiques en aula informàtica.
+Objectius específics:
+Ser capaç de formular programes matemàtics d'optimització per a problemes de disseny o gestió d'un sistema.
+Activitats vinculades:
+Classes participatives (exposicions teòriques i realització de pràctiques a l'aula).
+Realització i entrega d'exercicis (dins d'aprenentatge autònom i realització de pràctiques a l'aula).
+Estudi (aprenentatge autònom).
+Activitats d'avaluació (dins d'aprenentatge autònom).
+Dedicació: 36h 30m
+Grup gran/Teoria: 13h 30m
+Aprenentatge autònom: 23h
+Data: 28/11/2026 Pàgina: 5 / 7
+ACTIVITATS
+EXPOSICIÓ CONCEPTES TEÒRICS
+Descripció:
+Exposició dels conceptes teòrics lligats als diferents temes de l'assignatura.
+Objectius específics:
+Tots els de l'assignatura.
+Material:
+Diapositives de l'assignatura (penjades al campus virtual).
+Diversos documents amb contingut teòric i exercicis (penjats al campus virtual).
+Enunciats i solucions d'examens i proves de cursos anteriors.
+Bibliografia.
+Lliurament:
+Proves d'avaluació (parcial i final). Realització i lliurament d'exercicis. Participació a les classes.
+Dedicació: 39h
+Grup gran/Teoria: 39h
+TREBALLS TUTELATS
+Descripció:
+Realització d'exercicis i activitats tutelades
+Objectius específics:
+Consolidar els coneixements teòrics
+Material:
+Activitats accessibles des del campus virtual, bibliografia dels curs i diapositives.
+Dedicació: 10h
+Activitats dirigides: 10h
+ESTUDI AUTÒNOM
+Descripció:
+Estudi de l'assignatura.
+Objectius específics:
+Tots els de l'assignatura.
+Material:
+Tot el de l'assignatura.
+Lliurament:
+Proves d'avaluació, realització i lliurament d'exercicis, participació a les classes, pràctiques, treball de curs, etc.
+Dedicació: 33h
+Aprenentatge autònom: 33h
+Data: 28/11/2026 Pàgina: 6 / 7
+PROVES D'AVALUACIÓ
+Descripció:
+Realització d'una prova parcial; un examen final teòric; un examen final de pràctiques; i activitats pràctiques d'avaluació
+continuada.
+Objectius específics:
+Tots els de l'assignatura.
+Material:
+El que s'especifica a les normes d'avaluació.
+Lliurament:
+Proves d'avaluació.
+Dedicació: 5h 30m
+Aprenentatge autònom: 5h 30m
+SISTEMA DE QUALIFICACIÓ
+Qualsevol acte de frau acadèmic, plagi, ús o tinença a l'abast de mitjans no autoritzats en qualsevol activitat d'avaluació comportarà
+la qualificació de zero (0) en la prova o lliurament afectat. A més, d'acord amb la normativa de la Universitat, la possible derivació
+dels fets per a l'obertura d'un expedient disciplinari implicarà que l'assignatura quedi en l'estat provisional de "pendent d'avaluació"
+fins a la resolució de l'expedient. La gestió d'aquestes incidències es desplega d’acord amb el Marc d'actuació per a la integritat
+acadèmica en l'avaluació de la UPC.
+La nota final es calcularà amb la fórmula següent:
+NF = max{NF1,NF2}
+Amb:
+NF1 = 0,5·Nft + 0,25·Np + 0,15·Nep + 0,1·Nap
+NF2 = 0,6·Nft + 0,25·Np + 0,15·Nep
+On:
+NF és la nota final de curs,
+NF1 és la nota final en cas de fer les activitats pràctiques,
+NF2 és la nota final sense fer les activitats pràctiques,
+Nft és la nota de l'examen final teòric,
+Np és la nota de la prova parcial,
+Nep és la nota de l'examen final de pràctiques,
+Nap és la nota d'avaluació de les activitats pràctiques.
+La nota Nap es calcularà a partir de les notes obtingudes al realitzar diverses activitats pràctiques, de tipus síncron i asíncron (dins de
+l'aula i després), com són proves tipus test i exercicis individuals o en grup, de forma periòdica.
+Totes les notes es calculen sobre 10.
+En cas de fer l'examen de reavaluació, la nota final es calcularà amb la fórmula següent:
+NF = Nr
+On Nr és la nota de l'examen de reavaluació.
+No es guardarà cap nota d'un curs al següent.
+Data: 28/11/2026 Pàgina: 7 / 7
+NORMES PER A LA REALITZACIÓ DE LES PROVES.
+A la prova parcial i a l'examen final es pot portar calculadora NO PROGRAMABLE (HP o similar prohibides) i un DIN A4 amb anotacions
+(per les dues cares).
+BIBLIOGRAFIA
+Bàsica:
+- Corominas Subias, Albert ; Batlle Arnau, Carles ; Benedito Benet , Ernest ; Domenech Lega , Bruno; Fossas Colet , Enric ; García
+Villoria , Alberto ; Lusa García , Amaia ; Pastor Moreno , Rafael. Técnicas de optimización [en línia]. Madrid: Dextra, 2021 [Consulta:
+30/03/2026].  Disponible  a:
+https://www-ingebook-com.recursos.biblioteca.upc.edu/ib/NPcd/IB_Escritorio_Visualizar?cod_primaria=1000193&libro=10934.  ISBN
+9788417946548.
+- Corominas Subias, Albert ; Ernest Benedito Benet. Optimitzar en enginyeria d’organització : conceptes i problemes explicats [en
+línia].  Barcelona:  Iniciativa  Digital  Politècnica,  2019  [Consulta:  02/07/2025].  Disponible  a:
+https://upcommons.upc.edu/handle/2117/166496.  ISBN  9788498807547.
+- Hillier, Frederick S ; Gerald J. Lieberman. Introducción a la investigación de operaciones. 11a ed. Ciudad de Mexico: McGraw-Hill,
+2023. ISBN 9781456291006.
+- Taha, Hamdy A.. Investigación de operaciones [en línia]. 11a ed. Pearson Educación, 2024 [Consulta: 04/09/2026]. Disponible a:
+https://www-ingebook-com.recursos.biblioteca.upc.edu/ib/NPcd/IB_BooksVis?cod_primaria=1000187&codigo_libro=19010.  ISBN
+9786073260121.
+- Corominas, A. [et al.]. Mètodes quantitatius d'organització industrial: problemes no lineals [en línia]. Barcelona: Edicions UPC, 1997
+[Consulta: 09/09/2022]. Disponible a: https://upcommons.upc.edu/handle/2099.3/36366. ISBN 8483011964.
+- Winston, Wayne L. Investigación de operaciones : aplicaciones y algoritmos. 4a. México: Thomson, 2005. ISBN 9706863621.
+- Matoušek, Jirí. Understanding and using linear programming [en línia]. Berlin: Springer, cop. 2007 [Consulta: 23/06/2025].
+Disponible a: https://link-springer-com.recursos.biblioteca.upc.edu/book/10.1007/978-3-540-30717-4. ISBN 9783540306979.
+Complementària:
+- Prins, Christian ; Marc Sevaux. Programmation linéaire avec Excel. Paris: Eyrolles, 2011. ISBN 9782212126594.
+RECURSOS
+Material audiovisual:
+- Material de l'assignatura al campus. Diapositives que es fan servir a les exposicions teòriques (es pengen al campus de
+l'assignatura). Enunciats del treball de curs. Enunciats de les pràctiques.
+Altres recursos:
+Material de l'assignatura que es penja al campus (diapositives, enunciats treballs, enunciats de les pràctiques).

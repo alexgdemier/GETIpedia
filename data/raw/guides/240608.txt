@@ -1,0 +1,94 @@
+Data: 24/11/2026 Pàgina: 1 / 3
+Guia docent
+240608 - 240608 - Taller Electrònic
+Última modificació: 08/04/2026
+Unitat responsable: Escola Tècnica Superior d'Enginyeria Industrial de Barcelona
+Unitat que imparteix: 710 - EEL - Departament d'Enginyeria Electrònica.
+Titulació: GRAU EN ENGINYERIA EN TECNOLOGIES INDUSTRIALS (Pla 2010). (Assignatura optativa).
+Curs: 2026 Crèdits ECTS: 4.5 Idiomes: Català
+PROFESSORAT
+Professorat responsable: Vicenç Parisi Baradad
+Altres: Vicenç Parisi Baradad
+CAPACITATS PRÈVIES
+Electrònica / Programació Python o C
+COMPETÈNCIES DE LA TITULACIÓ A LES QUALS CONTRIBUEIX L'ASSIGNATURA
+Específiques:
+1. Coneixements dels fonaments de l'electrònica.
+Transversals:
+2. APRENENTATGE AUTÒNOM: Detectar mancances en el propi coneixement i superar-les mitjançant la reflexió crítica i l'elecció de la
+millor actuació per ampliar aquest coneixement.
+METODOLOGIES DOCENTS
+Totes les sessions es desenvoluparan al laboratori docent del departament d'enginyeria electrònica. La docència es basarà en
+"aprenentatge basat en projecte", PBL Project Based Learning. L'estudiantat treballrà experimental sobre els petits projectes
+presentats pel professor.
+OBJECTIUS D'APRENENTATGE DE L'ASSIGNATURA
+Un cop acabada l'assignatura, l'estudiant/a ha de ser capaç de
+- dissenyar petits projectes/sistemes electrònics digitals i (escollir components segons especificacions i fixar connexionat).
+- muntar experimentalment petits sistemes electrònics
+HORES TOTALS DE DEDICACIÓ DE L'ESTUDIANTAT
+Tipus Hores Percentatge
+Hores grup petit 45,0 40.00
+Hores aprenentatge autònom 67,5 60.00
+Dedicació total: 112.5 h
+Data: 24/11/2026 Pàgina: 2 / 3
+CONTINGUTS
+Aprofundiment en la instrumentació del laboratori electrònic
+Descripció:
+Revisió de les característiques d'utilització de l'instrumental de laboratori.
+Descripció bàsica del funcionament intern.
+Activitats vinculades:
+Exposició teòrica.
+Pràctica directa amb l'instrumental sobre muntatges que, especialment, posin en evidència les limitacions dels intruments.
+Dedicació: 4h 30m
+Grup mitjà/Pràctiques: 3h
+Aprenentatge autònom: 1h 30m
+Introducció als microprocessadors i GPUs
+Descripció:
+Arquitectura interna. Programació amb llenguatge d'alt nivell C / Python
+Activitats vinculades:
+Muntatge experimental per controlar amb un ATmega328P o NVIDIA Jetson Nano els ports d'entrada/sortida
+Dedicació: 9h
+Grup mitjà/Pràctiques: 6h
+Aprenentatge autònom: 3h
+Generació de senyals amb PWM (Pulse Width Modulation)
+Descripció:
+Ús del perifèric PWM per a generar senyals periòdics i com a convertidor D/A
+Dedicació: 9h
+Grup mitjà/Pràctiques: 6h
+Aprenentatge autònom: 3h
+Control de motors DC
+Descripció:
+Us de ponts H per controlar la velocitat i sentit de gir de motors DC
+Dedicació: 4h 30m
+Grup mitjà/Pràctiques: 3h
+Aprenentatge autònom: 1h 30m
+Sensors d'ultrasons per mesurar distàncies
+Descripció:
+contingut català
+Dedicació: 9h
+Grup gran/Teoria: 3h
+Grup mitjà/Pràctiques: 6h
+Data: 24/11/2026 Pàgina: 3 / 3
+Sensors d'infrarrojos per detectar linies
+Descripció:
+contingut català
+Dedicació: 9h
+Grup mitjà/Pràctiques: 6h
+Aprenentatge autònom: 3h
+Desenvolupament d'un prototipus de robot autònom per un circuit
+Descripció:
+Es muntarà un robot tipus Jetson Bot i se li ensenyarà a seguir un circuit amb els sensors d'ultrasons, infrarojos i càmara
+https://jetbot.org/master/
+Dedicació: 18h
+Grup mitjà/Pràctiques: 12h
+Aprenentatge autònom: 6h
+SISTEMA DE QUALIFICACIÓ
+Qualsevol acte de frau acadèmic, plagi, ús o tinença a l'abast de mitjans no autoritzats en qualsevol activitat d'avaluació comportarà
+la qualificació de zero (0) en la prova o lliurament afectat. A més, d'acord amb la normativa de la Universitat, la possible derivació
+dels fets per a l'obertura d'un expedient disciplinari implicarà que l'assignatura quedi en l'estat provisional de "pendent d'avaluació"
+fins a la resolució de l'expedient. La gestió d'aquestes incidències es desplega d’acord amb el Marc d'actuació per a la integritat
+acadèmica en l'avaluació de la UPC.
+L'estudiantat rebrà una nota de cadascun del 3 muntatges experimentals avaluables que realitzarà al llarg del curs. La nota final
+(NFinal) serà el promig d'aquestes 3 notes parcials .
+NFinal=(NP1+NP2+NP3)/3
+L'assignatura no té examen parcial. En principi, tampoc es preveu examen final.

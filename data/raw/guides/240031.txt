@@ -1,0 +1,220 @@
+Data: 22/11/2026 Pàgina: 1 / 7
+Guia docent
+240031 - 240031 - Electromagnetisme
+Última modificació: 29/05/2026
+Unitat responsable: Escola Tècnica Superior d'Enginyeria Industrial de Barcelona
+Unitat que imparteix: 748 - FIS - Departament de Física.
+Titulació: GRAU EN ENGINYERIA EN TECNOLOGIES INDUSTRIALS (Pla 2010). (Assignatura obligatòria).
+Curs: 2026 Crèdits ECTS: 6.0 Idiomes: Català, Castellà
+PROFESSORAT
+Professorat responsable: Rodriguez Sola, Raul
+Altres: Rodriguez Sola, Raul
+Serra De Larrocha, Carina
+Zaragoza Serrano, Francisco Jose
+Talavera Sanchez, Pedro
+Berart Diez, Sergio
+COMPETÈNCIES DE LA TITULACIÓ A LES QUALS CONTRIBUEIX L'ASSIGNATURA
+Específiques:
+1. Comprensió i domini dels conceptes bàsics sobre les lleis generals de la mecànica, la termodinàmica, camps, ones i
+electromagnetisme i la seva aplicació per a la resolució de problemes propis de l'enginyeria.
+METODOLOGIES DOCENTS
+L’aprenentatge de l’electromagnetisme implica tant la comprensió dels conceptes teòrics com la capacitat d’aplicar-los en situacions
+contextualitzades. Per aquest motiu, no s’estableix una separació temporal entre les sessions teòriques i les de resolució de
+problemes. Les explicacions teòriques s’introduiran quan siguin necessàries per interpretar fenòmens físics, resoldre problemes o
+consolidar conceptes clau.
+OBJECTIUS D'APRENENTATGE DE L'ASSIGNATURA
+· Adquirir els coneixements bàsics per a una correcta interpretació i aplicació de les lleis fonamentals de l'Electromagnetisme.
+· Conèixer els fonaments de la teoria electromagnètica.
+· Utilitzar la teoria electromagnètica per descriure diferents fenòmens físics.
+· Conèixer algunes de les aplicacions de la teoria electromagnètica.
+· Resoldre problemes numèrics senzills en els que s'hagi d'aplicar la teoria electromagnètica.
+HORES TOTALS DE DEDICACIÓ DE L'ESTUDIANTAT
+Tipus Hores Percentatge
+Hores grup gran 54,0 36.00
+Hores grup petit 6,0 4.00
+Hores aprenentatge autònom 90,0 60.00
+Dedicació total: 150 h
+Data: 22/11/2026 Pàgina: 2 / 7
+CONTINGUTS
+Tema 1: Electrostàtica en el buit
+Descripció:
+Teoria de Camps. Càrrega elèctrica. Llei de Coulomb. Camp elèctric E. Potencial elèctric V. Llei de Gauss. Equacions de Poisson i
+de Laplace. Energia potencial electrostàtica.
+Competències relacionades:
+CE2. Comprensió i domini dels conceptes bàsics sobre les lleis generals de la mecànica, la termodinàmica, camps, ones i
+electromagnetisme i la seva aplicació per a la resolució de problemes propis de l'enginyeria.
+Dedicació: 23h
+Grup gran/Teoria: 4h
+Grup mitjà/Pràctiques: 4h
+Grup petit/Laboratori: 2h
+Aprenentatge autònom: 13h
+Tema 2: Conductors
+Descripció:
+Conductor en equilibri. Camp a la superfície d'un conductor. Efecte de les punxes. Parallamps. Pressió electrostàtica. Capacitat
+d'un conductor aïllat. Influència electrostàtica. Electroscopi. Teorema dels elements corresponents. Condensadors. Energia
+emmagatzemada en un condensador carregat. Associació de condensadors.
+Competències relacionades:
+CE2. Comprensió i domini dels conceptes bàsics sobre les lleis generals de la mecànica, la termodinàmica, camps, ones i
+electromagnetisme i la seva aplicació per a la resolució de problemes propis de l'enginyeria.
+Dedicació: 18h
+Grup gran/Teoria: 4h
+Grup mitjà/Pràctiques: 4h
+Aprenentatge autònom: 10h
+Tema 3: Electrostàtica en presència de dielèctrics
+Descripció:
+Dipol elèctric. Materials dielèctrics. Polarització elèctrica. Densitats de càrrega lligada. Susceptibilitat elèctrica. Permitivitat
+relativa. Camp de desplaçament elèctric D. 1ª Equació de Maxwell. Camp elèctric en presència de dielèctrics. Energia potencial
+electrostàtica en presència de dielèctrics. Condicions de contorn per a V, E i D.
+Competències relacionades:
+CE2. Comprensió i domini dels conceptes bàsics sobre les lleis generals de la mecànica, la termodinàmica, camps, ones i
+electromagnetisme i la seva aplicació per a la resolució de problemes propis de l'enginyeria.
+Dedicació: 20h
+Grup gran/Teoria: 3h
+Grup mitjà/Pràctiques: 5h
+Aprenentatge autònom: 12h
+Data: 22/11/2026 Pàgina: 3 / 7
+Tema 4: Electrocinètica. Teoria de circuits
+Descripció:
+Corrent elèctric. Intensitat del corrent. Densitat de corrent. Llei d'Ohm. Resistència elèctrica, resistivitat i conductivitat.
+Dependència de la resistència amb la temperatura. Llei de Joule. Generadors i receptors. Circuits de corrent continu. Lleis de
+Kirchhoff. Càrrega i descàrrega d'un condensador a través d'una resistència.
+Competències relacionades:
+CE2. Comprensió i domini dels conceptes bàsics sobre les lleis generals de la mecànica, la termodinàmica, camps, ones i
+electromagnetisme i la seva aplicació per a la resolució de problemes propis de l'enginyeria.
+Dedicació: 21h
+Grup gran/Teoria: 2h
+Grup mitjà/Pràctiques: 3h
+Grup petit/Laboratori: 2h
+Aprenentatge autònom: 14h
+Tema 5: Magnetostàtica
+Descripció:
+Experiència d'Oersted. Força magnètica. Camp magnètic B. Lleis de Biot-Savart. Força de Lorentz. Acció d'un camp magnètic
+sobre una espira. Acció d'un camp magnètic sobre càrregues en moviment. Selector de velocitats. Espectròmetre de masses.
+Ciclotró. Flux magnètic. Caràcter solenoïdal de B (2ª Equació de Maxwell). Potencial vector. Llei d'Ampère. Rotacional de B.
+Competències relacionades:
+CE2. Comprensió i domini dels conceptes bàsics sobre les lleis generals de la mecànica, la termodinàmica, camps, ones i
+electromagnetisme i la seva aplicació per a la resolució de problemes propis de l'enginyeria.
+Dedicació: 26h
+Grup gran/Teoria: 3h
+Grup mitjà/Pràctiques: 5h
+Grup petit/Laboratori: 2h
+Aprenentatge autònom: 16h
+Tema 6: Inducció electromagnètica
+Descripció:
+Experiències d'inducció electromagnètica. Llei de Faraday - Lenz. 3ª Equació de Maxwell. Corrents de Foucault. Alternador.
+Transformador. Coeficients d'inducció mútua i d'autoinducció. Establiment i supressió d'un corrent. Circuit RL. Energia magnètica.
+Descàrrega oscil·lant d'un condensador: circuits LC i RLC.
+Competències relacionades:
+CE2. Comprensió i domini dels conceptes bàsics sobre les lleis generals de la mecànica, la termodinàmica, camps, ones i
+electromagnetisme i la seva aplicació per a la resolució de problemes propis de l'enginyeria.
+Dedicació: 20h
+Grup gran/Teoria: 3h
+Grup mitjà/Pràctiques: 5h
+Aprenentatge autònom: 12h
+Data: 22/11/2026 Pàgina: 4 / 7
+Tema 7: Materials magnètics
+Descripció:
+Dipol magnètic. Materials magnètics. Moments magnètics atòmics. Diamagnetisme, paramagnetisme i ferromagnetisme.
+Intensitat d'imantació. Corrents equivalents d'Ampère. Camp d'excitació magnètica H. Susceptibilitat magnètica. Permeabilitat
+magnètica. Cicle d'histèresi magnètica. Energia magnètica. Energia dissipada en un cicle d'histèresi. Condicions de contorn per a
+B i H. Circuits magnètics. Imant permanent. Punt de treball. Dependència del magnetisme amb la temperatura.
+Competències relacionades:
+CE2. Comprensió i domini dels conceptes bàsics sobre les lleis generals de la mecànica, la termodinàmica, camps, ones i
+electromagnetisme i la seva aplicació per a la resolució de problemes propis de l'enginyeria.
+Dedicació: 16h
+Grup gran/Teoria: 3h
+Grup mitjà/Pràctiques: 2h
+Aprenentatge autònom: 11h
+Tema 8: Equacions de Maxwell
+Descripció:
+Llei de conservació de la càrrega elèctrica. Corrent de desplaçament. 4ª Equació de Maxwell. Equacions de Maxwell. Equació
+d'ones electromagnètiques en el buit.
+Competències relacionades:
+CE2. Comprensió i domini dels conceptes bàsics sobre les lleis generals de la mecànica, la termodinàmica, camps, ones i
+electromagnetisme i la seva aplicació per a la resolució de problemes propis de l'enginyeria.
+Dedicació: 6h
+Grup gran/Teoria: 2h
+Grup mitjà/Pràctiques: 1h
+Aprenentatge autònom: 3h
+Data: 22/11/2026 Pàgina: 5 / 7
+ACTIVITATS
+PRÀCTIQUES DE LABORATORI
+Descripció:
+Els estudiants realitzaran les pràctiques en grups, prèviament assignats, durant dues hores. Cada grup d'estudiants ha de
+realitzar obligatòriament 3 pràctiques. Un cop realitzada la pràctica en el laboratori, el grup ha d'elaborar un informe en el que
+respondrà a les preguntes que es plantegen. Aquest informe s'ha de presentar una setmana després de la realització de la
+pràctica.
+Les pràctiques disponibles són:
+1. Determinació de camps elèctrics. La cubeta electrolítica.
+2. Determinació de la permitivitat elèctrica del buit i de la permitivitat relativa d'un dielèctric.
+3. Mesures en corrent continu.
+5. Càrrega i descàrrega d'un condensador a través d'una resistència.
+6. Camp magnètic creat per un solenoide.
+8. Determinació del component horitzontal del camp magnètic de la Terra.
+9. Ferromagnetisme. Cicle d'histèresi.
+Material:
+Guies de pràctiques de laboratori.
+Lliurament:
+Informe de les pràctiques.
+Dedicació: 15h
+Grup petit/Laboratori: 6h
+Aprenentatge autònom: 9h
+TEST DE MIG QUADRIMESTRE
+Descripció:
+Avaluació dels coneixements adquirits.
+Lliurament:
+Test resolt
+EXAMEN FINAL
+Descripció:
+Avaluació dels coneixements adquirits.
+Lliurament:
+Examen resolt.
+Data: 22/11/2026 Pàgina: 6 / 7
+SISTEMA DE QUALIFICACIÓ
+Qualsevol acte de frau acadèmic, plagi, ús o tinença a l'abast de mitjans no autoritzats en qualsevol activitat d'avaluació comportarà
+la qualificació de zero (0) en la prova o lliurament afectat. A més, d'acord amb la normativa de la Universitat, la possible derivació
+dels fets per a l'obertura d'un expedient disciplinari implicarà que l'assignatura quedi en l'estat provisional de "pendent d'avaluació"
+fins a la resolució de l'expedient. La gestió d'aquestes incidències es desplega d’acord amb el Marc d'actuació per a la integritat
+acadèmica en l'avaluació de la UPC.
+L'examen final (EF) constarà d'una serie d'exercicis.
+L'examen parcial de mig quadrimestre constarà d'un qüestionari.
+Els estudiants han de realitzar 3 pràctiques. Un cop realitzada la pràctica en el laboratori, s'ha d'elaborar un informe que s'ha de
+presentar una setmana després de la realització de la pràctica.
+NTOTA = 0,6 NEF +0,25 NMQ + 0,15 NLAB
+NTOTB=0,85NEF+0,15 NLAB
+NTOT=max(NTOTA, NTOTB)
+NTOT: Nota final de l'assignatura.
+NEF: Nota de l'examen final.
+NMQ: Nota del test de mig quadrimestre.
+NLAB: Nota mitjana dels informes de les pràctiques de laboratori.
+En el cas que l'alumne hagi suspès l'assignatura podrà presentar-se a un altre examen que es realitzarà al Juliol, tant si s'ha
+matriculat al quadrimestre de tardor, com si ho ha fet al de primavera. La nota d'aquest examen serà NEFR (nota examen final
+reavaluació). Si opta per aquesta opció, la nota final de l'assignatura es calcula tenint en compte només aquest últim examen i les
+pràctiques de laboratori amb el percentatge següent:
+NTOTR= 0,85 NEFR+ 0,15 NLAB
+En totes les proves l'estudiant podrà portar un formulari que li serà lliurat pel professorat a l'inici del curs. També podrà portar
+calculador no programable.
+BIBLIOGRAFIA
+Bàsica:
+- Fernández Mills, G. ; Fernández Ferrer ,J.. Electricidad, teoría de circuitos y magnetismo. 2na. Barcelona: Edicions UPC, 2006. ISBN
+8483018454.
+- Tipler, Paul Allen ; Mosca, Gene. Física para la ciencia y la tecnología. volumen 2A : electricidad y magnetismo [en línia]. 6a ed.
+Barcelona:  Reverté,  2020  [Consulta:  01/10/2025].  Disponible  a:
+https://www-ingebook-com.recursos.biblioteca.upc.edu/ib/NPcd/IB_BooksVis?cod_primaria=1000187&codigo_libro=10401.  ISBN
+9788429196016.
+Complementària:
+- Bohigas, Xavier ; Jaén, Xavier ; Periago, Cristina. Electromagnetisme per a l'enginyeria. Barcelona: Edicions UPC, 2007. ISBN
+9788483019252.
+- Lorrain, Paul; Corson, Dale R. Campos y ondas magnéticos. 6a ed. Madrid: Selecciones Científicas, 1994. ISBN 848521290.
+- Serway, Raymond A; Jewett, John W. Electricidad y magnetismo. 6a ed. México: McGraw-Hill, 2005. ISBN 9706865381.
+- Bohigas, Xavier. Problemes resolts d'electromagnetisme. Barcelona: CPDA, 2000. ISBN 849535221.
+- X. Bohigas, G. Fernández, X. Jaén, M. Novell, C. Periago, C. Serra. Electromagnetisme : tests resolts i comentats [en línia].
+Barcelona:  Edicions  UPC,  2001  [Consulta:  01/10/2025].  Disponible  a:
+https://upcommons.upc.edu/entities/publication/7cef627d-a33d-47be-a48c-ea45af1c8aeb. ISBN 8483015676.
+- Reitz, J.R ; Milford, Frederick J. ; Christy, Robert W. Fundamentos de la teoría electromagnética. 4a ed. Wilmignton: Addison-
+Wesley, 1996. ISBN 020162592X.
+- Plonus, Martin A. Electromagnetismo aplicado. Barcelona: Reverté, 1982. ISBN 8429130632.
+Data: 22/11/2026 Pàgina: 7 / 7
+RECURSOS
+Altres recursos:
+ATENEA UPC

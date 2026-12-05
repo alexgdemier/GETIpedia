@@ -1,0 +1,170 @@
+Data: 13/10/2026 Pàgina: 1 / 5
+Guia docent
+240043 - 240043 - Dinàmica de Sistemes
+Última modificació: 20/07/2026
+Unitat responsable: Escola Tècnica Superior d'Enginyeria Industrial de Barcelona
+Unitat que imparteix: 707 - ESAII - Departament d'Enginyeria de Sistemes, Automàtica i Informàtica Industrial.
+Titulació: GRAU EN ENGINYERIA EN TECNOLOGIES INDUSTRIALS (Pla 2010). (Assignatura obligatòria).
+GRAU EN ENGINYERIA D'AUTOMOCIÓ (Pla 2017). (Assignatura optativa).
+Curs: 2026 Crèdits ECTS: 4.5 Idiomes: Català, Castellà
+PROFESSORAT
+Professorat responsable: Maria Serra Prat
+Altres: Yolanda Bolea, Robert Griño, M. Àngel Mañanas, Sergio Romero, Leidy Y. Serna, Maria Serra,
+Maria Montserrat Vallverdú
+Alejandro Acosta, Aniol Civit, Marc Dalmasso, Cristina Lampón, Thomas Puleston
+COMPETÈNCIES DE LA TITULACIÓ A LES QUALS CONTRIBUEIX L'ASSIGNATURA
+Específiques:
+1. Coneixement sobre els fonaments d'automatismes i mètodes de control.
+METODOLOGIES DOCENTS
+A les classes es combina la teoria i els problemes, convidant l'estudiantat a participar activament en elles. Es presenten, s'analitzen i
+es resolen exercicis sovint inspirats en situacions reals.
+La realització dels treballs pràctics és obligatòria. Cada sessió de laboratori haurà de ser preparada convenientment pels estudiants
+tenint en compte els conceptes adquirits durant el curs.
+A mig curs es realitzarà una prova parcial d'avaluació continuada, consistent en qüestions de tipus conceptual o que requereixen
+raonaments qualitatius.
+A la darrera sessió de pràctiques hi ha una prova parcial d'avaluació continuada dels ensenyaments pràctics.
+Finalment es realitzarà una prova d'avaluació de les competències i capacitats adquirides durant tot el curs, amb un pes específic
+relativament important com es detalla en la secció "Sistema de qualificació".
+OBJECTIUS D'APRENENTATGE DE L'ASSIGNATURA
+Objectiu general
+Proporcionar als estudiants el concepte generalitzador de sistema dinàmic, aplicable en la pràctica totalitat de camps de l'enginyeria, i
+el de senyal com variable d'aquest sistema evolucionant en el temps.
+Objectius específics
+- Proporcionar eines per a l'anàlisi temporal i freqüencial de sistemes lineals en temps continu
+- Subministrar els conceptes bàsics dels sistemes de control lineals de temps continu
+- Presentar diferents metodologies per a l'anàlisi de l'estabilitat
+- Iniciar en l'anàlisi de sistemes modelitzats amb representació interna
+- Aprendre a dissenyar compensadors que millorin les especificacions de funcionament dels sistemes
+- Aprendre els fonaments dels automatismes i els mètodes de control
+Data: 13/10/2026 Pàgina: 2 / 5
+HORES TOTALS DE DEDICACIÓ DE L'ESTUDIANTAT
+Tipus Hores Percentatge
+Hores aprenentatge autònom 67,5 60.00
+Hores grup gran 37,5 33.33
+Hores grup petit 7,5 6.67
+Dedicació total: 112.5 h
+CONTINGUTS
+Tema 1. Introducció
+Descripció:
+Objecte i abast de l'assignatura. Definicions. Exemples de sistemes dinàmics.
+Competències relacionades:
+CE12. Coneixement sobre els fonaments d'automatismes i mètodes de control.
+Dedicació: 4h
+Grup gran/Teoria: 1h 30m
+Aprenentatge autònom: 2h 30m
+Tema 2. Modelització de sistemes i representació externa
+Descripció:
+La transformada de Laplace i les seves propietats. Senyals elementals. Representació externa. Funció de transferència dels
+sistemes lineals. Equació característica. Pols i zeros. Forma canònica i guany canònic. Retard pur. Esquemes de blocs. Àlgebra de
+blocs. Sistemes amb diverses entrades i sortides. Funcions de transferència de sensibilitat i complementària de sensibilitat.
+Exemples de models de sistemes físics.
+Competències relacionades:
+CE12. Coneixement sobre els fonaments d'automatismes i mètodes de control.
+Dedicació: 17h 30m
+Grup gran/Teoria: 6h
+Grup petit/Laboratori: 1h 30m
+Aprenentatge autònom: 10h
+Tema 3. Resposta temporal
+Descripció:
+Resposta temporal general. Resposta impulsional de sistemes de primer i segon ordre. Resposta al graó de sistemes de primer i
+segon ordre. Estabilitat. Condicions d’estabilitat. Criteri de Routh. Error en estat estacionari.
+Dedicació: 18h
+Grup gran/Teoria: 6h
+Grup petit/Laboratori: 2h
+Aprenentatge autònom: 10h
+Data: 13/10/2026 Pàgina: 3 / 5
+Tema 4. Disseny de controladors en el domini temporal
+Descripció:
+Accions bàsiques de control: control proporcional, integral i derivatiu.
+Disseny de controladors PID
+Dedicació: 18h
+Grup gran/Teoria: 6h
+Grup petit/Laboratori: 2h
+Aprenentatge autònom: 10h
+Tema 5. Resposta freqüencial
+Descripció:
+Resposta freqüencial i funció de transferència isòcrona. Diagrama de Bode. Resposta freqüencial de les funcions de transferència
+elementals. Diagrama asimptòtic de Bode d’una funció de transferència general. Ample de banda. Diagrama polar.
+Dedicació: 17h
+Grup mitjà/Pràctiques: 6h
+Grup petit/Laboratori: 1h
+Aprenentatge autònom: 10h
+Tema 6. Estabilitat en el domini de la freqüència
+Descripció:
+Criteri d’estabilitat de Nyquist. Marge de guany i marge de fase.
+Dedicació: 17h
+Grup gran/Teoria: 6h
+Grup petit/Laboratori: 1h
+Aprenentatge autònom: 10h
+Tema 7. Disseny de controladors en el domini de la freqüència
+Descripció:
+Disseny de controladors per avançament de fase. Disseny de controladors per retard de fase. Resposta freqüencial de les funcions
+de transferència de sensibilitat
+Competències relacionades:
+CE12. Coneixement sobre els fonaments d'automatismes i mètodes de control.
+Dedicació: 16h
+Grup gran/Teoria: 6h
+Aprenentatge autònom: 10h
+Data: 13/10/2026 Pàgina: 4 / 5
+ACTIVITATS
+PRÀCTIQUES DE LABORATORI
+Descripció:
+La realització dels treballs pràctics és obligatòria. Hi ha dues sessions al Laboratori o Aula d'Informàtica (L1, L2) i una sessió
+d'Aprenentatge autònom a l'Aula d'Informàtica (AI).
+AI. Introducció al paquet Matlab d'anàlisi i disseny de sistemes. Esquemes funcionals de blocs. Resposta temporal. Anàlisi de
+l'estabilitat de sistemes. S'ha de realitzar a les Aules d'Informàtica com a treball autònom de l'estudiant, sense professorat
+present a l'aula.
+L1. Identificació i modelització d'un sistema experimental de control de posició i velocitat.
+L2. Estudi experimental del comportament del sistema de control analitzat a la sessió L1, un cop incorporats controladors PID.
+Material:
+Abans de realitzar les pràctiques cal preparar-les prèviament amb el Manual de Pràctiques: Villà R., Riera J., Caminal P., Giraldo
+B. "Dinàmica de sistemes. Pràctiques". Campus digital Atenea.
+Lliurament:
+Durant la realització de cada una de les pràctiques s'ha d'omplir un formulari amb els resultats obtinguts, i lliurar-lo al finalitzar la
+sessió de pràctiques.
+Dedicació: 11h 20m
+Grup petit/Laboratori: 6h 20m
+Aprenentatge autònom: 5h
+EXAMEN PARCIAL
+Descripció:
+Avaluació dels coneixements adquirits.
+Lliurament:
+Examen resolt.
+EXAMEN FINAL
+Descripció:
+Avaluació dels coneixements adquirits.
+Lliurament:
+Examen resolt.
+Data: 13/10/2026 Pàgina: 5 / 5
+SISTEMA DE QUALIFICACIÓ
+Qualsevol acte de frau acadèmic, plagi, ús o tinença a l'abast de mitjans no autoritzats en qualsevol activitat d'avaluació comportarà
+la qualificació de zero (0) en la prova o lliurament afectat. A més, d'acord amb la normativa de la Universitat, la possible derivació
+dels fets per a l'obertura d'un expedient disciplinari implicarà que l'assignatura quedi en l'estat provisional de "pendent d'avaluació"
+fins a la resolució de l'expedient. La gestió d'aquestes incidències es desplega d’acord amb el Marc d'actuació per a la integritat
+acadèmica en l'avaluació de la UPC.
+Hi ha tres avaluacions durant el curs:
+1. Una prova parcial basada en qüestions de tipus conceptual o que requereixen raonaments qualitatius. La nota d'aquesta prova és
+Npp .
+2. Un examen dels ensenyaments pràctics realitzat al laboratori. La nota d'aquest examen és Nep .
+3. Un examen final, consistent en la resolució de problemes. Per a fer aquest examen es podrà disposar d'un formulari manuscrit (1
+full DIN A4 a doble cara), les taules de Transformades de Laplace i calculadora. La nota d'aquest examen és Nef .
+La nota final de l'assignatura, Nfinal, es calcula de la següent forma:
+Nfinal = 0,6 Nef + 0,25 Npp + 0,15 Nep
+Els estudiants amb una Nfinal<5 poden fer un examen de reavaluació, de condicions iguals a l'examen final. La nota d'aquest examen
+de reavaluació és Nreava. La nota final de l'assignatura dels estudiants que han fet examen de reavaluació és:
+Nfinal,reava = max{Nfinal ; min {6; 0,85 Nreava + 0,15 Nep}}.
+BIBLIOGRAFIA
+Bàsica:
+- Richard C, Dorf. Sistemas modernos de control. 2a ed. Argentina: Addison-Wesley Iberoamericana, 1989. ISBN 0201644177.
+- Villà Millaruelo, Ricard. Dinàmica de sistemes. Barcelona: Serveis Gràfics Copisteria Imatge, 2013.
+Complementària:
+- Charles E, Rohrs ; Melsa, James L. ; chultz, Donald G. Sistemas de control lineal. México: McGraw Hill, 1994. ISBN 0070415250.
+- Luenberger, David G. Introduction to dynamic systems : Theory, models and applications. New York: John Wiley and Sons, 1979.
+ISBN 0471025941.
+- Villà, Ricard. Dinàmica de sistemes : problemes d'exàmen. Barcelona: Serveis Gràfics Copisteria Imatge, 2012.
+RECURSOS
+Altres recursos:
+Villà, R. ; Riera, J. ; Caminal, P. ; Giraldo, B. Dinàmica de sistemes : Pràctiques. Al Campus Digital Atenea
+Caminal, P. ; Mañanas, M.A. ; Villà, R. Dinàmica de sistemes : Enunciats de problemes. Al Campus Digital Atenea
+Caminal, P. ; Fossas, E. ; Mañanas, M.A. ; Riera, J. ; Villà, R. ; Giralt, X. Preguntes conceptuals de Dinàmica de sistemes. Al Campus
+Digital Atenea

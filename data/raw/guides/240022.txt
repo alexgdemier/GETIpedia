@@ -1,0 +1,126 @@
+Data: 24/11/2026 Pàgina: 1 / 4
+Guia docent
+240022 - 240022 - Càlcul II
+Última modificació: 19/06/2026
+Unitat responsable: Escola Tècnica Superior d'Enginyeria Industrial de Barcelona
+Unitat que imparteix: 749 - MAT - Departament de Matemàtiques.
+Titulació: GRAU EN ENGINYERIA EN TECNOLOGIES INDUSTRIALS (Pla 2010). (Assignatura obligatòria).
+Curs: 2026 Crèdits ECTS: 6.0 Idiomes: Català, Castellà, Anglès
+PROFESSORAT
+Professorat responsable: Peña Carrera, Marta
+Susin Sanchez, Antonio
+Altres:
+COMPETÈNCIES DE LA TITULACIÓ A LES QUALS CONTRIBUEIX L'ASSIGNATURA
+Específiques:
+1. Capacitat per la resolució dels problemes matemàtics que poden plantejar-se en l'enginyeria. Aptitud per aplicar els coneixements
+sobre: àlgebra lineal; geometria; geometria diferencial; càlcul diferencial i integral; equacions diferencials i en derivades parcials;
+mètodes numèrics; algorítmica numèrica; estadística i optimització.
+METODOLOGIES DOCENTS
+A la part de teoria de classes s'introduiran els continguts més conceptuals de l'assignatura, així com exemples bàsics relacionats amb
+aquests continguts, a més d'algunes demostracions a fi d'ajudar-nos a entendre el "què" i el "perquè".
+A la part de problemes, es desenvoluparan els continguts més pràctics de l'assignatura. Per una banda, es presentaran exemples més
+elaborats sobre els conceptes bàsics vists a la teoria. Per l'altra, s'introduiran mètodes i eines de càlcul per a la resolució dels
+exercicis. S'estimularà la participació activa de l'estudiant.
+Es procurarà que les col·leccions de problemes siguin prou extenses perquè els estudiants puguin completar el seu aprenentatge de
+forma autònoma.
+OBJECTIUS D'APRENENTATGE DE L'ASSIGNATURA
+Els objectius de l'assignatura són, per una banda, que l'estudiant assoleixi una solvència suficient en l'ús de les eines del Càlcul
+Diferencial; en particular, de la derivació i la integració en diverses variables i, per l'altra, donar una introducció a les Equacions
+Diferencials i les Transformades de Laplace. Així mateix, és objectiu de l'assignatura que aquesta solvència és manifesti no només en
+la comprensió conceptual dels continguts i en la capacitat d'identificar quins mètodes són adients per a cadascun dels problemes
+tractats, sinó també en l'adquisició de d'una certa "fluïdesa" de càlcul i en una bona comprensió de la interacció entre aquests
+continguts teòrics i el modelat matemàtic dels problemes de la ciència i la tecnologia.
+Competències Específiques: capacitat per la resolució dels problemes matemàtics que puguin plantejar-se en l'enginyeria. Aptitud per
+aplicar els coneixements sobre: Àlgebra Lineal; Geometria, Càlcul Diferencial i Integral, etc.
+Data: 24/11/2026 Pàgina: 2 / 4
+HORES TOTALS DE DEDICACIÓ DE L'ESTUDIANTAT
+Tipus Hores Percentatge
+Hores aprenentatge autònom 90,0 60.00
+Hores grup gran 60,0 40.00
+Dedicació total: 150 h
+CONTINGUTS
+1.- Continuïtat i derivabilitat de funcions de vàries variables
+Descripció:
+Domini. Límit. Continuïtat. Derivabilitat. Regla de la Cadena. Desenvolupament de Taylor. Teoremes de la funció inversa i de la
+funció implícita. Extrems.
+Competències relacionades:
+CE1. Capacitat per la resolució dels problemes matemàtics que poden plantejar-se en l'enginyeria. Aptitud per aplicar els
+coneixements sobre: àlgebra lineal; geometria; geometria diferencial; càlcul diferencial i integral; equacions diferencials i en
+derivades parcials; mètodes numèrics; algorítmica numèrica; estadística i optimització.
+Dedicació: 80h
+Grup gran/Teoria: 32h
+Aprenentatge autònom: 48h
+2.- Integració de funcions de vàries variables
+Descripció:
+La integral de Riemann. Calcul d'integrals. El principi de Cavalieri. El teorema de Fubini. Canvis de variable. Àrees i volums.
+Integració aproximada. Aplicacions.
+Competències relacionades:
+CE1. Capacitat per la resolució dels problemes matemàtics que poden plantejar-se en l'enginyeria. Aptitud per aplicar els
+coneixements sobre: àlgebra lineal; geometria; geometria diferencial; càlcul diferencial i integral; equacions diferencials i en
+derivades parcials; mètodes numèrics; algorítmica numèrica; estadística i optimització.
+Dedicació: 50h
+Grup gran/Teoria: 20h
+Aprenentatge autònom: 30h
+3.- Introducció a les Equacions Diferencials i a la Transformada de Laplace
+Descripció:
+Introducció a les Equacions Diferencials Ordinàries. Transformada de Laplace. Aplicacions al càlcul d'algunes integrals impròpies i
+a la resolució de problemes de la física.
+Competències relacionades:
+CE1. Capacitat per la resolució dels problemes matemàtics que poden plantejar-se en l'enginyeria. Aptitud per aplicar els
+coneixements sobre: àlgebra lineal; geometria; geometria diferencial; càlcul diferencial i integral; equacions diferencials i en
+derivades parcials; mètodes numèrics; algorítmica numèrica; estadística i optimització.
+Dedicació: 20h
+Grup gran/Teoria: 8h
+Aprenentatge autònom: 12h
+Data: 24/11/2026 Pàgina: 3 / 4
+SISTEMA DE QUALIFICACIÓ
+Qualsevol acte de frau acadèmic, plagi, ús o tinença a l'abast de mitjans no autoritzats en qualsevol activitat d'avaluació comportarà
+la qualificació de zero (0) en la prova o lliurament afectat. A més, d'acord amb la normativa de la Universitat, la possible derivació
+dels fets per a l'obertura d'un expedient disciplinari implicarà que l'assignatura quedi en l'estat provisional de "pendent d'avaluació"
+fins a la resolució de l'expedient. La gestió d'aquestes incidències es desplega d’acord amb el Marc d'actuació per a la integritat
+acadèmica en l'avaluació de la UPC.
+L'avaluació final consta de les següents activitats:
+- Una prova parcial a mig quadrimestre (EP) en l'horari que l'Escola estableixi per a la seva realització.
+- Una prova final (EF) en la data que l'Escola estableixi per als exàmens finals.
+- Una prova sobre el contingut de les pràctiques de MATLAB que es desenvoluparan al llarg del curs (P).
+La nota final (NF) és:
+NF = màx(0.3*EP + 0.6*EF + 0.1*P , 0.9*EF + 0.1*P).
+Tot l'estudiantat que no hagi superat l’assignatura en algun dels dos quadrimestres, amb independència que tinguin nota o una
+qualificació de no presentat, pot presentar-se a la reavaluació de l'assignatura, que consisteix en:
+- Una prova on s'avaluarà tot el curs (ER) en l'horari que l'Escola estableixi per a la seva realització.
+No es reavaluarà la part corresponent a les pràctiques de MATLAB. Per tant, si es realitza l'examen de reavaluació (ER), la nota final
+(NR) vindrà donada per:
+NR =màx(NF,ER)
+Els exàmens poden incloure preguntes de qualsevol format (preguntes tipus test, exercicis de resposta curta, problemes de
+desenvolupament...).
+NORMES PER A LA REALITZACIÓ DE LES PROVES.
+A l'examen parcial està permès utilitzar un formulari de format A4 manuscrit (escrit a mà sobre paper). No es permet utilitzar
+calculadora.
+A l'examen final està permès utilitzar un formulari de format A4 manuscrit (escrit a mà sobre paper). No es permet utilitzar
+calculadora.
+A l'examen de pràctiques de Matlab no es permet utilitzar formulari ni calculadora.
+Al l'examen de reavaluació està permès utilitzar un formulari de format A4 manuscrit (escrit a mà sobre paper). No es permet utilitzar
+calculadora.
+BIBLIOGRAFIA
+Bàsica:
+- Burgos Román, Juan de. Cálculo infinitesimal de varias variables [en línia]. 2a ed. Madrid: McGraw-Hill, cop. 2008 [Consulta:
+16/07/2025].  Disponible  a:
+https://www-ingebook-com.recursos.biblioteca.upc.edu/ib/NPcd/IB_BooksVis?cod_primaria=1000187&codigo_libro=3974.  ISBN
+9788448161088.
+- Pascual, Pere ... [et al.]. Càlcul integral per a enginyers [en línia]. Barcelona: Edicions UPC, 2002 [Consulta: 16/07/2025].
+Disponible a: https://upcommons.upc.edu/handle/2099.3/36742. ISBN 8483016273.
+- Zill, Dennis G. Ecuaciones diferenciales con aplicaciones de modelado. 11a ed. México: Cengage Learning Editores, 2018. ISBN
+9786075266312.
+- Stewart, James. Cálculo multivariable. 4a. ed. México: International Thomson, cop. 2001. ISBN 9706861238.
+Complementària:
+- Borrelli, Robert L.; Coleman, Courtney S. Ecuaciones diferenciales : una perspectiva de modelación. México: Oxford University Press,
+cop. 2002. ISBN 9706136118.
+- Marsden, Jerrold E.; Tromba, Anthony J. Cálculo vectorial [en línia]. 6a ed. Madrid: Pearson, 2018 [Consulta: 16/07/2025].
+Disponible  a:
+Data: 24/11/2026 Pàgina: 4 / 4
+https://www-ingebook-com.recursos.biblioteca.upc.edu/ib/NPcd/IB_BooksVis?cod_primaria=1000187&codigo_libro=7634.  ISBN
+9788490355787.
+RECURSOS
+Altres recursos:
+L'assignatura disposarà d'una Intranet i una pàgina web on s'hi penjarà tot el material que es consideri oportú per a facilitar
+l'aprenentatge autònom dels estudiants.

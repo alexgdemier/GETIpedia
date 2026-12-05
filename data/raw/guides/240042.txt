@@ -1,0 +1,213 @@
+Data: 12/09/2026 Pàgina: 1 / 6
+Guia docent
+240042 - 240042 - Estadística
+Última modificació: 09/06/2026
+Unitat responsable: Escola Tècnica Superior d'Enginyeria Industrial de Barcelona
+Unitat que imparteix: 715 - EIO - Departament d'Estadística i Investigació Operativa.
+Titulació: GRAU EN ENGINYERIA EN TECNOLOGIES INDUSTRIALS (Pla 2010). (Assignatura obligatòria).
+Curs: 2026 Crèdits ECTS: 6.0 Idiomes: Català, Castellà
+PROFESSORAT
+Professorat responsable: Ginebra Molins, Josep
+Altres:
+COMPETÈNCIES DE LA TITULACIÓ A LES QUALS CONTRIBUEIX L'ASSIGNATURA
+Específiques:
+2. Capacitat per la resolució dels problemes matemàtics que poden plantejar-se en l'enginyeria. Aptitud per aplicar els coneixements
+sobre: àlgebra lineal; geometria; geometria diferencial; càlcul diferencial i integral; equacions diferencials i en derivades parcials;
+mètodes numèrics; algorítmica numèrica; estadística i optimització.
+Transversals:
+1. APRENENTATGE AUTÒNOM: Detectar mancances en el propi coneixement i superar-les mitjançant la reflexió crítica i l'elecció de la
+millor actuació per ampliar aquest coneixement.
+METODOLOGIES DOCENTS
+Existeixen dos tipus de sessions presencials: classes de teoria i classes de pràctiques. A les classes de teoria (2 hores setmanals)
+s'exposen els conceptes bàsics, a partir d'exemples reals i amb les eines matemàtiques mínimes necessàries pel seguiment dels
+conceptes. Són classes expositives, on s'intercala sovint la realització d'exercicis o discussions entre els estudiants sobre el tema
+tractat.
+A les classes de pràctiques (2 hores setmanals) es resolen problemes i casos pràctics amb ajuda de software estadístic
+Els estudiants han de realitzar un treball autònom de preparació de les classes presencials.
+OBJECTIUS D'APRENENTATGE DE L'ASSIGNATURA
+Una vegada realitzada l'assignatura l'estudiant haurà de ser capaç de:
+1. Dissenyar com recollir dades i com convertir aquestes dades en informació útil per la presa de decisions en entorns on hi hagi
+variabilitat.
+2. Comprendre profundament el concepte de variabilitat, com es mesura, els problemes que genera i com es pot reduir la seva
+influència en qualsevol procés.
+3. Descriure i saber aplicar algunes de les tècniques més habituals de recollida i anàlisis de dades.
+4. Utilitzar software estadístic per la resolució de problemes el més semblants possible al que es trobarà en el seu futur treball
+professional.
+Data: 12/09/2026 Pàgina: 2 / 6
+HORES TOTALS DE DEDICACIÓ DE L'ESTUDIANTAT
+Tipus Hores Percentatge
+Hores grup gran 30,0 20.00
+Hores aprenentatge autònom 90,0 60.00
+Hores grup mitjà 30,0 20.00
+Dedicació total: 150 h
+CONTINGUTS
+INTRODUCCIÓ A L'ESTADÍSTICA. ESTADÍSTICA DESCRIPTIVA
+Descripció:
+Introducció: Què és i per què serveix l'estadística? Mesures de tendència central, de posició i de dispersió. Representacions
+gràfiques: Histogrames, boxplot, diagrames bivariants.
+Objectius específics:
+Que els estudiants coneguin i valorin les possibilitats de l'estadística i les tècniques d'obtenció d'informació a partir de dades.
+Competències relacionades:
+CE1. Capacitat per la resolució dels problemes matemàtics que poden plantejar-se en l'enginyeria. Aptitud per aplicar els
+coneixements sobre: àlgebra lineal; geometria; geometria diferencial; càlcul diferencial i integral; equacions diferencials i en
+derivades parcials; mètodes numèrics; algorítmica numèrica; estadística i optimització.
+07 AAT. APRENENTATGE AUTÒNOM: Detectar mancances en el propi coneixement i superar-les mitjançant la reflexió crítica i
+l'elecció de la millor actuació per ampliar aquest coneixement.
+Dedicació: 10h
+Grup gran/Teoria: 2h
+Grup mitjà/Pràctiques: 1h
+Grup petit/Laboratori: 1h
+Aprenentatge autònom: 6h
+VARIABILITAT. DISTRIBUCIONS DE PROBABILITAT
+Descripció:
+Causes de variabilitat. Mesures de la variabilitat. Conceptes de població i mostra. Distribucions de probabilitat pel cas continu i
+discret. Esperança matemàtica i variància d'una variable aleatòria. Funció de distribució. La llei Normal. Model Binomial. Model de
+Poisson. Esperança matemàtica i variància de combinacions lineals de variables aleatòries.
+Objectius específics:
+Entendre el concepte de variabilitat, com es mesura i els problemes que genera. Conèixer i saber utilitzar algunes distribucions de
+probabilitat.
+Competències relacionades:
+CE1. Capacitat per la resolució dels problemes matemàtics que poden plantejar-se en l'enginyeria. Aptitud per aplicar els
+coneixements sobre: àlgebra lineal; geometria; geometria diferencial; càlcul diferencial i integral; equacions diferencials i en
+derivades parcials; mètodes numèrics; algorítmica numèrica; estadística i optimització.
+07 AAT. APRENENTATGE AUTÒNOM: Detectar mancances en el propi coneixement i superar-les mitjançant la reflexió crítica i
+l'elecció de la millor actuació per ampliar aquest coneixement.
+Dedicació: 28h
+Grup gran/Teoria: 4h
+Grup mitjà/Pràctiques: 4h
+Grup petit/Laboratori: 4h
+Aprenentatge autònom: 16h
+Data: 12/09/2026 Pàgina: 3 / 6
+DISTRIBUCIÓ DELS ESTADÍSTICS MOSTRALS
+Descripció:
+Distribució de la mesura mostral. La llei t de Student. Interval de confiança per la mesura. Distribución de la diferència de mitges.
+Distribució de s^2. La llei de Chi-quadrat. La llei F de Snedecor. Distribució del quocient de dues variàncies.
+Objectius específics:
+Assentar les bases teòriques que a continuació s'utilitzen per establir els criteris de presa de decisions en presència de variabilitat.
+Competències relacionades:
+CE1. Capacitat per la resolució dels problemes matemàtics que poden plantejar-se en l'enginyeria. Aptitud per aplicar els
+coneixements sobre: àlgebra lineal; geometria; geometria diferencial; càlcul diferencial i integral; equacions diferencials i en
+derivades parcials; mètodes numèrics; algorítmica numèrica; estadística i optimització.
+07 AAT. APRENENTATGE AUTÒNOM: Detectar mancances en el propi coneixement i superar-les mitjançant la reflexió crítica i
+l'elecció de la millor actuació per ampliar aquest coneixement.
+Dedicació: 24h
+Grup gran/Teoria: 4h
+Grup mitjà/Pràctiques: 2h
+Grup petit/Laboratori: 2h
+Aprenentatge autònom: 16h
+PROVES DE SIGNIFICACIÓ I COMPARACIÓ DE TRACTAMENTS
+Descripció:
+Proves de significació. Formalització del contrast d'hipòtesis. p-valor. Error de tipus I i de tipus II. Comparació de mitjanes i
+variàncies en dissenys totalment aleatoritzats. Comparació de mitjanes en dissenys bloquejats. Comparació de proporcions.
+Taules de contingencia. Anàlisis de la variància amb un factor.
+Objectius específics:
+Ser capaços d'aplicar els test estadístics més habituals coneixent les seves possibilitats i limitacions. Així mateix, conèixer i saber
+aplicar les tècniques més habituals de recollida i anàlisis de dades per la comparació de tractaments.
+Competències relacionades:
+CE1. Capacitat per la resolució dels problemes matemàtics que poden plantejar-se en l'enginyeria. Aptitud per aplicar els
+coneixements sobre: àlgebra lineal; geometria; geometria diferencial; càlcul diferencial i integral; equacions diferencials i en
+derivades parcials; mètodes numèrics; algorítmica numèrica; estadística i optimització.
+07 AAT. APRENENTATGE AUTÒNOM: Detectar mancances en el propi coneixement i superar-les mitjançant la reflexió crítica i
+l'elecció de la millor actuació per ampliar aquest coneixement.
+Dedicació: 44h
+Grup gran/Teoria: 10h
+Grup mitjà/Pràctiques: 4h
+Grup petit/Laboratori: 4h
+Aprenentatge autònom: 26h
+Data: 12/09/2026 Pàgina: 4 / 6
+MESURA DE LA RELACIÓ ENTRE DUES VARIABLES REGRESIÓ LINEAL SIMPLE I MÚLTIPLE
+Descripció:
+Conceptes de covariància i de coeficient de correlació. Càlcul dels coeficients del model. Criteri dels mínims quadrats. Regressió
+lineal simple: Mesures de la qualitat de l'ajust, distribució dels estimadors, proves de significació, verificació del model, formulació
+matricial. Regressió Múltiple: Plantejament general, hipòtesis, proves de significació, mesures de qualitat de l'ajust. Selecció de la
+millor equació de regressió.
+Objectius específics:
+Ser capaços d'identificar relacions entre variables i d'explicar dita relació mitjançant els models més adequats.
+Competències relacionades:
+CE1. Capacitat per la resolució dels problemes matemàtics que poden plantejar-se en l'enginyeria. Aptitud per aplicar els
+coneixements sobre: àlgebra lineal; geometria; geometria diferencial; càlcul diferencial i integral; equacions diferencials i en
+derivades parcials; mètodes numèrics; algorítmica numèrica; estadística i optimització.
+07 AAT. APRENENTATGE AUTÒNOM: Detectar mancances en el propi coneixement i superar-les mitjançant la reflexió crítica i
+l'elecció de la millor actuació per ampliar aquest coneixement.
+Dedicació: 44h
+Grup gran/Teoria: 10h
+Grup mitjà/Pràctiques: 4h
+Grup petit/Laboratori: 4h
+Aprenentatge autònom: 26h
+ACTIVITATS
+RESOLUCIÓ D'EXERCICIS I PROBLEMES
+Descripció:
+S'encarregarà als estudiants que realitzin exercicis i problemes. Aquestes activitats es realitzaran de forma individual o en grup,
+segons indiqui el professor en cada cas. Algunes d'aquestes activitats seran avaluades pel professor.
+Objectius específics:
+Que els estudiants practiquin els coneixements que van adquirint i d'informació al professor sobre el nivell d'assimilació i
+comprensió d'aquests coneixements.
+Material:
+Cada tema disposarà d'una col·lecció d'exercicis disponibles a l'intranet de l'assignatura.
+Lliurament:
+Tres sessions de problemes es dedicaran a la realització d'exercicis que seràn lliurats i avaluats pel professor (Nota d'Avaluació
+Continuada)
+Dedicació: 15h
+Grup mitjà/Pràctiques: 2h
+Aprenentatge autònom: 13h
+Data: 12/09/2026 Pàgina: 5 / 6
+RESOLUCIÓ DE QÜESTIONARIS EN LINEA
+Descripció:
+Els estudiants hauran de respondre qüestionaris tipus test a través de l'intranet de l'assignatura
+Objectius específics:
+Motivar l'estudi autònom, facilitar l'autoaprenentatge a partir de la realimentació immediata que l'estudiant obté.
+Material:
+Es disposarà de qüestionaris a l'intranet de l'assignatura. Eventualment, també és possible que es disposi d'exercicis per resoldre
+a través d'una plataforma web específica de resolució de problemes d'estadística.
+Lliurament:
+La realització dels qüestionaris, o bé la seva avaluació numèrica, serviran com evidència d'avaluació per aquesta activitat.
+Dedicació: 15h
+Aprenentatge autònom: 15h
+EXAMEN PARCIAL
+Descripció:
+Avaluació dels coneixements adquirits.
+Lliurament:
+Examen resolt.
+EXAMEN FINAL
+Descripció:
+Avaluació dels coneixements adquirits.
+Lliurament:
+Examen resolt.
+Data: 12/09/2026 Pàgina: 6 / 6
+SISTEMA DE QUALIFICACIÓ
+Qualsevol acte de frau acadèmic, plagi, ús o tinença a l'abast de mitjans no autoritzats en qualsevol activitat d'avaluació comportarà
+la qualificació de zero (0) en la prova o lliurament afectat. A més, d'acord amb la normativa de la Universitat, la possible derivació
+dels fets per a l'obertura d'un expedient disciplinari implicarà que l'assignatura quedi en l'estat provisional de "pendent d'avaluació"
+fins a la resolució de l'expedient. La gestió d'aquestes incidències es desplega d’acord amb el Marc d'actuació per a la integritat
+acadèmica en l'avaluació de la UPC.
+La nota final de l'assignatura (NF) constarà de tres 'inputs':
+1) Nota d'avaluació continuada: AC
+2) Nota de l'examen parcial: EP
+3) Nota de l'examen final: EF
+La nota d'AC es basarà en examens presencials fets a classe de pràctiques i potser també de teoria, que avaluaran aspectes diferents
+als avaluats en els examens parcial i final.
+La nota final es calcularà segons: NF = 0,40*AC + max{0,15*EP+0,45EF; 0,60*EF}
+Si es fa l'examen de reavaluació, la nota obtinguda (NR) substituirà les notes EP i EF. En aquest cas la nota final es calcularà com: NF
+= 0.40*AC + 0,60*NR
+BIBLIOGRAFIA
+Bàsica:
+- Prat Bartés, A. [et al.]. Métodos estadísticos : control y mejora de la calidad [en línia]. 2a ed. Barcelona: Edicions UPC, 2004
+[Consulta: 30/07/2026]. Disponible a: https://upcommons.upc.edu/entities/publication/7ea6adf9-3166-438a-82a6-d74a079988e0.
+ISBN 8483017865.
+- Grima Cintas, Pere. Estadística con Minitab : aplicaciones para el control y la mejora de la calidad. Madrid: Garceta, 2010. ISBN
+9788492812394.
+Complementària:
+- Box, George E. P ; Stuart Hunter, J. ; Hunter, William G. Statistics for experimenters : design, innovation, and discovery. 2nd ed.
+Hoboken: John Wiley & Sons, 2005. ISBN 0471718130.
+RECURSOS
+Altres recursos:
+Els estudiants disposen, com a material escrit:
+- Còpies de les transparències utilitzades a classe.
+- Col·leccions d'exercicis (alguns amb la seva solució).
+- Taules estadístiques.
+Tot el material escrit està disponible a l'intranet de l'assignatura.
+Els estudiants disposen, com a material multimèdia:
+- Enllaços a pàgines web i vídeos d¿interès.
+Els estudiants disposen, com a software:
+- El paquet de software estadístic MINITAB. Aquest software està a les aules informàtiques, i també a disposició dels estudiants a
+través de la llicència de campus.
